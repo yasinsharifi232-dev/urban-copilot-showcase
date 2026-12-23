@@ -105,7 +105,7 @@ footer{padding:16px 0;border-top:1px solid var(--line);color:var(--muted)}
 @media(max-width:590px){.decision,.cols,.steps{grid-template-columns:1fr}.navlinks{gap:9px;font-size:.92rem}.nav{padding:7px 0}.case-map{padding:6px}}
 @media(max-width:360px){.journey{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+.navlinks a{display:inline-flex;align-items:center;min-height:44px;padding:5px 11px;border:1px solid #6f7a7c;border-radius:4px;background:#fffcf6}.navlinks a:hover{background:#eee3d2;text-decoration:none}.navlinks a:focus-visible{outline-offset:3px}</style>
 <!-- Copyright 2015 The Lalezar Project Authors (https://github.com/BornaIz/Lalezar)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
@@ -381,10 +381,10 @@ h1,h2,h3{font-family:Lalezar,Yekan,sans-serif;font-weight:400;line-height:1.35;c
 .figure,.map{background:#ece4d5}
 .fact{background:#eee7d9}
 #panel summary:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid #8a3826;outline-offset:2px}
-&lt;/style&gt;
+.comparison-heading{font:400 clamp(1.55rem,3vw,2.1rem)/1.3 Lalezar,Yekan,sans-serif;margin:0 0 4px}.comparison-hint{font:1rem/1.7 Yekan,sans-serif;margin:0 0 12px;color:#534e46}&lt;/style&gt;
 &lt;body class=&quot;mode-current&quot;&gt;&lt;main&gt;
-&lt;h1&gt;بلوار پاک‌نژاد، از تقاطع بلوار شهید دادمان تا میدان صنعت&lt;/h1&gt;
-&lt;p&gt;آیا می‌شود مسیر برگشت را به یک اتصال پیاده تبدیل کرد و در بخشی از آن فضای مکث محلی آزمود؟&lt;/p&gt;
+&lt;h2 class=&quot;comparison-heading&quot;&gt;مقایسه‌ی تعاملی لاین برگشت&lt;/h2&gt;
+&lt;p class=&quot;comparison-hint&quot;&gt;برای دیدن هر گزینه روی نقشه، یکی از دکمه‌ها را انتخاب کنید.&lt;/p&gt;
 &lt;div aria-label=&quot;گزینه‌های طراحی&quot;&gt;&lt;button data-mode=&quot;current&quot; aria-pressed=&quot;true&quot;&gt;وضعیت ثبت‌شده&lt;/button&gt;
 &lt;button data-mode=&quot;connect&quot; aria-pressed=&quot;false&quot;&gt;اتصال پیاده&lt;/button&gt;
 &lt;button data-mode=&quot;meet&quot; aria-pressed=&quot;false&quot;&gt;اتصال و فضای مکث&lt;/button&gt;&lt;/div&gt;
@@ -480,11 +480,7 @@ for(const button of document.querySelectorAll(&#x27;button[data-mode]&#x27;)){
 }
 showChecks(&#x27;current&#x27;);
 &lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe></div>
-<dl class="decision">
-<div><dt>پرسش تصمیم</dt><dd>کدام گزینه ارزش بازدید و بررسی بعدی دارد؟</dd></div>
-<div><dt>مبنای بررسی</dt><dd>هندسه‌ی معبر و موقعیت ایستگاه‌ها در داده‌ی ذخیره‌شده، همراه با گزارش محلی درباره‌ی لاین.</dd></div>
-<div><dt>پیش از انتخاب</dt><dd>پیوستگی پیاده‌رو، کیفیت عبور از تقاطع، دسترسی افراد کم‌توان و نیازهای سواره و خدماتی را در محل بررسی کنید.</dd></div>
-</dl></section>
+</section>
 <section id="demo"><h2>نقشه‌ی شواهد تهران</h2>
 <p class="intro">منطقه‌ای را روی نقشه یا در فهرست انتخاب کنید تا پرونده‌ها، سابقه‌ی پژوهشی یا وضعیت گردآوری شواهد را ببینید. دموی اجراشده‌ی شهرری در منطقه‌ی ۲۰ و گزارش پژوهشی میدان فرهنگ در منطقه‌ی ۲ باز می‌شوند.</p>
 <div class="demo"><iframe id="city-frame" title="نقشه‌ی تهران و پرونده‌های محلی" srcdoc="&lt;!doctype html&gt;
