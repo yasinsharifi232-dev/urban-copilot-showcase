@@ -8,7 +8,7 @@ From the repository root, `python -m http.server 8768` and open `http://127.0.0.
 
 ## Scope and evidence
 
-- 22 **display** district boundaries, 14 districts with research records, 30 archived records, 27 distinct mapped markers, six local map views. A record is not proof of full district coverage or field validation.
+- 22 **display** district boundaries, 15 districts with research records, 31 records (30 prior records plus one new district-16 case), 29 distinct mapped markers, six built-in local map views plus two separate research maps. A record is not proof of full district coverage or field validation.
 - Paknezhad intervention: archived OSM geometry and three conditional options, not a confirmed approved design.
 - Vahidiyeh: fixed-origin/destination comparison of model assumptions; not a measured improvement to real walking access.
 - Farhang/Rey/Vanak: archived or normalized replays; incomplete and historical evidence is called out on the page.
@@ -27,3 +27,12 @@ Nafarabad (Shahr-e Rey, District 20) is recorded under the intended district. Th
 ## JET decision brief
 
 The public showcase now states the decision question, compares the archived baseline and conditional connection alternatives, and records the independently replayed RC2.3 distance difference (584.1 m) without presenting it as real-world benefit. Field safety, capacity, access, and traffic effects remain unverified.
+
+## RC3.3 — Competition readiness
+
+- Re-ran the unchanged private RC2.3 archive: 332/332 tests passed on Linux Python 3.12.16; real Chromium desktop/mobile clickthrough from the Persian question to scenario comparison and downloadable JSON. Current Windows installation on the user's own machine still requires testing.
+- Paknezhad fixed-anchor distances in interpretive network: 1,869.9 m baseline and 1,285.8 m for either conditional alternative (approximately 31.2% shorter; 584.1 m is the difference of displayed rounded values). Strict pedestrian baseline has no modeled route; no comparable reduction is defined in that mode. Neither policy measures actual walking time, safety, demand, or traffic impact.
+- Four selectable thematic layers for the evidence atlas: record/local map coverage, record count, records with output, records needing review; optional research markers, labels, and available local evidence layers. These are counts of archived study records, not urban-quality indices or district-wide measured coverage. Six built-in local maps, plus separate data-derived Nafarabad and Naziabad evidence maps.
+- Nafarabad (district 20): corrected point selected from fresh public OSM data and independently tested road-centerline routes, not a transfer of the earlier wrong Zanjan record. Local-network conservative sensitivity result 424.7 m to bus platform 7351 (plus an unvalidated 23.8 m geometric connection). This is separate from the private engine and not field validation. Sources and assumptions appear in the record. Map data © OpenStreetMap contributors (ODbL): https://www.openstreetmap.org/copyright.
+- Naziabad (district 16): new independently reproducible OSM road-centerline screening from the Raiyka/Niknam crossing to two mapped bus stops; both modeled routes persisted under exclusion of primary/secondary road centerlines. These are geometric screening outputs, not field-verified routes. Source and caveats are shown in the record.
+- Added a four-step public demo walkthrough; private engine and private test artifacts remain outside the public GitHub repository.
