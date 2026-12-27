@@ -70,7 +70,10 @@ h1,h2,h3{font-family:Lalezar,Yekan,sans-serif;font-weight:400;line-height:1.35;c
 .metro-dot{fill:#fff;stroke:#375f87;stroke-width:1.9;vector-effect:non-scaling-stroke}
 .metro-name{font-family:Yekan,Arial,sans-serif!important;fill:#214d6b;font-weight:400;paint-order:stroke;stroke:#f6f7ed;stroke-width:1px;stroke-linejoin:round;text-anchor:middle;pointer-events:none}
 .station-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:5px;margin:6px 0 12px}.station-list a{background:#edf1ed;border:1px solid #d5ded5;border-radius:6px;padding:5px 8px;text-decoration:none;color:#214d6b;font-size:.88rem}.district-base-note{font-size:.87rem;color:#486355}.base-block{border-top:1px solid #cdbfa9;margin-top:12px;padding-top:10px}.base-block h3{margin:0}.base-point{fill:#ab6b36;stroke:white;stroke-width:2;vector-effect:non-scaling-stroke}
- .neighborhood-shape{fill:#e6eadb;fill-opacity:.66;stroke:#9aab96;stroke-width:.7;vector-effect:non-scaling-stroke;pointer-events:none}.neighborhood-name{font-family:Yekan,Arial,sans-serif!important;fill:#58705b;paint-order:stroke;stroke:#f6f7ed;stroke-width:1.1;stroke-linejoin:round;text-anchor:middle;pointer-events:none}.research-dot{cursor:pointer;stroke:#fff;stroke-width:1.4;vector-effect:non-scaling-stroke}.research-dot.valid,.key-research{fill:#aa6635;background:#aa6635}.research-dot.review,.key-review{fill:#bc9844;background:#bc9844}.key-metro{background:#375f87}.key-metro,.key-research,.key-review{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:4px}.neighborhood-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:5px;margin:6px 0}.neighborhood-list a{background:#f2f1e7;border:1px solid #d5ded5;border-radius:6px;padding:4px 7px;text-decoration:none;color:#315b43;font-size:.86rem}.base-block details{margin:8px 0}.base-block h3{margin-top:8px}.metro-name{stroke-width:1}.legend{gap:7px;flex-wrap:wrap}</style>
+ .neighborhood-shape{fill:#e6eadb;fill-opacity:.66;stroke:#9aab96;stroke-width:.7;vector-effect:non-scaling-stroke;pointer-events:none}.neighborhood-name{font-family:Yekan,Arial,sans-serif!important;fill:#58705b;paint-order:stroke;stroke:#f6f7ed;stroke-width:1.1;stroke-linejoin:round;text-anchor:middle;pointer-events:none}.research-dot{cursor:pointer;stroke:#fff;stroke-width:1.4;vector-effect:non-scaling-stroke}.research-dot.valid,.key-research{fill:#aa6635;background:#aa6635}.research-dot.review,.key-review{fill:#bc9844;background:#bc9844}.key-metro{background:#375f87}.key-metro,.key-research,.key-review{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:4px}.neighborhood-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:5px;margin:6px 0}.neighborhood-list a{background:#f2f1e7;border:1px solid #d5ded5;border-radius:6px;padding:4px 7px;text-decoration:none;color:#315b43;font-size:.86rem}.base-block details{margin:8px 0}.base-block h3{margin-top:8px}.metro-name{stroke-width:1}.legend{gap:7px;flex-wrap:wrap}
+.map-animating .district,.map-animating .research-dot{pointer-events:none}
+.research-dot:focus-visible{outline:2px solid #bc662f;outline-offset:2px}
+</style>
 <style>.layout{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:start}.surface{min-width:0}.map{background:#f1ece2}.district.selected{fill:#e2d9c8;stroke:#8a3826;stroke-width:2.5}.labels{fill:#253c4a}.research-dot{stroke:#fff;stroke-width:2;cursor:pointer}.research-dot.valid,.key-research{fill:#36695c;background:#36695c}.research-dot.review,.key-review{fill:#b58036;background:#b58036}.research-dot.active{stroke:#172f3b;stroke-width:3}.research-dot:focus-visible{outline:none;stroke:#172f3b;stroke-width:4}.atlas-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}.atlas-metric{border:1px solid #d6cbb8;border-radius:8px;padding:8px 10px;background:#fcfaf5}.atlas-metric b{font-size:1.55rem;display:block;color:#253c4a}.atlas-metric span{font-size:.87rem}.overview-choices,.record-choices,.case-buttons{display:grid;gap:7px;margin:14px 0}.overview-choice,.record-choice{text-align:right;white-space:normal;min-width:0}.record-choice{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:8px 10px;background:#fcfaf5}.record-choice[aria-pressed=true]{border:2px solid #36695c;background:#e8f0ea}.state{display:inline-block!important;border-radius:4px;padding:1px 5px;background:#f4e3bf;color:#664719!important;font-size:.78rem}.state.record-ok{background:#dfede6;color:#285b48!important}.state.record-no{background:#f3e0d9;color:#803d29!important}.record-detail{border:1px solid #cdbfa9;border-top:3px solid #36695c;border-radius:8px;background:#fffcf6;padding:12px;overflow-wrap:anywhere}.record-detail h3{margin:0 0 4px;font-size:1.28rem}.record-body p{margin:7px 0}.caution{font-size:.9rem;color:#71604b}.record-choices h3,.case-buttons h3{margin:6px 0 0}.case-buttons .primary{margin:0}.legend{gap:7px 12px}.note{line-height:1.65}.side{padding:14px}.attribution{font-size:.77rem}#panel .record-body a{display:inline}.record-body .muted{color:#655e54;font-size:.85rem}@media(max-width:770px){.layout{grid-template-columns:1fr}.side{padding:12px}.map svg{aspect-ratio:1.28}.record-choice{min-height:44px}}
 </style></head>
 <body>
@@ -126,6 +129,7 @@ const cityBounds=bounds([...districts.values()].flatMap(d=>d.points),.05);
 let current=cityBounds;svg.setAttribute('viewBox',current.join(' '));
 function zoom(target){
  cancelAnimationFrame(animation);
+ svg.setAttribute('aria-busy','true');svg.classList.add('map-animating');
  const begin=current.slice(), started=performance.now();
  const noMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
  function frame(now){
@@ -133,7 +137,7 @@ function zoom(target){
   const eased=1-Math.pow(1-progress,3);
   current=begin.map((v,i)=>v+(target[i]-v)*eased);
   svg.setAttribute('viewBox',current.join(' '));
-  if(progress<1)animation=requestAnimationFrame(frame);
+  if(progress<1)animation=requestAnimationFrame(frame);else{svg.removeAttribute('aria-busy');svg.classList.remove('map-animating');}
  }
  animation=requestAnimationFrame(frame);
 }
@@ -164,7 +168,7 @@ function showRecord(key){
  else if(!r.coord)body.prepend(node('p','caution','مختصات قابل نمایش در این سابقه ثبت نشده است.'));
  detail.append(body);
  for(const b of panel.querySelectorAll('.record-choice'))b.setAttribute('aria-pressed',String(b.dataset.key===key));
- for(const marker of localLayer.querySelectorAll('.research-dot'))marker.classList.toggle('active',marker.dataset.keys.split(',').includes(key));
+ for(const marker of localLayer.querySelectorAll('.research-dot')){const active=marker.dataset.keys.split(',').includes(key);marker.classList.toggle('active',active);marker.setAttribute('aria-pressed',String(active));}
 }
 function researchLayer(id){
  const box=districts.get(id).box,r=Math.max(box[2],box[3])*.017;
@@ -172,7 +176,7 @@ function researchLayer(id){
  for(const a of records[id]||[]){if(!a.coord)continue;const k=a.coord.join(',');if(!groups.has(k))groups.set(k,[]);groups.get(k).push(a);}
  for(const group of groups.values()){
   const a=group[0],[x,y]=project(a.coord),ok=group.some(q=>q.status==='record-ok');
-  const marker=element('circle',{cx:x,cy:y,r,class:'research-dot '+(ok?'valid':'review'),tabindex:0,role:'button','aria-label':'نمایش سابقه '+a.name,'data-keys':group.map(q=>q.id).join(',')});
+  const marker=element('circle',{cx:x,cy:y,r,class:'research-dot '+(ok?'valid':'review'),tabindex:0,role:'button','aria-label':'نمایش سابقه '+a.name,'aria-pressed':'false','data-keys':group.map(q=>q.id).join(',')});
   marker.append(element('title',{},a.name));const action=()=>showRecord(group[0].id);marker.addEventListener('click',action);marker.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();action()}});
   localLayer.append(marker);
   if(group.length>1)localLayer.append(element('text',{x,y:y+r*.34,'font-size':r*1.1,'text-anchor':'middle',fill:'white','pointer-events':'none'},fa.format(group.length)));
@@ -180,7 +184,7 @@ function researchLayer(id){
 }
 function select(id){
  selected=id||null;local=false;localLayer.replaceChildren();labelLayer.removeAttribute('display');districtLayer.removeAttribute('display');
- for(const [i,d] of districts){d.path.classList.toggle('selected',i===selected);d.label.style.display=selected?'none':''}
+ for(const [i,d] of districts){d.path.classList.toggle('selected',i===selected);d.path.setAttribute('aria-pressed',String(i===selected));d.label.style.display=selected?'none':''}
  back.disabled=!selected;picker.value=selected??'';
  if(!selected){
   level.textContent='تهران';zoom(cityBounds);
@@ -237,18 +241,18 @@ function openCase(key){
  heading(c.name,c.question);facts(c.facts);
  if(c.archived){
   const source=document.createElement('a');
-  source.href='#farhang-note';
+  source.href='./index.html#farhang-note';
   source.target='_parent';
   source.textContent='خلاصه و حدود اعتبار گزارش میدان فرهنگ';
   panel.append(source);
  }
  if(String(key)==='8'){
-  const link=document.createElement('a');link.href='#evidence';link.target='_parent';
+  const link=document.createElement('a');link.href='./index.html#evidence';link.target='_parent';
   link.textContent='آزمون SW-06 و موقعیت بازدید';panel.append(link);
  }
  const next=document.createElement('p');next.textContent=c.next;panel.append(next);
  if(c.design_link){
-  const link=document.createElement('a');link.href='#design';link.target='_parent';
+  const link=document.createElement('a');link.href='./index.html#design';link.target='_parent';
   link.textContent='مقایسه‌ی گزینه‌های طراحی پاک‌نژاد';panel.append(link);
  }
 }
