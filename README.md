@@ -40,3 +40,9 @@ The public showcase now states the decision question, compares the archived base
 ## RC3.3.1 — Persian typography and evidence presentation
 
 Vazirmatn v33.003 (100–900 variable weight) is bundled as a first-party-served font asset to support correct Persian shaping, including Persian numerals and word joins. The original source and OFL license are [Vazirmatn](https://github.com/rastikerdar/vazirmatn/tree/v33.003) and `Vazirmatn-OFL.txt`; the font is unmodified. Visible Persian ezafe spelling is made consistent using ZWNJ + Persian yeh (`ه‌ی`). Main page, embedded design case, atlas controls and SVG district numbers share the same typography. Incomplete/failed cases are retained for transparent quality control, distinguished from computed outputs. Research data and engine results are unchanged.
+
+## RC3.4 — پژوهش شهری، از سؤال تا شواهد
+- بازطراحی ویترین و اطلس با هویت تحریریه‌ای، گزارش ساده در نگاه اول و جزئیات پژوهشی در ادامه.
+- پایلوت انقلاب–دانشگاه تهران: مقایسه دو سیاست نمایش شبکه بر اساس همان داده باز OSM، بدون اتصال حدسی یا ادعای مداخله واقعی. فاصله مدل‌شده میان دو گره مشترک ۵۷۸٫۹ و ۱۹٫۱ متر است؛ این اختلاف حساسیت مدل به ثبت گذرگاه است، نه کاهش واقعی سفر. مسیر مستقل دوم فقط در مدل دارای پیاده‌رو ۱۷۶٫۲ متر محاسبه می‌شود.
+- نقشه و برگه خالی کنترل میدانی، همراه با منابع و محدودیت‌ها. بازدید حضوری انجام نشده است.
+- ۳۱ پرونده و ۲۹ نشانگر تاریخی اطلس محفوظ‌اند. آزمون مرورگر Chromium در عرض‌های ۱۳۶۶، ۳۹۰ و ۳۲۰ پیکسل موفق بود. نسخه خصوصی RC2.5 در لینوکس ۴۰۳ آزمون موفق دارد؛ همین نسخه هنوز در ویندوز تأیید نشده است.
