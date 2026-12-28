@@ -4,14 +4,14 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Urban Copilot | کوپایلت برنامه‌ریزی شهری</title>
 <meta name="description" content="دو دموی قابل‌تکرار از مدل شبکه، مقایسه مداخله و انتخاب شواهد در تهران">
-<link rel="stylesheet" href="showcase-v310.css?v=3.10">
+<link rel="stylesheet" href="showcase-v311.css?v=3.11">
 </head>
 <body>
-<a class="skip" href="#decision-desk">رفتن به دموی تصمیم‌یار</a>
+<a class="skip" href="#decision-desk">رفتن به مقایسهٔ گزینه‌ها</a>
 <header class="site-head"><nav class="wrap nav" aria-label="ناوبری اصلی">
 <a class="brand" href="#" aria-label="Urban Copilot"><span class="mark" aria-hidden="true"><svg viewBox="0 0 42 42"><path d="M7 31L21 6l14 25M14 23h14M21 6v30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="7" cy="31" r="3" fill="currentColor"/><circle cx="35" cy="31" r="3" fill="currentColor"/></svg></span><span><b dir="ltr">Urban Copilot</b><small>کوپایلت برنامه‌ریزی شهری</small></span></a>
-<div class="navlinks"><a href="#decision-desk">دموی تصمیم‌یار</a><a href="#access">دسترسی خدمات و مترو</a><a href="#jet-plan">برنامهٔ جت</a><a href="#results">نتایج</a><a href="#demo">اطلس تهران</a><a href="#method">روش</a></div>
-<span class="edition" dir="ltr">RC 3.10</span>
+<div class="navlinks"><a href="#demo">نقشهٔ تهران</a><a href="#decision-desk">مقایسه گزینه‌ها</a><a href="#access">دسترسی خدمات و مترو</a><a href="#results">نتایج</a><a href="#jet-plan">کاربرد و اعتبارسنجی</a><a href="#method">روش</a></div>
+<span class="edition" dir="ltr">RC 3.11</span>
 </nav></header>
 <main>
 <section class="hero">
@@ -19,7 +19,7 @@
 <div><p class="eyebrow"><span class="dot"></span> فناوری و نوآوری | جِت ۲</p>
 <h1>یک نقشه،<br><em>چند تصمیم قابل‌مقایسه.</em></h1>
 <p class="hero-lead">کوپایلت دادهٔ شهری را به گزینه‌های قابل آزمون تبدیل می‌کند: از سنجش دسترسی پیاده تا مقایسهٔ اتصال، مکان‌گزینی و بازبینی فرض شبکه.</p>
-<a class="cta" href="#decision-desk">خودت نتیجه را تغییر بده <span aria-hidden="true">↓</span></a>
+<a class="cta" href="#demo">کاوش نقشه و پرونده‌ها <span aria-hidden="true">↓</span></a>
 </div>
 <aside class="hero-proof" aria-label="دامنه و اعتبار پروژه">
 <div class="hero-proof-head"><span>خروجی‌های ثبت‌شده</span><span dir="ltr">TEHRAN / RESEARCH</span></div>
@@ -30,9 +30,11 @@
 </div>
 </section>
 <div class="wrap core">
+<section id="demo" class="atlas" aria-labelledby="atlas-title"><div class="section-top"><div><p class="eyebrow dark">۰۱ / اطلس تعاملی</p><h2 id="atlas-title">تهران، از مقیاس شهر تا مسیر پیاده</h2></div><p>کاوش منطقه‌ها، نقاط مطالعه و شش نقشهٔ محلی؛ هر پرونده همراه با شواهد و نتیجهٔ ثبت‌شده.</p></div>
+<div id="atlas-fold" class="atlas-shell"><iframe id="atlas-frame" title="اطلس تعاملی شهر تهران و پرونده‌های محلی" src="atlas-22.html?rc=3.11" data-src="atlas-22.html?rc=3.11"></iframe></div></section>
 <section id="decision-desk" class="workbench" aria-labelledby="desk-title">
 <span class="anchor-alias" id="design"></span><span class="anchor-alias" id="pak-compare"></span><span class="anchor-alias" id="enqelab-pilot"></span>
-<div class="section-top"><div><p class="eyebrow dark">۰۱ / کارگاه تصمیم</p><h2 id="desk-title">دو مسئله، یک موتور مقایسه</h2></div><p>پرونده، گزینه و سیاست شبکه را تغییر بده؛ مسیرهای مدل و پاسخ عددی هم‌زمان عوض می‌شوند.</p></div>
+<div class="section-top"><div><p class="eyebrow dark">۰۲ / کارگاه تصمیم</p><h2 id="desk-title">دو مسئله، یک موتور مقایسه</h2></div><p>انتخاب پرونده، گزینه و فرض شبکه، مسیر مدل و خروجی عددی را هم‌زمان تغییر می‌دهد.</p></div>
 <div class="case-tabs" role="group" aria-label="انتخاب پرونده"><button class="case-tab" type="button" data-case="pak" aria-pressed="true"><span class="case-no">۰۱</span><span><b>پاک‌نژاد</b><small>مقایسهٔ مداخله و حداقل هدف</small></span><span class="tab-arrow">↙</span></button><button class="case-tab" type="button" data-case="enq" aria-pressed="false"><span class="case-no">۰۲</span><span><b>انقلاب و دانشگاه تهران</b><small>کنترل کیفیت شبکهٔ پیاده</small></span><span class="tab-arrow">↙</span></button></div>
 <div class="studio">
 <div class="studio-controls">
@@ -45,7 +47,7 @@
 </div></fieldset>
 <fieldset><legend>۲. فرض عبور پیاده</legend><div class="segmented" id="pak-policies"><button type="button" data-policy="screening" aria-pressed="true">غربالگری شبکه</button><button type="button" data-policy="explicit" aria-pressed="false">فقط مسیر صریح پیاده</button></div></fieldset>
 <div class="target-control">
-<label for="threshold">۳. حداقل کاهش مطلوب شما <output id="threshold-value" for="threshold">۵۰۰ متر</output></label>
+<label for="threshold">۳. حداقل کاهش مطلوب <output id="threshold-value" for="threshold">۵۰۰ متر</output></label>
 <input id="threshold" type="range" min="0" max="800" value="500" step="10" aria-label="حداقل کاهش مطلوب به متر">
 <div class="range-labels"><span>۰ متر</span><span>۸۰۰ متر</span></div>
 </div>
@@ -67,11 +69,11 @@
 <div class="more-details"><details id="case-details"><summary>روش و منبع دادهٔ این دمو <span>+</span></summary><div id="baseline-vs-model" class="model-explain"><article><b>وضع مرجع</b><p id="baseline-detail">قطعهٔ ثبت‌شده با محدودیت دسترسی، بدون تغییر در شبکه.</p></article><article><b>بازاجرای مقایسه‌ای همان موتور</b><p id="model-detail">همان داده، همان دو گره؛ فقط فرض عبور از قطعه تغییر کرده است.</p></article></div><p id="source-detail"></p><p><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors | ODbL 1.0</a> · <a href="crossing-audit-2026-12-28.json" download>شمارش تکمیلی گذرگاه‌ها</a> · <a href="crossing-audit-ODbL-1.0.txt" download>مجوز داده</a></p></details></div>
 </section>
 <section id="access" class="access-study">
-<div class="section-top"><div><p class="eyebrow dark">۰۲ / سنجش دسترسی واقعی در مدل</p><h2>از یک نقطه تا مدرسه، خدمات و مترو</h2></div><p>فاصلهٔ مستقیم و مسیر شبکه از یک مبدأ مشخص با دادهٔ ثبت‌شده، نه یک امتیاز مبهم برای کل محله.</p></div>
+<div class="section-top"><div><p class="eyebrow dark">۰۳ / سنجش دسترسی در مدل</p><h2>از یک نقطه تا مدرسه، خدمات و مترو</h2></div><p>فاصلهٔ مستقیم و مسیر شبکه از یک مبدأ مشخص با دادهٔ ثبت‌شده، نه یک امتیاز مبهم برای کل محله.</p></div>
 <div class="access-tabs" role="group" aria-label="انتخاب محدوده دسترسی"><button type="button" data-access="vanak" aria-pressed="true"><b>میدان ونک</b><small>خدمات روزمره و آموزش</small></button><button type="button" data-access="metro" aria-pressed="false"><b>دانشگاه تهران تا مترو</b><small>ورودی غربی ایستگاه تئاتر شهر</small></button></div>
 <div class="access-panel">
 <div class="access-controls">
-<p class="micro" id="access-origin">مبدأ: مختصات ثبت‌شده میدان ونک</p><h3 id="access-title">چه خدماتی واقعاً در دسترس مدل هستند؟</h3>
+<p class="micro" id="access-origin">مبدأ: مختصات ثبت‌شده میدان ونک</p><h3 id="access-title">دسترسی شبکه به خدمات ثبت‌شده</h3>
 <div id="vanak-access-options"><div class="education-stats"><div><strong>۸</strong><small>مقصد آموزشی ثبت‌شده در بافر ۵۰۰ متر</small></div><div><strong>۶ از ۸</strong><small>در شبکه حداکثر ۴۰۰ متر، اتصال حداکثر ۳۰ متر</small></div></div>
 <fieldset><legend>مقصد را انتخاب کنید</legend><div class="choice-stack" id="access-targets">
 <button type="button" data-target="education" aria-pressed="true"><span>پژوهشکده سرطان معتمد</span><small>آموزشی · OSM college</small></button>
@@ -80,7 +82,7 @@
 <button type="button" data-target="bus" aria-pressed="false"><span>ایستگاه اتوبوس نزدیک میدان</span><small>حمل‌ونقل عمومی · نام ثبت نشده</small></button>
 </div></fieldset></div>
 <div id="metro-access-options" hidden><div class="metro-context"><b>مسیر ثابت B → M</b><p>B گرهٔ پیاده‌رو مقابل سردر دانشگاه است؛ M ورودی غربی ایستگاه مترو تئاتر شهر، تأییدشده در رابطهٔ OSM ایستگاه.</p></div><div class="education-stats"><div><strong>۸۴۵٫۸</strong><small>متر مسیر شبکهٔ غربالگری</small></div><div><strong>۸۵۳٫۶</strong><small>متر مسیر صریح پیاده</small></div></div><div class="crossing-note" id="metro-crossing-note"><b>گره‌های عبور ثبت‌شده</b><p id="metro-crossing-text">۸ گره عبور و ۳ خط گذرگاه علامت‌دار در مسیر غربالگری.</p></div></div>
-<fieldset><legend>روش سنجش را تغییر بده</legend><div class="segmented access-mode"><button type="button" data-access-mode="direct" aria-pressed="false">خط مستقیم هندسی</button><button type="button" data-access-mode="network" aria-pressed="true">مسیر شبکه پیاده</button><button type="button" data-access-mode="explicit" id="access-explicit" aria-pressed="false" hidden>مسیر صریح پیاده</button></div></fieldset>
+<fieldset><legend>روش سنجش</legend><div class="segmented access-mode"><button type="button" data-access-mode="direct" aria-pressed="false">خط مستقیم هندسی</button><button type="button" data-access-mode="network" aria-pressed="true">مسیر شبکه پیاده</button><button type="button" data-access-mode="explicit" id="access-explicit" aria-pressed="false" hidden>مسیر صریح پیاده</button></div></fieldset>
 <details class="access-detail"><summary>منبع و شیوه اندازه‌گیری</summary><p id="access-source">ونک، خروجی آرشیوی ۲۶ دسامبر ۲۰۲۶ از OSM؛ مبدأ 35.7575611, 51.4099618. فاصله شبکه از نقطه اتصال روی معبر تا نقطه اتصال مقصد است؛ فاصله مستقیم بین مختصات مبدأ و مقصد است. جابه‌جایی اتصال‌ها جدا ثبت شده است.</p><p><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors | ODbL 1.0</a></p></details>
 </div>
 <div class="access-output" aria-live="polite">
@@ -91,32 +93,31 @@
 </div>
 </div>
 </section>
-<section id="jet-plan" class="jet-plan">
-<div class="section-top"><div><p class="eyebrow dark">۰۳ / برنامهٔ جت ۲ · فناوری و نوآوری</p><h2>از دمو تا پایلوت قابل ارزیابی</h2></div><p>هدف ما بهبود تصمیم‌گیری حمل‌ونقل پایدار است: کمک به کارشناس برای انتخاب گزینه‌ای که شواهد بیشتری دارد، با زمان تحلیل کمتر و بدون حذف نیاز گروه‌های مختلف.</p></div>
-<div class="jet-banner"><div><p class="micro">ارزش پیشنهادی کوپایلت</p><h3>قبل از اجرای مداخله، انتخاب بین گزینه‌ها را قابل‌دفاع کنیم.</h3><p>طراح می‌تواند مسئله و مکان را تعیین کند، شواهد شبکه را ببیند، گزینه را با معیار خودش مقایسه کند و مشخص کند چه بررسی‌ای برای ادامهٔ تصمیم لازم است.</p></div><div class="jet-output"><strong>سه خروجی فعلی</strong><span>۰۱ · نقشهٔ مکانی و مسیر قابل بازبینی</span><span>۰۲ · مقایسهٔ کمی گزینه‌ها</span><span>۰۳ · گزارش تصمیم و منشأ داده</span></div></div>
-<div class="jet-grid">
-<article><div class="jet-step"><b>۰۱</b><span>آمادهٔ نمایش</span></div><h3>دموی عملی برای داور</h3><p>پاک‌نژاد: مقایسه سه گزینه با یک معیار؛ انقلاب: کنترل توپولوژی؛ ونک و مترو: سنجش دسترسی. داور می‌تواند ورودی انتخابی را تغییر دهد و خروجی را ببیند.</p><a href="#decision-desk">شروع دموی تصمیم‌یار ↓</a></article>
-<article><div class="jet-step"><b>۰۲</b><span>پایلوت پیشنهادی</span></div><h3>یک محدودهٔ قابل بررسی</h3><p>انقلاب ـ دانشگاه تهران: پیوستگی پیاده‌رو، گذرگاه‌ها، موانع BRT، دسترسی افراد کم‌توان و ورودی ایستگاه را برای یک یا چند مسیر ثابت، از محل امن و مجاز بررسی کنیم.</p><a href="#access">نمونه مسیر تا مترو ↓</a></article>
-<article><div class="jet-step"><b>۰۳</b><span>سنجش ارزش</span></div><h3>مقایسه دستی و کوپایلت</h3><p>یک مسئله و داده مشترک؛ زمان رسیدن به گزارش، تطابق طول پیمایش با کنترل میدانی و پوشش گذرگاه‌های تأییدشده را ثبت کنیم. میزان بهبود، پس از پایلوت گزارش می‌شود.</p><span class="jet-kpi">زمان تحلیل · اختلاف فاصله · کامل بودن شواهد</span></article>
-<article><div class="jet-step"><b>۰۴</b><span>مسیر همکاری نهادی</span></div><h3>آزمون با دادهٔ شهرداری</h3><p>در صورت همکاری، لایه‌های رسمی معابر، کاربری زمین، گذرگاه و دسترسی را وارد و تطبیق می‌کنیم؛ خروجی قابل بازبینی برای طراح و سازمان ترافیک تهیه می‌شود.</p><span class="jet-kpi">لایهٔ رسمی · کنترل کیفیت · گزارش قابل بازتولید</span></article>
-</div>
-<details class="jet-demo"><summary>سناریوی ارائهٔ سه‌دقیقه‌ای به داور</summary><ol><li><b>۰:۰۰</b> مسئله دسترسی پیاده در پاک‌نژاد را تعریف کن.</li><li><b>۰:۴۵</b> دو نقطه و مسیرهای واقعی مدل را نشان بده.</li><li><b>۱:۳۰</b> گزینه و آستانه را تغییر بده، نتیجه و کنترل شبکهٔ انقلاب را مقایسه کن.</li><li><b>۲:۱۵</b> برنامهٔ پایلوت و معیار سنجش زمان و قابلیت اتکا را توضیح بده.</li></ol></details>
-<p class="jet-scope">این برنامهٔ پیشنهادی ما برای محور فناوری و نوآوری است؛ نه ادعای اجرای میدانی یا تأیید رسمی شهرداری.</p>
-</section>
+
 <section id="results" class="results">
 <div class="section-top"><div><p class="eyebrow dark">۰۴ / نتیجه‌های پژوهشی</p><h2>از مسئلهٔ واقعی تا خروجی مشخص</h2></div><p>نمونه‌های مستقلِ ثبت‌شده از سه کاربرد موتور؛ سنجه‌های مدل، نه اثر میدانی.</p></div>
 <div class="results-grid">
-<article class="result-card" id="evidence"><p class="micro">کنترل فرض شبکه | وحیدیه</p><h3>اصلاح قید حرکت عابر</h3><div class="result-metric">۲۸۱ <small>متر</small></div><p class="result-label">تفاوت پس از اصلاح یک فرض</p><div class="mini-chart" role="img" aria-label="۱۰۱۶ در برابر ۷۳۵ متر"><div><span>اولیه · ۱٬۰۱۶</span><i style="--w:100%"></i></div><div><span>اصلاح · ۷۳۵</span><i style="--w:72.34%"></i></div></div><details class="result-detail"><summary>فرق دو مدل و شاهد</summary><p>مبدأ و فروشگاه ثابت، SW-06 در وحیدیه: پیش از اصلاح، قید جهت حرکت خودرو به عابر هم تعمیم داده می‌شد؛ بعد از اصلاح قواعد عابر، همان شبکه مسیر ۷۳۵ متری را به جای ۱٬۰۱۶ متر محاسبه کرد. این پیشرفت در مدل است، نه کوتاه‌کردن واقعی راه. <a href="#demo">موقعیت در اطلس همین صفحه</a>.</p></details></article>
+<article class="result-card" id="evidence"><p class="micro">کنترل فرض شبکه | وحیدیه</p><h3>اصلاح قید حرکت عابر</h3><div class="result-metric">۲۸۱ <small>متر</small></div><p class="result-label">تفاوت پس از اصلاح یک فرض</p><div class="mini-chart" role="img" aria-label="۱۰۱۶ در برابر ۷۳۵ متر"><div><span>اولیه · ۱٬۰۱۶</span><i style="--w:100%"></i></div><div><span>اصلاح · ۷۳۵</span><i style="--w:72.34%"></i></div></div><details class="result-detail"><summary>تفاوت فرض‌ها و شاهد</summary><p>مبدأ و فروشگاه ثابت، SW-06 در وحیدیه: پیش از اصلاح، قید جهت حرکت خودرو به عابر هم تعمیم داده می‌شد؛ بعد از اصلاح قواعد عابر، همان شبکه مسیر ۷۳۵ متری را به جای ۱٬۰۱۶ متر محاسبه کرد. این پیشرفت در مدل است، نه کوتاه‌کردن واقعی راه. <a href="#demo">موقعیت در اطلس همین صفحه</a>.</p></details></article>
 <article class="result-card" id="rc2"><p class="micro">مقایسه مکان خدمت | ونک</p><h3>دسترسی به خدمت آموزشی</h3><div class="result-metric">۱۵ <small>متر</small></div><p class="result-label">اختلاف فاصله در گزینهٔ فرضی</p><div class="mini-chart" role="img" aria-label="۲۰۷ در برابر ۱۹۲ متر"><div><span>پایه · ۲۰۷</span><i style="--w:100%"></i></div><div><span>فرضی · ۱۹۲</span><i style="--w:92.75%"></i></div></div><details class="result-detail"><summary>جزئیات مکان‌گزینی</summary><p>پایه: نزدیک‌ترین مقصد آموزشی ثبت‌شده در میدان ونک، ۲۰۷ متر. گزینه فرضی: افزودن یک خدمت به شبکه موجود، ۱۹۲ متر. در همان بافر ۵۰۰ متری، شمار خدمات آموزشی در فاصلهٔ شبکه‌ای حداکثر ۴۰۰ متر با اتصال حداکثر ۳۰ متر از ۶ به ۷ می‌رسد. زمین و ظرفیت گزینه فرضی ارزیابی نشده‌اند.</p><a href="#access">دیدن دسترسی فعلی خدمات در همین صفحه</a></details></article>
 <article class="result-card" id="early-cases"><span id="farhang-note" class="anchor-alias"></span><p class="micro">استخراج و اتصال خدمات | شهرری</p><h3>از موجودی خدمات تا شبکه</h3><div class="result-metric">۸۶ <small>از ۸۸</small></div><p class="result-label">مقصد ثبت‌شده با اتصال مدل</p><div class="mini-chart" role="img" aria-label="۸۶ مقصد از ۸۸ مقصد ثبت‌شده"><div><span>موجودی · ۸۸</span><i style="--w:100%"></i></div><div><span>متصل · ۸۶</span><i style="--w:97.73%"></i></div></div><details class="result-detail"><summary>جزئیات شهرری و میدان فرهنگ</summary><p>میدان شهرری: ۸۶ از ۸۸ مقصد در بافر ۵۰۰ متر با اتصال مجاز در بازپخش مدل؛ میانه فاصله شبکه ۲۵۶ متر و صدک ۹۰ برابر ۶۲۷ متر در گزارش آرشیوی. میدان فرهنگ: ۶۲ از ۶۶ مقصد با اتصال مجاز در همان شعاع؛ بازتولید امتیاز تاریخی کامل نیست. <a href="#demo">نمای محلی در اطلس</a>.</p></details></article>
 </div>
 </section>
-<section id="demo" class="atlas"><div class="section-top"><div><p class="eyebrow dark">۰۵ / اطلس شواهد</p><h2>پرونده‌ها روی نقشهٔ تهران</h2></div><p>۳۱ پرونده در ۱۵ منطقه، ۲۹ نشانگر و شش نقشهٔ محلی تعاملی. مناطق را همین‌جا بررسی کنید.</p></div>
-<details id="atlas-fold"><summary><span>باز کردن نقشهٔ تعاملی و انتخاب منطقه</span><span aria-hidden="true">＋</span></summary><div class="atlas-inner"><iframe id="atlas-frame" title="اطلس ۲۲ منطقه تهران" data-src="atlas-22.html?rc=3.10" loading="lazy"></iframe></div></details><p class="small">اطلس کامل در همین صفحه باز می‌شود؛ همهٔ پرونده‌ها، لایه‌ها و نقشه‌های محلی در دسترس‌اند.</p></section>
+
+<section id="jet-plan" class="jet-plan">
+<div class="section-top"><div><p class="eyebrow dark">۰۵ / کاربرد و مسیر اعتبارسنجی</p><h2>از تحلیل شهری تا تصمیم مستند</h2></div><p>کوپایلت برای مقایسه مداخله، تحلیل دسترسی و ارزیابی گزینه‌های مبتنی بر داده طراحی شده است.</p></div>
+<div class="jet-banner"><div><p class="micro">ارزش پیشنهادی</p><h3>مقایسهٔ شفاف گزینه‌ها پیش از اجرای مداخله</h3><p>شبکهٔ مکانی، مسیرهای قابل بازبینی و معیارهای تصمیم در یک محیط مشترک قرار می‌گیرند. هدف، کاهش زمان تحلیل و افزایش قابلیت اتکای گزارش است؛ اندازهٔ بهبود در پایلوت سنجیده خواهد شد.</p></div><div class="jet-output"><strong>خروجی‌های فعلی</strong><span>۰۱ · نقشه و مسیر مستند</span><span>۰۲ · مقایسهٔ کمی گزینه‌ها</span><span>۰۳ · گزارش تصمیم و منشأ داده</span></div></div>
+<div class="jet-grid">
+<article><div class="jet-step"><b>۰۱</b><span>قابلیت موجود</span></div><h3>ارزیابی گزینه‌های شهری</h3><p>مقایسهٔ سه گزینه در پاک‌نژاد، کنترل بازنمایی شبکه در انقلاب و سنجش دسترسی به خدمات و مترو با خروجی‌های بازاجرای موتور.</p><a href="#decision-desk">مقایسهٔ گزینه‌ها ↓</a></article>
+<article><div class="jet-step"><b>۰۲</b><span>پایلوت پیشنهادی</span></div><h3>پیاده‌روی در محور انقلاب</h3><p>پیوستگی پیاده‌رو، گذرگاه، موانع BRT، دسترسی افراد کم‌توان و ورودی ایستگاه در مسیرهای ثابت، با تطبیق برداشت میدانی و مدل شبکه.</p><a href="#access" data-open-access="metro">مسیر دانشگاه تا مترو ↓</a></article>
+<article><div class="jet-step"><b>۰۳</b><span>شاخص ارزیابی</span></div><h3>کارایی و قابلیت اتکا</h3><p>مقایسهٔ تحلیل دستی و کوپایلت با مسئله و داده مشترک؛ سنجش زمان تهیهٔ گزارش، اختلاف فاصله با کنترل میدانی و پوشش گذرگاه‌های تأییدشده.</p><span class="jet-kpi">زمان تحلیل · اختلاف فاصله · پوشش شواهد</span></article>
+<article><div class="jet-step"><b>۰۴</b><span>توسعهٔ نهادی</span></div><h3>همکاری با نهادهای شهری</h3><p>تطبیق لایه‌های رسمی معابر، کاربری زمین، گذرگاه و دسترسی در صورت دسترسی مجاز به داده؛ تهیهٔ خروجی بازبینی‌پذیر برای طراح و سازمان ترافیک.</p><span class="jet-kpi">داده رسمی · کنترل کیفیت · بازتولیدپذیری</span></article>
+</div>
+<p class="jet-scope">پایلوت و همکاری نهادی برنامهٔ توسعه هستند؛ خروجی‌های موجود از دادهٔ ثبت‌شده و بازاجرای مدل به دست آمده‌اند.</p>
+</section>
 <section id="method" class="method"><span id="tech" class="anchor-alias"></span><div class="section-top"><div><p class="eyebrow dark">۰۶ / چگونه کار می‌کند</p><h2>از ورودی مکانی تا مقایسهٔ قابل بررسی</h2></div><a href="#method-notes">داده و روش ↓</a></div>
 <div class="method-flow"><div><b>۰۱</b><span>مسئله و محدوده</span></div><div><b>۰۲</b><span>داده و گراف شبکه</span></div><div><b>۰۳</b><span>محاسبه و مقایسه</span></div><div><b>۰۴</b><span>گزارش تصمیم</span></div></div>
 <div id="method-notes" class="method-brief"><p><b>یک موتور، چند ورودی و فرض.</b> همهٔ مقایسه‌ها با همان موتور و دادهٔ مشخص انجام می‌شوند. «وضع ثبت‌شده» مرجع قبل از تغییر فرض یا گزینه است. خط مستقیم نیز فقط یک فاصلهٔ هندسی برای مقایسه است، نه موتور جداگانه. نتایج مستقل میدان و وضعیت روز، مرحلهٔ اعتبارسنجی هستند.</p><p><b>منابع:</b> OpenStreetMap میدان ونک ۲۶ دسامبر ۲۰۲۶، انقلاب ۲۷ دسامبر و بازاجرای آرشیوی پاک‌نژاد؛ <a href="https://www.openstreetmap.org/copyright">انتساب و مجوز ODbL</a>. <a href="crossing-audit-2026-12-28.json" download>دادهٔ ممیزی تکمیلی گذرگاه‌ها</a> · <a href="Estedad-OFL.txt" download>مجوز فونت</a>.</p></div><p class="method-note">این ویترین خروجی‌های بازاجرای واقعی موتور را نمایش می‌دهد و معیار انتخاب را تعاملی روی همان خروجی‌ها اعمال می‌کند. اجرای تازه و ورود داده‌های خصوصی در موتور مستقل انجام می‌شود.</p></section>
 </div>
-</main><footer><div class="wrap footer-wrap"><span dir="ltr">URBAN COPILOT · RC3.10</span><a href="#method-notes">روش و منابع</a><span>نمونهٔ پژوهشی برنامه‌ریزی شهری</span></div></footer>
-<dialog id="map-dialog" aria-label="نمای بزرگ نقشه"><div class="dialog-head"><b id="dialog-title">نقشهٔ مسیر انتخابی</b><button type="button" id="close-map">بستن ×</button></div><div id="map-dialog-content"></div></dialog><script src="showcase-v310.js?v=3.10"></script>
+</main><footer><div class="wrap footer-wrap"><span dir="ltr">URBAN COPILOT · RC3.11</span><a href="#method-notes">روش و منابع</a><span>نمونهٔ پژوهشی برنامه‌ریزی شهری</span></div></footer>
+<dialog id="map-dialog" aria-label="نمای بزرگ نقشه"><div class="dialog-head"><b id="dialog-title">نقشهٔ مسیر انتخابی</b><button type="button" id="close-map">بستن ×</button></div><div id="map-dialog-content"></div></dialog><script src="showcase-v311.js?v=3.11"></script>
 </body></html>

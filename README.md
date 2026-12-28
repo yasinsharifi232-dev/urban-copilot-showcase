@@ -67,3 +67,8 @@ The single-page showcase restores the project-specific JET demonstration, bounde
 
 ## RC3.10 — legible maps and Persian typography
 Four route maps now display selected street names from the original OSM ways, placed using the same local metric projection as the actual routes. Geometry, scale bars, endpoint coordinates, route values and crossing evidence are unchanged. Estedad variable font (OFL 1.1, from the official Google Fonts distribution) replaces the stylized display/body pairing; the map key and labels share the font, and the atlas keeps all existing data and cases.
+
+### RC3.11 — map-first product interface
+- Atlas is embedded and open near the top of the same page. Direct study selectors, city research-point selection, layer controls, zoom/reset, and per-feature source cards use the existing archival datasets; no new paths, destinations or field claims were invented.
+- JET presentation instructions are removed; the product roadmap distinguishes existing outputs from proposed validation and institutional data integration.
+- All existing decision and access comparisons, provenance, research cases, archival records, and original SVG route geometry are retained.
