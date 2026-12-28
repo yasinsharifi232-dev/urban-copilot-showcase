@@ -1,0 +1,89 @@
+{
+  "bbox": [
+    51.389,
+    35.696,
+    51.405,
+    35.71
+  ],
+  "crossing_nodes": {
+    "direct_field_present_counts": {
+      "crossing:island": 6,
+      "incline": 0,
+      "kerb": 1,
+      "kerb:height": 0,
+      "lit": 0,
+      "surface": 0,
+      "tactile_paving": 0,
+      "wheelchair": 0,
+      "width": 0
+    },
+    "marking_tag_source_counts": {
+      "explicit": 132,
+      "legacy": 20,
+      "missing": 71
+    },
+    "marking_value_counts": {
+      "lines:paired": 2,
+      "no": 9,
+      "unknown": 71,
+      "yes": 66,
+      "zebra": 73,
+      "zebra:paired": 2
+    },
+    "n": 223,
+    "signal_tag_source_counts": {
+      "explicit": 9,
+      "legacy": 163,
+      "missing": 51
+    },
+    "signal_value_counts": {
+      "no": 143,
+      "unknown": 51,
+      "yes": 29
+    }
+  },
+  "crossing_ways": {
+    "direct_field_present_counts": {
+      "crossing:island": 0,
+      "incline": 0,
+      "kerb": 0,
+      "kerb:height": 0,
+      "lit": 16,
+      "surface": 31,
+      "tactile_paving": 0,
+      "wheelchair": 0,
+      "width": 0
+    },
+    "marking_tag_source_counts": {
+      "explicit": 71,
+      "missing": 18
+    },
+    "marking_value_counts": {
+      "no": 1,
+      "unknown": 18,
+      "yes": 68,
+      "zebra": 1,
+      "zebra:paired": 1
+    },
+    "n": 89,
+    "signal_tag_source_counts": {
+      "legacy": 79,
+      "missing": 10
+    },
+    "signal_value_counts": {
+      "no": 63,
+      "unknown": 10,
+      "yes": 16
+    }
+  },
+  "exact_way_endpoint_audit": {
+    "n_distinct_crossing_nodes_exactly_referenced": 140,
+    "n_ways_with_at_least_one_endpoint_kerb_evidence": 3,
+    "n_ways_with_both_endpoint_kerb_evidence": 1,
+    "n_ways_with_both_endpoint_tactile_evidence": 0,
+    "n_ways_with_exact_crossing_node_ref": 77
+  },
+  "excluded_partial_ways": 3,
+  "interpretation": "Different OSM object representations may describe the same physical crossing; counts must not be added as unique crossings. Unknown = not tagged, not physically absent.",
+  "road_context_ways": 378
+}
