@@ -55,3 +55,6 @@ The Enqelab desk also displays a separately labeled supplementary crossing-attri
 
 ## RC3.6 — میز تصمیم یکپارچه
 The main showcase now embeds the decision desk in its own page, with in-page case links and responsive height. The old desk URL redirects to the same section. Maps, archived results, evidence, downloads, and private engine boundaries are unchanged. Collapsible notes and sources keep the first reading area compact.
+
+## RC3.7 — نتیجه‌محور
+The primary showcase now demonstrates selected route outputs and comparison between alternatives, instead of duplicating descriptive research notes. Paknezhad route geometry was replayed from RC2.6 (unchanged input SHA256), with alternative and graph-policy controls and a live user-selected threshold applied to the archived distances. The Enqelab pilot exposes both D–E and A–B native-node pairs and switches between the actual two archived graph routes. No new route is fabricated or computed in the public frontend. Maps are local metric renderings of the verified model geometry derived from OSM, with attribution; reference cases were retained in research.html and the original atlas remains unchanged. Export includes selected evidence, comparison and scope.
