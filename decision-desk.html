@@ -3,7 +3,16 @@
 <head>
 <meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>میز تصمیم | Urban Copilot</title>
-<link rel="stylesheet" href="decision-desk.css">
+<link rel="stylesheet" href="decision-desk.css?v=3.6">
+<script>
+(() => {
+ const q=new URLSearchParams(location.search);
+ if(q.get('embed')==='1'){document.documentElement.classList.add('embedded');return;}
+ const dest=new URL('index.html',location.href);
+ if(['pak','enq'].includes(q.get('case')))dest.searchParams.set('case',q.get('case'));
+ dest.hash='decision-desk';location.replace(dest.href);
+})();
+</script>
 </head>
 <body>
 <a class="skip" href="#case-title">رفتن به پرونده انتخابی</a>
@@ -19,10 +28,10 @@
 </div>
 <div class="known-grid"><section class="known" aria-labelledby="known-title"><h3 id="known-title">۳. چه می‌دانیم؟</h3><ul id="known-list"></ul></section><section class="unknown" aria-labelledby="unknown-title"><h3 id="unknown-title">چه نمی‌دانیم؟</h3><ul id="unknown-list"></ul></section></div>
 <section id="supplementary-evidence" class="supplementary" aria-labelledby="supplementary-title" hidden><p class="folio">برداشت مکمل · روز بعد و محدوده متفاوت</p><h3 id="supplementary-title">شکاف اطلاعات دسترس‌پذیری گذرگاه‌ها</h3><div id="supplementary-text"></div><p><a href="crossing-audit-2026-12-28.json" download>جدول شمارش دقیق (JSON) ↓</a> · <a href="https://api.openstreetmap.org/api/0.6/map.json?bbox=51.389,35.696,51.405,35.710" target="_blank" rel="noopener">منبع OSM</a> · <a href="crossing-audit-ODbL-1.0.txt">مجوز ODbL 1.0</a></p></section>
-<section class="memo" aria-labelledby="memo-title"><div class="memo-head"><p class="folio">فرم یادداشت</p><h3 id="memo-title">۴. گام بعدِ پژوهش</h3><p id="next-action" class="next-action"></p></div>
+<details class="memo embedded-fold" id="memo-fold" open><summary>ثبت یادداشت پژوهش و دریافت خروجی</summary><div class="memo-head"><p class="folio">فرم یادداشت</p><h3 id="memo-title">۴. گام بعدِ پژوهش</h3><p id="next-action" class="next-action"></p></div>
 <div class="memo-grid"><form id="decision-form"><fieldset><legend>شواهدی که برای گردآوری انتخاب می‌کنید</legend><p class="helper">تیک یعنی «برای گردآوری یا کنترل انتخاب شد»، نه «تأیید شد».</p><div id="checks"></div></fieldset><label for="decision-state">وضعیت پیشنهادی بررسی</label><select id="decision-state"><option value="field">کنترل و برداشت میدانی</option><option value="official">دریافت داده یا مجوز معتبر</option><option value="defer">تعویق تصمیم؛ شاهد کافی نیست</option></select><label for="notes">یادداشت یا دلیل انتخاب (اختیاری)</label><textarea id="notes" rows="4" maxlength="1200" placeholder="مثلاً چه شاهدی تعیین می‌کند که گزینه بعدی قابل بررسی باشد؟"></textarea><small class="helper">یادداشت فقط در همین تب می‌ماند؛ برای نگهداری، فایل خروجی بگیرید. چیزی به سرور ارسال نمی‌شود.</small></form><aside class="memo-preview" aria-labelledby="preview-title"><h4 id="preview-title">خلاصه قابل تحویل به همکار</h4><p class="stamp">پیش‌نویس · تصمیم اجرایی نیست</p><dl id="memo-summary"></dl><div class="memo-actions"><button id="export-memo" type="button">دریافت یادداشت متنی <span aria-hidden="true">↓</span></button><button id="print-memo" class="outline" type="button">چاپ / ذخیره PDF</button></div><p id="download-status" role="status" class="helper"></p></aside></div>
-</section>
-<section class="source-panel" aria-labelledby="sources-title"><h3 id="sources-title">منشأ شواهد و پرونده اصلی</h3><p id="data-source"></p><ul id="source-links"></ul><p class="helper">© مشارکت‌کنندگان OpenStreetMap، ODbL 1.0. داده‌های گذشته، تأیید وضعیت امروز نیستند.</p></section>
+</details>
+<details class="source-panel embedded-fold" id="source-fold" open><summary>منشأ شواهد و پرونده اصلی</summary><h3 id="sources-title">منشأ شواهد و پرونده اصلی</h3><p id="data-source"></p><ul id="source-links"></ul><p class="helper">© مشارکت‌کنندگان OpenStreetMap، ODbL 1.0. داده‌های گذشته، تأیید وضعیت امروز نیستند.</p></details>
 </article>
 <noscript><p class="limit">برای ثبت یادداشت، جاوااسکریپت مرورگر لازم است. <a href="index.html#design">پرونده پاک‌نژاد</a> و <a href="index.html#enqelab-pilot">پایلوت انقلاب</a> بدون این فرم نیز قابل مطالعه‌اند.</p></noscript>
 </main><footer><div class="shell">Urban Copilot · نمونه پژوهشی · مسیر محاسباتی خصوصی جداگانه است.</div></footer>
@@ -35,5 +44,5 @@
 <g class="scenario"><circle cx="321.8" cy="590.8" r="13" fill="#ecaa61" stroke="#74390c" stroke-width="2"/><text x="247.8" y="572.8">مجاورت بوستان</text></g>
 </svg>
 </template>
-<script src="decision-desk.js"></script>
+<script src="decision-desk.js?v=3.6"></script>
 </body></html>

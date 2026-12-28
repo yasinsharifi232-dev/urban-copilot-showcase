@@ -111,10 +111,16 @@ function render(){
   el('source-links').replaceChildren(...c.links.map(([text,href])=>{const li=document.createElement('li'),a=document.createElement('a');a.textContent=text;a.href=href;if(href.startsWith('https:')){a.target='_blank';a.rel='noopener';}li.append(a);return li;}));
   updateMemo();
 }
-el('case-select').addEventListener('change',event=>{
-  if(!Object.hasOwn(cases,event.target.value))return;
-  active=event.target.value;const url=new URL(location.href);url.searchParams.set('case',active);history.replaceState(null,'',url);render();
-});
+const embedded = document.documentElement.classList.contains('embedded');
+const parentOrigin = location.origin==='null' ? '*' : location.origin;
+function selectCase(value){
+  if(!Object.hasOwn(cases,value))return;
+  active=value;const url=new URL(location.href);url.searchParams.set('case',active);
+  try{history.replaceState(null,'',url);}catch(_){/* local file mode */}
+  render();
+  if(embedded) parent.postMessage({type:'copilot-desk-case',value:active},parentOrigin);
+}
+el('case-select').addEventListener('change',event=>selectCase(event.target.value));
 el('decision-state').addEventListener('change',event=>{draft[active].status=event.target.value;updateMemo();});
 el('notes').addEventListener('input',event=>{draft[active].notes=event.target.value;updateMemo();});
 el('decision-form').addEventListener('submit',event=>event.preventDefault());
@@ -141,3 +147,23 @@ el('export-memo').addEventListener('click',()=>{
 });
 el('print-memo').addEventListener('click',()=>window.print());
 render();
+if(embedded){
+  el('memo-fold').open=false;
+  el('source-fold').open=false;
+  const tellHeight=()=>parent.postMessage({type:'copilot-desk-size',height:Math.ceil(document.body.getBoundingClientRect().height+2)},parentOrigin);
+  const observer=new ResizeObserver(tellHeight);observer.observe(document.body);
+  window.addEventListener('resize',tellHeight);window.addEventListener('load',tellHeight);
+  document.fonts?.ready.then(tellHeight);
+  document.addEventListener('click',e=>{
+    const a=e.target.closest('a[href]');if(!a)return;
+    const url=new URL(a.getAttribute('href'),location.href);
+    if(url.pathname.endsWith('/index.html')&&url.hash){
+      e.preventDefault();parent.postMessage({type:'copilot-desk-jump',hash:url.hash},parentOrigin);
+    }
+  });
+  window.addEventListener('message',e=>{
+    if(e.source!==parent || (location.origin!=='null'&&e.origin!==location.origin))return;
+    if(e.data?.type==='copilot-desk-select')selectCase(e.data.value);
+  });
+  tellHeight();
+}

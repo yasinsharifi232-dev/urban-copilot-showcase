@@ -38,3 +38,29 @@ footer{background:var(--forest);color:#e5e9dd;font-size:.8rem;padding:16px 0;mar
 @media(max-width:520px){.desk-intro{padding:16px 0 12px;gap:8px}.masthead-inner{min-height:0}.masthead nav a{min-height:35px}.scope-note{padding:7px 10px}.case-selector{margin-top:10px}.case-head{padding-top:12px}.case-head h2{font-size:1.55rem}}
 @page{size:A4;margin:13mm}
 @media print{body{line-height:1.55}.case-head{padding-bottom:8px}.memo-preview dd{font-size:10.5pt;margin-bottom:7px}.memo-preview dt{padding-top:6px}.case-head>p:not(.folio){font-size:11pt}.memo-preview{break-inside:auto}.memo-preview dl{break-inside:auto}.memo-preview dt{break-after:avoid}}
+
+/* Embedded in the showcase: no second masthead or footer, natural page height. */
+.embedded body{background:transparent}
+.embedded .masthead,.embedded .desk-intro,.embedded footer,.embedded .skip{display:none!important}
+.embedded .shell{width:100%;max-width:none;margin:0}
+.embedded .case-selector{margin:12px 0 0;padding:10px 12px}
+.embedded .case-head{padding:10px 0 8px}
+.embedded .case-head h2{font-size:clamp(1.3rem,2.1vw,1.8rem);margin-bottom:2px}
+.embedded .case-summary{margin:5px 0 0;padding:8px 10px}
+.embedded .evidence-grid{gap:16px;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr)}
+.embedded .known-grid{margin:14px 0}
+.embedded .known-grid section{padding:10px 13px}
+.embedded .map-plate{padding:9px}
+.embedded .map-view svg{max-height:405px}
+.embedded .option{padding:8px 10px;min-height:60px}
+.embedded .supplementary{padding:10px 13px;margin:0 0 14px}
+.embedded .embedded-fold{margin:9px 0;padding:0;border:1px solid var(--line);background:var(--card)}
+.embedded .embedded-fold>summary{cursor:pointer;min-height:44px;padding:10px 12px;font-weight:720;color:var(--forest);display:list-item;list-style-position:inside}
+.embedded .embedded-fold[open]>summary{border-bottom:1px solid var(--line)}
+.embedded .memo-head,.embedded .memo-grid,.embedded .source-panel>p,.embedded .source-panel>ul{margin:10px 13px}
+.embedded .source-panel h3{display:none}
+.embedded .memo-head .folio{display:none}
+.embedded .memo-head h3{font-size:1.28rem}
+@media(max-width:750px){.embedded .evidence-grid{grid-template-columns:1fr;gap:12px}.embedded .map-view svg{max-height:390px}}
+@media(max-width:520px){.embedded .case-selector{margin-top:9px;padding:8px}.embedded .case-head{padding-top:8px}.embedded .known-grid{margin:12px 0}.embedded .option{min-height:0}.embedded .memo-grid{margin:8px}.embedded .map-view svg{max-height:350px}}
+@media print{.embedded .memo{border:none;background:none}.embedded .embedded-fold>summary{display:none!important}.embedded .memo-grid{margin:0}.embedded .case-head{padding:0 0 8px}}
