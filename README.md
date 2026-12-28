@@ -72,3 +72,6 @@ Four route maps now display selected street names from the original OSM ways, pl
 - Atlas is embedded and open near the top of the same page. Direct study selectors, city research-point selection, layer controls, zoom/reset, and per-feature source cards use the existing archival datasets; no new paths, destinations or field claims were invented.
 - JET presentation instructions are removed; the product roadmap distinguishes existing outputs from proposed validation and institutional data integration.
 - All existing decision and access comparisons, provenance, research cases, archival records, and original SVG route geometry are retained.
+
+### RC3.12 — compact ending
+- Removed redundant bottom method section and footer link. The case-specific collapsible explanation retains methodology, source data, and licenses. Old method anchors open that explanation. All analysis and atlas data remain unchanged.

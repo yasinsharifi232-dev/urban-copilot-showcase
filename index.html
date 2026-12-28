@@ -10,8 +10,8 @@
 <a class="skip" href="#decision-desk">رفتن به مقایسهٔ گزینه‌ها</a>
 <header class="site-head"><nav class="wrap nav" aria-label="ناوبری اصلی">
 <a class="brand" href="#" aria-label="Urban Copilot"><span class="mark" aria-hidden="true"><svg viewBox="0 0 42 42"><path d="M7 31L21 6l14 25M14 23h14M21 6v30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="7" cy="31" r="3" fill="currentColor"/><circle cx="35" cy="31" r="3" fill="currentColor"/></svg></span><span><b dir="ltr">Urban Copilot</b><small>کوپایلت برنامه‌ریزی شهری</small></span></a>
-<div class="navlinks"><a href="#demo">نقشهٔ تهران</a><a href="#decision-desk">مقایسه گزینه‌ها</a><a href="#access">دسترسی خدمات و مترو</a><a href="#results">نتایج</a><a href="#jet-plan">کاربرد و اعتبارسنجی</a><a href="#method">روش</a></div>
-<span class="edition" dir="ltr">RC 3.11</span>
+<div class="navlinks"><a href="#demo">نقشهٔ تهران</a><a href="#decision-desk">مقایسه گزینه‌ها</a><a href="#access">دسترسی خدمات و مترو</a><a href="#results">نتایج</a><a href="#jet-plan">کاربرد و اعتبارسنجی</a></div>
+<span class="edition" dir="ltr">RC 3.12</span>
 </nav></header>
 <main>
 <section class="hero">
@@ -66,7 +66,7 @@
 </div>
 </div>
 <div class="studio-foot"><p id="case-caution">مسیرها از بازاجرای دادهٔ آرشیوی OSM هستند؛ تغییر مدل، اندازه‌گیری اثر مداخله در میدان نیست. ملاک هدف، ترجیح کاربر است.</p><div class="foot-actions"><button type="button" id="export-result">دریافت نتیجهٔ مقایسه ↓</button><button type="button" id="case-evidence">جزئیات و منابع همین پرونده ↓</button></div></div>
-<div class="more-details"><details id="case-details"><summary>روش و منبع دادهٔ این دمو <span>+</span></summary><div id="baseline-vs-model" class="model-explain"><article><b>وضع مرجع</b><p id="baseline-detail">قطعهٔ ثبت‌شده با محدودیت دسترسی، بدون تغییر در شبکه.</p></article><article><b>بازاجرای مقایسه‌ای همان موتور</b><p id="model-detail">همان داده، همان دو گره؛ فقط فرض عبور از قطعه تغییر کرده است.</p></article></div><p id="source-detail"></p><p><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors | ODbL 1.0</a> · <a href="crossing-audit-2026-12-28.json" download>شمارش تکمیلی گذرگاه‌ها</a> · <a href="crossing-audit-ODbL-1.0.txt" download>مجوز داده</a></p></details></div>
+<div class="more-details"><span id="method" class="anchor-alias"></span><span id="tech" class="anchor-alias"></span><span id="method-notes" class="anchor-alias"></span><details id="case-details"><summary>روش و منبع دادهٔ این دمو <span>+</span></summary><div id="baseline-vs-model" class="model-explain"><article><b>وضع مرجع</b><p id="baseline-detail">قطعهٔ ثبت‌شده با محدودیت دسترسی، بدون تغییر در شبکه.</p></article><article><b>بازاجرای مقایسه‌ای همان موتور</b><p id="model-detail">همان داده، همان دو گره؛ فقط فرض عبور از قطعه تغییر کرده است.</p></article></div><p id="source-detail"></p><p class="method-note">همهٔ مقایسه‌ها بر پایهٔ یک موتور و دادهٔ مشخص‌اند؛ این ویترین خروجی‌های بازاجرای موتور را نمایش می‌دهد. اجرای تازه و ورود داده در موتور مستقل انجام می‌شود.</p><p><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors | ODbL 1.0</a> · <a href="crossing-audit-2026-12-28.json" download>شمارش تکمیلی گذرگاه‌ها</a> · <a href="crossing-audit-ODbL-1.0.txt" download>مجوز داده</a> · <a href="Estedad-OFL.txt" download>مجوز فونت</a></p></details></div>
 </section>
 <section id="access" class="access-study">
 <div class="section-top"><div><p class="eyebrow dark">۰۳ / سنجش دسترسی در مدل</p><h2>از یک نقطه تا مدرسه، خدمات و مترو</h2></div><p>فاصلهٔ مستقیم و مسیر شبکه از یک مبدأ مشخص با دادهٔ ثبت‌شده، نه یک امتیاز مبهم برای کل محله.</p></div>
@@ -114,10 +114,8 @@
 </div>
 <p class="jet-scope">پایلوت و همکاری نهادی برنامهٔ توسعه هستند؛ خروجی‌های موجود از دادهٔ ثبت‌شده و بازاجرای مدل به دست آمده‌اند.</p>
 </section>
-<section id="method" class="method"><span id="tech" class="anchor-alias"></span><div class="section-top"><div><p class="eyebrow dark">۰۶ / چگونه کار می‌کند</p><h2>از ورودی مکانی تا مقایسهٔ قابل بررسی</h2></div><a href="#method-notes">داده و روش ↓</a></div>
-<div class="method-flow"><div><b>۰۱</b><span>مسئله و محدوده</span></div><div><b>۰۲</b><span>داده و گراف شبکه</span></div><div><b>۰۳</b><span>محاسبه و مقایسه</span></div><div><b>۰۴</b><span>گزارش تصمیم</span></div></div>
-<div id="method-notes" class="method-brief"><p><b>یک موتور، چند ورودی و فرض.</b> همهٔ مقایسه‌ها با همان موتور و دادهٔ مشخص انجام می‌شوند. «وضع ثبت‌شده» مرجع قبل از تغییر فرض یا گزینه است. خط مستقیم نیز فقط یک فاصلهٔ هندسی برای مقایسه است، نه موتور جداگانه. نتایج مستقل میدان و وضعیت روز، مرحلهٔ اعتبارسنجی هستند.</p><p><b>منابع:</b> OpenStreetMap میدان ونک ۲۶ دسامبر ۲۰۲۶، انقلاب ۲۷ دسامبر و بازاجرای آرشیوی پاک‌نژاد؛ <a href="https://www.openstreetmap.org/copyright">انتساب و مجوز ODbL</a>. <a href="crossing-audit-2026-12-28.json" download>دادهٔ ممیزی تکمیلی گذرگاه‌ها</a> · <a href="Estedad-OFL.txt" download>مجوز فونت</a>.</p></div><p class="method-note">این ویترین خروجی‌های بازاجرای واقعی موتور را نمایش می‌دهد و معیار انتخاب را تعاملی روی همان خروجی‌ها اعمال می‌کند. اجرای تازه و ورود داده‌های خصوصی در موتور مستقل انجام می‌شود.</p></section>
+
 </div>
-</main><footer><div class="wrap footer-wrap"><span dir="ltr">URBAN COPILOT · RC3.11</span><a href="#method-notes">روش و منابع</a><span>نمونهٔ پژوهشی برنامه‌ریزی شهری</span></div></footer>
-<dialog id="map-dialog" aria-label="نمای بزرگ نقشه"><div class="dialog-head"><b id="dialog-title">نقشهٔ مسیر انتخابی</b><button type="button" id="close-map">بستن ×</button></div><div id="map-dialog-content"></div></dialog><script src="showcase-v311.js?v=3.11"></script>
+</main><footer><div class="wrap footer-wrap"><span dir="ltr">URBAN COPILOT · RC3.12</span><span>نمونهٔ پژوهشی برنامه‌ریزی شهری</span></div></footer>
+<dialog id="map-dialog" aria-label="نمای بزرگ نقشه"><div class="dialog-head"><b id="dialog-title">نقشهٔ مسیر انتخابی</b><button type="button" id="close-map">بستن ×</button></div><div id="map-dialog-content"></div></dialog><script src="showcase-v312.js?v=3.12"></script>
 </body></html>
