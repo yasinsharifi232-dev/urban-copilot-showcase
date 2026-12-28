@@ -64,3 +64,6 @@ All required research and methods are on the home page: expandable same-page evi
 
 ## RC3.9 — JET-ready story and crossing evidence
 The single-page showcase restores the project-specific JET demonstration, bounded pilot, measurable evaluation and institutional adoption plan. It distinguishes a reference graph or straight-line distance from alternative inputs evaluated by the same engine, not two competing engines. The metro route now marks archived crossing nodes for each selected policy: 8 nodes/3 marked crossing ways in screening and 6 nodes/4 crossing ways in explicit (three marked, one signal-tagged). They are mapped objects along the model path, not unique physical crossings or confirmation of safe/legal passage; railings and current crossing conditions remain field checks.
+
+## RC3.10 — legible maps and Persian typography
+Four route maps now display selected street names from the original OSM ways, placed using the same local metric projection as the actual routes. Geometry, scale bars, endpoint coordinates, route values and crossing evidence are unchanged. Estedad variable font (OFL 1.1, from the official Google Fonts distribution) replaces the stylized display/body pairing; the map key and labels share the font, and the atlas keeps all existing data and cases.
