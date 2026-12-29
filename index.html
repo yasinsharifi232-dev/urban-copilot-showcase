@@ -5,34 +5,94 @@
 <title>Urban Copilot | کوپایلت برنامه‌ریزی شهری</title>
 <meta name="description" content="دو دموی قابل‌تکرار از مدل شبکه، مقایسه مداخله و انتخاب شواهد در تهران">
 <link rel="stylesheet" href="showcase-v311.css?v=3.11">
+<link rel="stylesheet" href="showcase-v315.css?v=3.15">
 <style>#execution-boundary{color:#d8e1f4;font-size:clamp(.83rem,1.3vw,.98rem);line-height:1.75;margin:.85rem 0 1.15rem}#execution-boundary b{color:#fff}</style>
+<link rel="stylesheet" href="advanced-lab-v315.css?v=3.15">
 </head>
 <body>
 <a class="skip" href="#decision-desk">رفتن به مقایسهٔ گزینه‌ها</a>
 <header class="site-head"><nav class="wrap nav" aria-label="ناوبری اصلی">
 <a class="brand" href="#" aria-label="Urban Copilot"><span class="mark" aria-hidden="true"><svg viewBox="0 0 42 42"><path d="M7 31L21 6l14 25M14 23h14M21 6v30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="7" cy="31" r="3" fill="currentColor"/><circle cx="35" cy="31" r="3" fill="currentColor"/></svg></span><span><b dir="ltr">Urban Copilot</b><small>کوپایلت برنامه‌ریزی شهری</small></span></a>
-<div class="navlinks"><a href="#demo">نقشهٔ تهران</a><a href="#decision-desk">مقایسه گزینه‌ها</a><a href="#access">دسترسی خدمات و مترو</a><a href="#results">نتایج</a><a href="#jet-plan">کاربرد و اعتبارسنجی</a></div>
-<span class="edition" dir="ltr">RC 3.14</span>
+<div class="navlinks"><a href="#demo">نقشهٔ تهران</a><a href="#advanced-decision-lab">آزمایشگاه تصمیم</a><a href="#access">دسترسی خدمات و مترو</a><a href="#results">نتایج</a><a href="#jet-plan">کاربرد و اعتبارسنجی</a></div>
+<span class="edition" dir="ltr">RC 3.15</span>
 </nav></header>
 <main>
 <section class="hero">
 <div class="wrap hero-grid">
 <div><p class="eyebrow"><span class="dot"></span> فناوری و نوآوری | جِت ۲</p>
-<h1>یک نقشه،<br><em>چند تصمیم قابل‌مقایسه.</em></h1>
-<p class="hero-lead">کوپایلت دادهٔ شهری را به گزینه‌های قابل آزمون تبدیل می‌کند: از سنجش دسترسی پیاده تا مقایسهٔ اتصال، مکان‌گزینی و بازبینی فرض شبکه.</p><p class="method-note" id="execution-boundary"><b>ویترین تعاملی:</b> انتخاب و مقایسهٔ نتایج بازاجرای ثبت‌شده؛ اجرای پرسش تازه و ورود داده در موتور مستقل RC2.7 انجام می‌شود.</p>
-<a class="cta" href="#demo">کاوش نقشه و پرونده‌ها <span aria-hidden="true">↓</span></a>
+<h1>یک نقشه، <em>چند تصمیم قابل‌مقایسه.</em></h1>
+<p class="hero-lead">دسترسی پیاده، اتصال و مکان‌گزینی شهری؛ از دادهٔ ثبت‌شده تا مقایسهٔ گزینه‌ها.</p>
+<div class="hero-actions"><a class="cta" href="#demo">کاوش نقشه <span aria-hidden="true">↓</span></a><a class="hero-secondary" href="#advanced-decision-lab">آزمایشگاه تصمیم <span aria-hidden="true">↙</span></a></div><p class="method-note" id="execution-boundary"><b>ویترین تعاملی:</b> انتخاب و مقایسهٔ نتایج بازاجرای ثبت‌شده؛ اجرای پرسش تازه و ورود داده در موتور مستقل خصوصی انجام می‌شود؛ معیارهای جدید با RC2.8 آزمایش شده‌اند.</p>
 </div>
-<aside class="hero-proof" aria-label="دامنه و اعتبار پروژه">
-<div class="hero-proof-head"><span>خروجی‌های ثبت‌شده</span><span dir="ltr">TEHRAN / RESEARCH</span></div>
-<div class="proof-main"><strong>۵۸۴٫۱</strong><span>متر اختلاف فاصلهٔ مدل<br><small>پاک‌نژاد · آزمون اتصال فرضی</small></span></div>
-<div class="proof-sub"><div><strong>۳۱</strong><span>پرونده در ۱۵ منطقه</span></div><div><strong>۲۲</strong><span>منطقه در اطلس نمایشی</span></div><div><strong>۴۲۷</strong><span>آزمون موفق موتور RC2.7</span></div></div>
-<p class="byline">محمد یاسین شریفی · دانشجوی کارشناسی ارشد برنامه‌ریزی شهری، دانشگاه تهران</p>
-</aside>
+
 </div>
 </section>
 <div class="wrap core">
 <section id="demo" class="atlas" aria-labelledby="atlas-title"><div class="section-top"><div><p class="eyebrow dark">۰۱ / اطلس تعاملی</p><h2 id="atlas-title">تهران، از مقیاس شهر تا مسیر پیاده</h2></div><p>شش مطالعهٔ محلی با یافتهٔ عددی، نقشه و کاربرد تصمیم؛ داده‌های آرشیوی و بازاجرای RC2.7 با برچسب جدا.</p></div>
-<div id="atlas-fold" class="atlas-shell"><iframe id="atlas-frame" title="اطلس تعاملی شهر تهران و پرونده‌های محلی" src="atlas-22.html?rc=3.14" data-src="atlas-22.html?rc=3.14"></iframe></div></section>
+<div id="atlas-fold" class="atlas-shell"><iframe id="atlas-frame" title="اطلس تعاملی شهر تهران و پرونده‌های محلی" src="atlas-22.html?rc=3.15" data-src="atlas-22.html?rc=3.15"></iframe></div></section>
+<section id="advanced-decision-lab" class="adv-lab" aria-labelledby="adv-title">
+  <div class="adv-top"><div><p class="eyebrow dark">آزمایشگاه تصمیم · RC3.15</p><h2 id="adv-title">شرایطت را تعیین کن؛ نتیجه را ببین.</h2><p>به جای یک رتبهٔ کلی، ملاک‌ها را تغییر بده و ببین کدام نتیجه قابل محاسبه است و کجا داده کم داریم.</p></div><div class="adv-tag"><span></span> محاسبه در مرورگر<br><small>نتایج مدل ثبت‌شده + ترجیح کاربر</small></div></div>
+  <div class="adv-tabs" role="tablist" aria-label="انتخاب آزمایش تحلیلی">
+    <button id="adv-tab-pak" role="tab" aria-selected="true" aria-controls="adv-pak" data-adv="pak"><small>۰۱ · مداخله</small><b>پاک‌نژاد | مقایسهٔ گزینه‌ها</b></button>
+    <button id="adv-tab-reach" role="tab" aria-selected="false" aria-controls="adv-reach" data-adv="reach"><small>۰۲ · دسترسی</small><b>ونک | حساسیت دسترسی خدمات</b></button>
+  </div>
+  <div id="adv-pak" role="tabpanel" aria-labelledby="adv-tab-pak">
+    <div class="adv-body">
+      <aside class="adv-controls">
+        <h3>ملاک تصمیم شما</h3>
+        <label for="adv-threshold">حداقل کاهش مطلوب طول مسیر <output id="adv-threshold-out">۵۰۰ متر</output></label>
+        <input id="adv-threshold" type="range" min="0" max="800" value="500" step="1">
+        <div class="adv-scale"><span>۰</span><span>۸۰۰ متر</span></div>
+        <label for="adv-maxroute">حداکثر طول مسیر قابل قبول <output id="adv-maxroute-out">۱٬۳۰۰ متر</output></label><input id="adv-maxroute" type="range" min="900" max="2000" value="1300" step="10"><div class="adv-scale"><span>۹۰۰</span><span>۲٬۰۰۰ متر</span></div><div class="adv-divider"></div>
+        <label class="adv-check"><input id="adv-space-on" type="checkbox" checked> فضای مکث در گزینه ضروری باشد</label>
+        <div id="adv-space-controls">
+          <div class="adv-inputs">
+            <label>طول مفروض (متر)<input type="number" id="adv-length" min="0.1" max="1297.4" step="0.1" value="20"></label>
+            <label>عرض خالص مفروض (متر)<input type="number" id="adv-width" min="0.1" max="100" step="0.1" value="3"></label>
+          </div>
+          <label for="adv-area">حداقل مساحت مطلوب <output id="adv-area-out">۵۰ متر مربع</output></label>
+          <input id="adv-area" type="range" min="0" max="200" value="50" step="5">
+          <div class="adv-scale"><span>۰</span><span>۲۰۰ م²</span></div>
+          <p class="adv-hint">ابعاد بالا فقط فرض طراحی‌اند، نه اندازه‌گیری عرض یا زمین قابل تملک.</p>
+        </div>
+        <div class="adv-divider"></div>
+        <label class="adv-check"><input id="adv-evidence" type="checkbox" checked> فقط نتیجه دارای شواهد کامل میدانی</label>
+        <p class="adv-hint">این شرط برای فیلتر تصمیم است و جای تأیید متخصص یا مجوز رسمی را نمی‌گیرد.</p>
+      </aside>
+      <div class="adv-output" aria-live="polite">
+        <div class="adv-proof">
+          <div><small>کاهش در مدل غربالگری</small><strong id="adv-saving">۵۸۴٫۱ <i>متر</i></strong></div>
+          <div><small>مساحت مفروض مکث</small><strong id="adv-space-value">۶۰ <i>م²</i></strong></div>
+          <div><small>سیاست مسیر صریح</small><strong id="adv-explicit">نامعین</strong></div>
+        </div>
+        <div class="adv-compare" id="adv-compare"></div><details class="adv-trace"><summary>ردیابی ملاک‌به‌ملاک نتیجه</summary><label>گزینه: <select id="adv-trace-option"><option value="meet">اتصال + مکث</option><option value="connect">اتصال پیاده</option></select></label><div id="adv-trace-table"></div></details>
+        <div class="adv-conclusion" id="adv-pak-conclusion"></div>
+        <div class="adv-gap"><b>شواهد میدانی لازم:</b><span>مالکیت و مجوز</span><span>عرض و دسترسی</span><span>ایمنی</span><span>هزینه</span><span>تقاضا و ترافیک</span></div>
+        <div class="adv-actions"><button type="button" class="adv-secondary" id="adv-map-jump">باز کردن مسیر در نقشه ↑</button><button type="button" class="adv-primary" id="adv-export-pak">خروجی تصمیم ↓</button></div>
+        <details class="adv-source"><summary>روش، منبع و حد استفاده</summary><p id="adv-pak-source">بازپخش RC2.6 / RC2.7 از همان برداشت OSM؛ شناسه قطعه 443868719 و دو گره ثابت. مقایسهٔ طول مسیر از بازپخش ثبت‌شده است؛ مساحت فقط حاصل ضرب ابعاد مفروض. این محاسبات معیار کاربرند، نه رتبه یا مجوز احداث.</p></details>
+      </div>
+    </div>
+  </div>
+  <div id="adv-reach" role="tabpanel" aria-labelledby="adv-tab-reach" hidden>
+    <div class="adv-body adv-reach-grid"><aside class="adv-controls">
+      <h3>شعاع پیمایش دلخواه</h3>
+      <label for="adv-reach-threshold">حداکثر فاصله در شبکه <output id="adv-reach-threshold-out">۴۰۰ متر</output></label><input id="adv-reach-threshold" type="range" min="100" max="1200" step="50" value="400"><div class="adv-scale"><span>۱۰۰ متر</span><span>۱٬۲۰۰ متر</span></div>
+      <label for="adv-reach-policy">فرض شبکه</label><select id="adv-reach-policy"><option value="screening">غربالگری شبکه</option><option value="explicit">فقط مسیر صریح پیاده</option></select>
+      <label for="adv-reach-category">گروه مقصد</label><select id="adv-reach-category"><option value="all">همه مقصدهای بررسی‌شده</option></select>
+      <div class="adv-divider"></div>
+      <label for="adv-reach-snap">حداکثر اتصال قابل بررسی <output id="adv-reach-snap-out">۳۰ متر</output></label><input id="adv-reach-snap" type="range" min="0" max="30" step="5" value="30"><div class="adv-scale"><span>۰</span><span>۳۰ متر</span></div>
+      <p class="adv-hint">حد اتصال و فاصله معیار دلخواه کاربر است، نه استاندارد. سقف اتصال در بازاجرای داده ۳۰ متر است. نبود مسیر در مدل به معنی ناممکن‌بودن پیاده‌روی واقعی نیست.</p>
+    </aside>
+    <div class="adv-output" aria-live="polite">
+      <div class="adv-proof"><div><small>داخل آستانه مدل</small><strong id="adv-reach-in">—</strong></div><div><small>خارج از آستانه</small><strong id="adv-reach-out">—</strong></div><div><small>نامعین یا نیازمند بررسی اتصال</small><strong id="adv-reach-unknown">—</strong></div></div>
+      <div class="adv-mapbox"><div><b id="adv-reach-title">دسترسی شبکه به مقصدها</b><span id="adv-reach-caption"></span></div><svg id="adv-reach-map" role="img" aria-label="مبدأ و مقصدهای دارای مختصات ثبت‌شده" viewBox="0 0 640 360"></svg><p class="adv-map-legend"><span>● داخل آستانه</span><span>● خارج</span><span>○ شواهد ناکافی</span></p></div>
+      <div id="adv-direct-compare" class="adv-direct-note"></div><div id="adv-reach-bar" class="adv-stack"></div><div id="adv-reach-list" class="adv-records"></div>
+      <div class="adv-conclusion" id="adv-reach-conclusion"></div><div class="adv-actions"><button id="adv-export-reach" class="adv-primary">خروجی تحلیل ↓</button></div>
+      <details class="adv-source"><summary>روش، منبع و محدودیت</summary><p id="adv-reach-source"></p><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors | ODbL 1.0</a> · <a href="vanak-education-thresholds.json" download>دادهٔ عددی و هندسهٔ تحلیل ↓</a></details>
+    </div></div>
+  </div>
+</section>
+
 <section id="decision-desk" class="workbench" aria-labelledby="desk-title">
 <span class="anchor-alias" id="design"></span><span class="anchor-alias" id="pak-compare"></span><span class="anchor-alias" id="enqelab-pilot"></span>
 <div class="section-top"><div><p class="eyebrow dark">۰۲ / کارگاه تصمیم</p><h2 id="desk-title">دو مسئله، یک موتور مقایسه</h2></div><p>انتخاب پرونده، گزینه و فرض شبکه، مسیر مدل و خروجی عددی را هم‌زمان تغییر می‌دهد.</p></div>
@@ -97,6 +157,12 @@
 
 <section id="results" class="results">
 <div class="section-top"><div><p class="eyebrow dark">۰۴ / نتیجه‌های پژوهشی</p><h2>از مسئلهٔ واقعی تا خروجی مشخص</h2></div><p>نمونه‌های ثبت‌شده از کاربرد موتور؛ سنجه‌های مدل، نه اثر میدانی. نتایج کهن با برچسب آرشیو و بازاجرای تازه با برچسب نسخه مشخص شده‌اند.</p></div>
+<aside class="hero-proof research-proof" aria-label="دامنه و اعتبار پروژه">
+<div class="hero-proof-head"><span>خروجی‌های ثبت‌شده</span><span dir="ltr">TEHRAN / RESEARCH</span></div>
+<div class="proof-main"><strong>۵۸۴٫۱</strong><span>متر اختلاف فاصلهٔ مدل<br><small>پاک‌نژاد · آزمون اتصال فرضی</small></span></div>
+<div class="proof-sub"><div><strong>۳۱</strong><span>پرونده در ۱۵ منطقه</span></div><div><strong>۲۲</strong><span>منطقه در اطلس نمایشی</span></div><div><strong>۴۲۷</strong><span>آزمون موفق موتور RC2.7</span></div></div>
+<p class="byline">محمد یاسین شریفی · دانشجوی کارشناسی ارشد برنامه‌ریزی شهری، دانشگاه تهران</p>
+</aside>
 <div class="results-grid">
 <article class="result-card" id="evidence"><p class="micro">کنترل فرض شبکه | وحیدیه</p><h3>اصلاح قید حرکت عابر</h3><div class="result-metric">۲۸۱ <small>متر</small></div><p class="result-label">تفاوت پس از اصلاح یک فرض</p><div class="mini-chart" role="img" aria-label="۱۰۱۶ در برابر ۷۳۵ متر"><div><span>اولیه · ۱٬۰۱۶</span><i style="--w:100%"></i></div><div><span>اصلاح · ۷۳۵</span><i style="--w:72.34%"></i></div></div><details class="result-detail"><summary>تفاوت فرض‌ها و شاهد</summary><p>مبدأ و فروشگاه ثابت، SW-06 در وحیدیه: پیش از اصلاح، قید جهت حرکت خودرو به عابر هم تعمیم داده می‌شد؛ بعد از اصلاح قواعد عابر، همان شبکه مسیر ۷۳۵ متری را به جای ۱٬۰۱۶ متر محاسبه کرد. این پیشرفت در مدل است، نه کوتاه‌کردن واقعی راه. <a href="#demo">موقعیت در اطلس همین صفحه</a>.</p></details></article>
 <article class="result-card" id="rc2"><p class="micro">مقایسه مکان خدمت | ونک · آرشیو RC2.6</p><h3>دسترسی به خدمت آموزشی</h3><div class="result-metric">۱۵ <small>متر</small></div><p class="result-label">اختلاف فاصله در گزینهٔ فرضی</p><div class="mini-chart" role="img" aria-label="۲۰۷ در برابر ۱۹۲ متر"><div><span>پایه · ۲۰۷</span><i style="--w:100%"></i></div><div><span>فرضی · ۱۹۲</span><i style="--w:92.75%"></i></div></div><details class="result-detail"><summary>جزئیات مکان‌گزینی</summary><p>پایه: نزدیک‌ترین مقصد آموزشی ثبت‌شده در میدان ونک، ۲۰۷ متر. گزینه فرضی: افزودن یک خدمت به شبکه موجود، ۱۹۲ متر. در همان بافر ۵۰۰ متری، شمار خدمات آموزشی در فاصلهٔ شبکه‌ای حداکثر ۴۰۰ متر با اتصال حداکثر ۳۰ متر از ۶ به ۷ می‌رسد. زمین و ظرفیت گزینه فرضی ارزیابی نشده‌اند.</p><a href="#access">دیدن دسترسی فعلی خدمات در همین صفحه</a></details></article>
@@ -117,6 +183,8 @@
 </section>
 
 </div>
-</main><footer><div class="wrap footer-wrap"><span dir="ltr">URBAN COPILOT · RC3.14</span><span>نمونهٔ پژوهشی برنامه‌ریزی شهری</span></div></footer>
+</main><footer><div class="wrap footer-wrap"><span dir="ltr">URBAN COPILOT · RC3.15</span><span>نمونهٔ پژوهشی برنامه‌ریزی شهری</span></div></footer>
 <dialog id="map-dialog" aria-label="نمای بزرگ نقشه"><div class="dialog-head"><b id="dialog-title">نقشهٔ مسیر انتخابی</b><button type="button" id="close-map">بستن ×</button></div><div id="map-dialog-content"></div></dialog><script src="showcase-v313.js?v=3.13"></script>
+<script src="vanak-thresholds-data.js?v=3.15"></script>
+<script src="advanced-lab-v315.js?v=3.15"></script>
 </body></html>

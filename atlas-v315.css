@@ -1,0 +1,80 @@
+/* RC3.15 — one explicit evidence gateway per local dossier, larger map,
+   restrained scientific labels and same underlying geometry/data. */
+:root{--ink:#17243f;--muted:#516079;--line:#d6deed}
+html,body{background:#fff;color:#17243f;line-height:1.65}
+main{padding:13px 14px 10px}
+.atlas-head{padding-bottom:9px;gap:10px;border-color:#d6deed}
+.atlas-head h1{font-size:1.15rem;line-height:1.55}
+.atlas-overline{font-size:.61rem;color:#315dcc}
+.atlas-context{font-size:.7rem}
+.study-strip{padding:10px 0 2px}
+.study-intro{margin-bottom:6px}
+.study-intro span{font-size:.8rem}
+.study-intro small{font-size:.67rem}
+#study-tabs{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.study-tab{position:relative;overflow:hidden;padding:7px 8px;border-radius:9px;gap:2px;min-height:93px;background:#fafbff;border:1px solid #d6deed;box-shadow:none}
+.study-tab:before{content:'';position:absolute;inset:0 auto 0 0;width:3px;background:transparent}
+.study-tab[aria-pressed=true]{background:#e8efff;border-color:#2855c5;color:#17243f;box-shadow:none}
+.study-tab[aria-pressed=true]:before{background:#2855c5}
+.study-tab[aria-pressed=true] .study-value{color:#2146aa}
+.study-tab[aria-pressed=true] .study-topic,.study-tab[aria-pressed=true] .study-caption{color:#425675}
+.study-title{font-size:.78rem;line-height:1.45}
+.study-topic{font-size:.63rem;color:#516079;line-height:1.5}
+.study-value{font-size:clamp(.94rem,1.6vw,1.2rem);color:#2146aa;line-height:1.45;font-weight:800}
+.study-caption{font-size:.63rem;line-height:1.5;color:#516079}
+.layout{grid-template-columns:minmax(0,2.25fr) minmax(250px,1fr);gap:11px;margin-top:11px}
+.surface{border-color:#d6deed;border-radius:10px}
+.toolbar{gap:5px;padding:8px;background:#fff;border-color:#d6deed;align-items:center}
+.toolbar button,.toolbar select{min-height:40px;font-size:.76rem;border-color:#ced7e7}
+.toolbar #city{background:#2855c5;border-color:#2855c5;color:#fff}
+.layer-controls{padding:7px 9px;gap:5px 9px;background:#f6f8fc;border-color:#d6deed;line-height:1.5}
+.layer-controls label{font-size:.73rem}.layer-select select{min-height:36px;font-size:.72rem}
+.map svg#map{aspect-ratio:1.48;min-height:350px}
+.map,.map svg#map{background:#edf2f7}
+.map-ornament,.zoom-kit button{border-color:#d1dbe9;background:#fff}
+.zoom-kit button{min-height:38px;width:38px;height:38px}
+.study-snapshot{background:#ecf2ff;padding:8px 10px;gap:2px 9px;border-color:#d6deed}
+.snapshot-number{color:#2146aa;font-size:1.3rem}
+.snapshot-label{font-size:.75rem}
+.snapshot-text{font-size:.71rem}
+.snapshot-version{font-size:.65rem;line-height:1.6}
+.map-key{padding:7px 10px;border-color:#d6deed}
+.legend{gap:5px 11px;font-size:.71rem;line-height:1.6}.layer-note{font-size:.7rem}
+.attribution{font-size:.67rem}
+.side{padding:12px}
+#panel>h2{font-size:1.32rem!important;line-height:1.55}
+#panel p{font-size:.82rem;line-height:1.75}
+#panel .profile-insight p{font-size:.79rem}
+.profile-chart{gap:8px;margin:9px 0 12px}
+.profile-track{height:7px;background:#e6ebf7}
+#panel .profile-action{background:#2855c5;margin:8px 0;min-height:40px}
+.profile-tag{background:#eaf0ff;color:#2146aa}
+.profile-source{margin-top:9px;padding-top:7px}
+.note{font-size:.69rem;margin-top:8px;line-height:1.65}
+@media(max-width:1050px){#study-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}.study-tab{min-height:83px}.layout{grid-template-columns:minmax(0,1.85fr) minmax(220px,1fr)}}
+@media(max-width:770px){
+ main{padding:9px 7px}
+ .atlas-head{padding-bottom:7px}.atlas-head h1{font-size:.98rem}
+ .atlas-overline{font-size:.56rem}.atlas-context{font-size:.61rem}
+ .study-strip{padding:8px 0 2px}
+ .study-intro{gap:3px;align-items:flex-start;flex-direction:column;margin-bottom:5px}
+ .study-intro span{font-size:.76rem}.study-intro small{font-size:.63rem;line-height:1.4}
+ #study-tabs{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;scroll-snap-type:x proximity;gap:6px;padding:1px 1px 6px}
+ .study-tab{flex:0 0 clamp(126px,44%,176px);scroll-snap-align:start;min-height:83px;padding:7px 8px}
+ .study-title{font-size:.73rem}.study-value{font-size:.95rem}.study-caption{font-size:.62rem}
+ .layout{grid-template-columns:minmax(0,1fr);margin-top:6px;gap:8px}
+ .toolbar{padding:6px;gap:4px}
+ .toolbar button,.toolbar select{min-height:44px;font-size:.7rem;padding:4px 6px}
+ .toolbar #level{font-size:.65rem}
+ .layer-controls{padding:5px 6px;gap:4px 8px}
+ .layer-controls label,.layer-select select,.archive-layer{font-size:.66rem}
+ .map svg#map{min-height:250px;aspect-ratio:1.08}
+ .zoom-kit button{width:36px;height:36px;min-height:36px}
+ .map-key{padding:7px}.legend{font-size:.66rem;gap:4px 7px}
+ .side{padding:10px}#panel>h2{font-size:1.17rem!important}
+ .attribution,.note{font-size:.63rem}
+}
+@media(max-width:360px){.atlas-context{font-size:.56rem}.atlas-context strong{font-size:.76rem}.atlas-overline{font-size:.52rem}.toolbar button,.toolbar select{font-size:.66rem}.map svg#map{min-height:235px}}
+/* Primary map is visible before secondary layer controls. */
+.layer-controls{border-bottom:0;border-top:1px solid #d6deed}
+@media(max-width:770px){.map svg#map{min-height:250px;aspect-ratio:1.12}}
