@@ -1,0 +1,48 @@
+/* RC3.16 planning-first structure. Existing calculations, source labels
+   and controls are retained; technical verification follows diagnosis. */
+:root{--planning-accent:#2855c5;--planning-navy:#122645;--planning-coral:#e86e55;--planning-mist:#eff4ff}
+.navlinks .nav-focus{color:#2146aa;font-weight:800;position:relative}
+.navlinks .nav-focus:after{content:'';position:absolute;inset:auto 0 2px;height:2px;background:#2855c5;border-radius:4px}
+.hero h1{font-size:clamp(1.7rem,2.9vw,2.95rem);letter-spacing:-.02em}
+.hero h1 em{color:#f2a28f}
+.hero-secondary{border-color:#85a1d0}
+.planning-sequence{display:flex;align-items:center;justify-content:space-between;gap:7px;min-height:43px;margin:12px 0 0;padding:7px 12px;border:1px solid #d6deed;border-radius:9px;background:#fff}
+.planning-sequence a{display:flex;align-items:center;gap:7px;min-width:0;text-decoration:none;color:#354b70;font-size:.79rem;line-height:1.55;font-weight:680;flex:1;justify-content:center;white-space:nowrap}
+.planning-sequence a:hover{color:#2146aa;text-decoration:underline}
+.planning-sequence b{color:#2146aa;background:#edf2ff;border-radius:6px;padding:3px 6px;font-size:.73rem;font-weight:820}
+.planning-sequence>span{color:#a7b5ca;font-size:1rem}
+.core>.atlas{margin-top:11px}
+#urban-diagnosis:empty{display:none}
+#urban-diagnosis:not(:empty){margin-block:28px 36px;scroll-margin-top:78px}
+#advanced-decision-lab{position:relative;scroll-margin-top:78px;margin-top:30px}
+#advanced-decision-lab .adv-top{padding:15px 19px;border-bottom:1px solid #d6deed;background:#f6f8fc}
+#advanced-decision-lab .adv-top h2{font-size:clamp(1.25rem,2vw,1.8rem);line-height:1.5;color:#17243f}
+#advanced-decision-lab .adv-top>div:first-child>p:last-child{font-size:.84rem;line-height:1.75;color:#516079}
+#advanced-decision-lab .adv-tag{font-size:.73rem}
+#advanced-decision-lab .adv-tabs{background:#f8faff}
+.technical-section:not(#advanced-decision-lab){margin-block:26px;scroll-margin-top:78px}
+.technical-section:not(#advanced-decision-lab)>.section-top{padding-block-start:13px;border-top:1px solid #d6deed;margin-bottom:9px}
+.technical-section:not(#advanced-decision-lab)>.section-top h2{font-size:clamp(1.15rem,1.65vw,1.7rem)}
+.technical-section:not(#advanced-decision-lab)>.section-top .eyebrow{font-size:.7rem;font-weight:650;color:#516079}
+.technical-section .studio,.technical-section .access-panel{box-shadow:0 2px 6px #17243f09}
+.technical-section .case-tab,.technical-section .access-tabs button{min-height:55px}
+.technical-section .choice-stack button{min-height:44px}
+#jet-plan{margin-top:32px}
+#jet-plan .section-top h2{font-size:clamp(1.35rem,2.2vw,2rem)}
+@media(max-width:760px){
+ .hero h1{font-size:clamp(1.43rem,6.1vw,1.9rem)}
+ .hero .hero-lead{font-size:.75rem;line-height:1.6}
+ .navlinks .nav-focus:after{inset:auto 6px 1px}
+ .planning-sequence{gap:4px;padding:6px;min-height:0;margin-top:8px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-radius:8px}
+ .planning-sequence>span{display:none}
+ .planning-sequence a{font-size:.68rem;gap:5px;justify-content:flex-start;background:#f6f8fc;padding:3px 5px;border-radius:5px}
+ .planning-sequence b{padding:1px 5px;font-size:.65rem}
+ .core>.atlas{margin-top:9px}
+ #urban-diagnosis:not(:empty),#advanced-decision-lab,.technical-section:not(#advanced-decision-lab){margin-block:23px;scroll-margin-top:12px}
+ #advanced-decision-lab .adv-top{padding:11px}
+ #advanced-decision-lab .adv-top>div:first-child>p:last-child{font-size:.77rem}
+ #advanced-decision-lab .adv-top h2{font-size:1.19rem;line-height:1.65}
+ .technical-section:not(#advanced-decision-lab)>.section-top{padding-top:10px}
+ .technical-section:not(#advanced-decision-lab)>.section-top h2{font-size:1.14rem}
+ .technical-section:not(#advanced-decision-lab)>.section-top .eyebrow{font-size:.67rem}
+}

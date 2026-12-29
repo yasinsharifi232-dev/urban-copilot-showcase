@@ -3,35 +3,108 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Urban Copilot | کوپایلت برنامه‌ریزی شهری</title>
-<meta name="description" content="دو دموی قابل‌تکرار از مدل شبکه، مقایسه مداخله و انتخاب شواهد در تهران">
+<meta name="description" content="پرونده‌های برنامه‌ریزی شهری تهران: تشخیص مسئله، شواهد مکانی، مقایسهٔ مداخله و نیازهای بررسی میدانی">
 <link rel="stylesheet" href="showcase-v311.css?v=3.11">
 <link rel="stylesheet" href="showcase-v315.css?v=3.15">
 <style>#execution-boundary{color:#d8e1f4;font-size:clamp(.83rem,1.3vw,.98rem);line-height:1.75;margin:.85rem 0 1.15rem}#execution-boundary b{color:#fff}</style>
 <link rel="stylesheet" href="advanced-lab-v315.css?v=3.15">
+<link rel="stylesheet" href="showcase-v316.css?v=3.16">
+<link rel="stylesheet" href="urban-diagnosis-v316.css?v=3.16">
 </head>
 <body>
-<a class="skip" href="#decision-desk">رفتن به مقایسهٔ گزینه‌ها</a>
+<a class="skip" href="#demo">رفتن به نقشه و پرونده‌های شهری</a>
 <header class="site-head"><nav class="wrap nav" aria-label="ناوبری اصلی">
 <a class="brand" href="#" aria-label="Urban Copilot"><span class="mark" aria-hidden="true"><svg viewBox="0 0 42 42"><path d="M7 31L21 6l14 25M14 23h14M21 6v30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="7" cy="31" r="3" fill="currentColor"/><circle cx="35" cy="31" r="3" fill="currentColor"/></svg></span><span><b dir="ltr">Urban Copilot</b><small>کوپایلت برنامه‌ریزی شهری</small></span></a>
-<div class="navlinks"><a href="#demo">نقشهٔ تهران</a><a href="#advanced-decision-lab">آزمایشگاه تصمیم</a><a href="#access">دسترسی خدمات و مترو</a><a href="#results">نتایج</a><a href="#jet-plan">کاربرد و اعتبارسنجی</a></div>
-<span class="edition" dir="ltr">RC 3.15</span>
+<div class="navlinks"><a href="#demo">شواهد مکانی</a><a class="nav-focus" href="#urban-diagnosis">تشخیص مسئله و اقدام</a><a href="#advanced-decision-lab">آزمون ملاک‌ها</a><a href="#results">پشتوانه پژوهشی</a><a href="#jet-plan">اعتبارسنجی</a></div>
+<span class="edition" dir="ltr">RC 3.16</span>
 </nav></header>
 <main>
 <section class="hero">
 <div class="wrap hero-grid">
 <div><p class="eyebrow"><span class="dot"></span> فناوری و نوآوری | جِت ۲</p>
-<h1>یک نقشه، <em>چند تصمیم قابل‌مقایسه.</em></h1>
-<p class="hero-lead">دسترسی پیاده، اتصال و مکان‌گزینی شهری؛ از دادهٔ ثبت‌شده تا مقایسهٔ گزینه‌ها.</p>
-<div class="hero-actions"><a class="cta" href="#demo">کاوش نقشه <span aria-hidden="true">↓</span></a><a class="hero-secondary" href="#advanced-decision-lab">آزمایشگاه تصمیم <span aria-hidden="true">↙</span></a></div><p class="method-note" id="execution-boundary"><b>ویترین تعاملی:</b> انتخاب و مقایسهٔ نتایج بازاجرای ثبت‌شده؛ اجرای پرسش تازه و ورود داده در موتور مستقل خصوصی انجام می‌شود؛ معیارهای جدید با RC2.8 آزمایش شده‌اند.</p>
+<h1>از مسئلهٔ شهری تا <em>مداخلهٔ سنجیده.</em></h1>
+<p class="hero-lead">پرونده‌های محلی تهران: مسئله، شواهد مکانی و تفسیر؛ سپس مقایسهٔ مداخله و تعیین نیازهای بررسی میدانی.</p>
+<div class="hero-actions"><a class="cta" href="#demo">شروع از نقشه <span aria-hidden="true">↓</span></a><a class="hero-secondary" href="#urban-diagnosis">پروندهٔ برنامه‌ریزی <span aria-hidden="true">↙</span></a></div><p class="method-note" id="execution-boundary"><b>دامنهٔ پژوهشی:</b> مقایسهٔ نتایج بازاجرای ثبت‌شده، نه تأیید رسمی مداخله؛ پرسش تازه و ورود داده در موتور مستقل خصوصی، و معیارها و پروندهٔ شواهد آزموده‌شده با RC2.9.</p>
 </div>
 
 </div>
 </section>
 <div class="wrap core">
-<section id="demo" class="atlas" aria-labelledby="atlas-title"><div class="section-top"><div><p class="eyebrow dark">۰۱ / اطلس تعاملی</p><h2 id="atlas-title">تهران، از مقیاس شهر تا مسیر پیاده</h2></div><p>شش مطالعهٔ محلی با یافتهٔ عددی، نقشه و کاربرد تصمیم؛ داده‌های آرشیوی و بازاجرای RC2.7 با برچسب جدا.</p></div>
-<div id="atlas-fold" class="atlas-shell"><iframe id="atlas-frame" title="اطلس تعاملی شهر تهران و پرونده‌های محلی" src="atlas-22.html?rc=3.15" data-src="atlas-22.html?rc=3.15"></iframe></div></section>
-<section id="advanced-decision-lab" class="adv-lab" aria-labelledby="adv-title">
-  <div class="adv-top"><div><p class="eyebrow dark">آزمایشگاه تصمیم · RC3.15</p><h2 id="adv-title">شرایطت را تعیین کن؛ نتیجه را ببین.</h2><p>به جای یک رتبهٔ کلی، ملاک‌ها را تغییر بده و ببین کدام نتیجه قابل محاسبه است و کجا داده کم داریم.</p></div><div class="adv-tag"><span></span> محاسبه در مرورگر<br><small>نتایج مدل ثبت‌شده + ترجیح کاربر</small></div></div>
+<div class="planning-sequence" aria-label="ترتیب خواندن پرونده"><a href="#demo"><b>۰۱</b> شواهد مکانی</a><span aria-hidden="true">←</span><a href="#urban-diagnosis"><b>۰۲</b> تشخیص مسئله</a><span aria-hidden="true">←</span><a href="#advanced-decision-lab"><b>۰۳</b> سنجش گزینه‌ها</a><span aria-hidden="true">←</span><a href="#ud-field"><b>۰۴</b> بررسی میدانی</a></div>
+<section id="demo" class="atlas" aria-labelledby="atlas-title"><div class="section-top"><div><p class="eyebrow dark">۰۱ / شواهد مکانی</p><h2 id="atlas-title">مسئله در کدام محدودهٔ تهران رخ می‌دهد؟</h2></div><p>محدوده را انتخاب کنید تا نقشه، شاهد عددی و کاربرد همان پرونده روشن شود. آرشیو و بازاجرای RC2.7 جدا هستند.</p></div>
+<div id="atlas-fold" class="atlas-shell"><iframe id="atlas-frame" title="اطلس تعاملی شهر تهران و پرونده‌های محلی" src="atlas-22.html?rc=3.16" data-src="atlas-22.html?rc=3.16"></iframe></div></section>
+<section id="urban-diagnosis" class="urban-dossier" aria-labelledby="ud-title">
+  <header class="ud-intro">
+    <div><p class="eyebrow dark">کارگاه شهرسازی · پروندهٔ تصمیم</p><h2 id="ud-title">مشکل کجاست و چه کاری می‌شود کرد؟</h2><p>از مسئلهٔ محلی شروع کن، شواهد را روی نقشه ببین و پیش از پیشنهاد مداخله، پیامدها و کمبودهای داده را مشخص کن.</p></div>
+    <div class="ud-evidence-badge"><span>وضعیت فعلی</span><strong>پژوهشی • نیازمند اعتبارسنجی</strong><small>هیچ مداخله‌ای تأیید اجرایی نشده</small></div>
+  </header>
+  <div class="ud-case-tabs" role="tablist" aria-label="پرونده‌های شهرسازانه">
+    <button role="tab" data-ud-case="vanak" aria-selected="true"><small>ونک · توزیع خدمات</small><b>نزدیکی به مدرسه، واقعاً دسترسی است؟</b></button>
+    <button role="tab" data-ud-case="pak" aria-selected="false"><small>پاک‌نژاد · اتصال شهری</small><b>پیاده‌راه یا اتصال همراه مکث؟</b></button>
+    <button role="tab" data-ud-case="enq" aria-selected="false"><small>انقلاب · پیوستگی عابر</small><b>شبکهٔ پیاده را درست دیده‌ایم؟</b></button>
+  </div>
+  <div class="ud-journey" aria-label="مراحل پرونده">
+    <div><i>۱</i><b>تشخیص مسئله</b><span>مسئلهٔ قابل بررسی</span></div>
+    <div><i>۲</i><b>شاهد مکانی</b><span>داده و مدل</span></div>
+    <div><i>۳</i><b>مقایسه اقدام</b><span>معیار و پیامد</span></div>
+    <div><i>۴</i><b>اعتبارسنجی</b><span>مشاهده هنوز لازم</span></div>
+  </div>
+  <div class="ud-workspace">
+    <aside class="ud-panel ud-story">
+      <p class="ud-step-label">۰۱ / مسئله</p><h3 id="ud-problem-title"></h3><p id="ud-problem"></p>
+      <div id="ud-controls-vanak">
+        <label for="ud-distance">حد قابل قبول پیمایش <output id="ud-distance-out">۳۰۰ متر</output></label><input id="ud-distance" type="range" min="100" max="1200" step="50" value="300">
+        <div class="ud-slider-label"><span>۱۰۰ متر</span><span>۱٬۲۰۰ متر</span></div><p class="ud-micro">ترجیحِ نمونه است؛ نه استاندارد قانونی.</p>
+        <label for="ud-network">فرض بازنمایی شبکه</label><select id="ud-network"><option value="screening">غربالگری شبکه</option><option value="explicit">فقط مسیر صریح پیاده</option></select>
+        <label for="ud-destination">مسیر کدام مدرسه را ببینیم؟</label><select id="ud-destination"><option value="all">همه مقصدهای ثبت‌شده</option></select>
+        <label class="ud-toggle"><input id="ud-shared" type="checkbox" checked> بخش‌های مشترکِ مسیرها را مشخص کن</label>
+      </div>
+      <div id="ud-controls-pak" hidden>
+        <label for="ud-intervention">گزینهٔ بررسی</label><select id="ud-intervention"><option value="baseline">وضع ثبت‌شده (پایه)</option><option value="connect" selected>فرض اتصال پیاده</option><option value="meet">فرض اتصال + فضای مکث</option></select>
+        <label for="ud-pak-policy">فرض عبور</label><select id="ud-pak-policy"><option value="screening">غربالگری شبکه</option><option value="explicit">فقط مسیر صریح پیاده</option></select>
+        <p class="ud-micro">گزینه‌ها روی دو گره ثابت و یک برداشت آرشیوی مدل شده‌اند؛ تغییر طول، اثر مشاهده‌شده در میدان نیست.</p>
+      </div>
+      <div id="ud-controls-enq" hidden>
+        <label for="ud-enq-network">بازنمایی شبکه</label><select id="ud-enq-network"><option value="centerline_only">فقط مرکزخط</option><option value="augmented" selected>مرکزخط + خطوط مستقل عابر</option></select>
+        <p class="ud-micro">مبدأ و مقصد D–E ثابت‌اند. تغییر نتیجه، حساسیت مدل به بازنمایی شبکه است نه تغییر واقعی خیابان.</p>
+      </div>
+      <div class="ud-insight" id="ud-insight"></div>
+      <div class="ud-sentence" id="ud-meaning"></div>
+    </aside>
+    <div class="ud-panel ud-map-panel">
+      <div class="ud-map-head"><div><p class="ud-step-label">۰۲ / شاهد روی نقشه</p><h3 id="ud-map-title"></h3></div><button id="ud-map-expand" type="button" class="ud-btn-minor">بزرگ‌نمایی ↗</button></div>
+      <div class="ud-map" id="ud-map-container">
+        <svg id="ud-vanak-map" viewBox="0 0 760 460" role="img" aria-label="نقشه مسیرهای واقعی مدل‌شده ونک"></svg>
+        <object id="ud-pak-map" data="pak-route-replay.svg?v=3.10" type="image/svg+xml" aria-label="مسیرهای مدل پاک‌نژاد" hidden></object>
+        <object id="ud-enq-map" data="enq-route-replay.svg?v=3.10" type="image/svg+xml" aria-label="مدل شبکه انقلاب" hidden></object>
+      </div>
+      <div class="ud-map-legend" id="ud-map-legend"></div>
+      <div id="ud-map-note" class="ud-map-note"></div><div id="ud-hotspot-controls" class="ud-hotspot-controls" hidden><label for="ud-hotspot-select">موضع قابل بررسی</label><select id="ud-hotspot-select" aria-label="انتخاب بخش مشترک"></select><button id="ud-hotspot-focus" class="ud-btn-minor" type="button">تمرکز روی این موضع</button></div><div id="ud-hotspot" class="ud-hotspot" hidden></div>
+      <div class="ud-indicators" id="ud-indicators"></div>
+      <div class="ud-actions"><button id="ud-open-technical" type="button" class="ud-btn-minor">اعداد، روش و آزمایش فنی ↓</button><button type="button" id="ud-export" class="ud-button">دریافت پروندهٔ تصمیم ↓</button></div>
+    </div>
+  </div>
+  <div class="ud-next">
+    <article class="ud-panel ud-action-panel"><p class="ud-step-label">۰۳ / چه مداخله‌ای؟</p><h3>گزینه‌های قابل بررسی</h3><div id="ud-actions-list"></div><p class="ud-micro">پیشنهادها، موضوع بررسی‌اند نه طرح اجرایی یا رتبه‌بندی نهایی.</p></article>
+    <article class="ud-panel ud-people-panel"><p class="ud-step-label">پیامد اجتماعی و شهری</p><h3>برای چه کسانی مهم است؟</h3><div id="ud-people"></div></article>
+    <article class="ud-panel ud-audit-panel"><p class="ud-step-label">۰۴ / اعتبارسنجی</p><h3 id="ud-field-title">قبل از تصمیم چه چیزی را باید ببینیم؟</h3><div id="ud-audit-list"></div><button id="ud-open-field" class="ud-btn-minor" type="button">باز کردن فرم مشاهدهٔ میدانی ↓</button></article>
+  </div>
+  <details class="ud-field" id="ud-field">
+    <summary><span><b>فرم ثبت مشاهدهٔ میدانی</b><small>قابل تکمیل روی دستگاه، بدون ارسال اطلاعات به وب</small></span><i>+</i></summary>
+    <div class="ud-field-wrap">
+      <div class="ud-field-head"><div><h3 id="ud-field-case"></h3><p>تمام ردیف‌ها در شروع «مشاهده نشده» هستند. تکمیل فرم، به معنی تأیید مستقل، ایمنی یا مجوز اجرا نیست.</p></div><div class="ud-field-status" id="ud-field-status">۰ مشاهده ثبت‌شده</div></div>
+      <div class="ud-field-date"><label>نوبت برداشت<select id="ud-visit-round"><option value="A">الف · نوبت اول</option><option value="B">ب · نوبت دوم</option></select></label><label>تاریخ و زمان مشاهده<input type="datetime-local" id="ud-visit-date"></label><label>اختلاف ساعت نسبت به UTC<input type="text" id="ud-visit-offset" placeholder="مثلاً +03:30"></label><label>شرایط مشاهده<input type="text" id="ud-visit-conditions" placeholder="آب‌وهوا، تردد، محدودیت‌ها"></label></div>
+      <p class="ud-micro">فقط از فضای عمومی امن مشاهده کن؛ در صورت خطر، عدم مجوز یا نامعلوم بودن عبور، «بررسی نشد» ثبت کن. هر نوبت جداگانه صادر می‌شود.</p><div id="ud-field-checks"></div>
+      <div class="ud-field-footer"><span id="ud-field-notice" aria-live="polite">داده‌ها فقط در همین تب باقی می‌مانند تا خروجی بگیری.</span><button id="ud-field-export" class="ud-button" type="button">خروجی مشاهده JSON ↓</button></div>
+      <p class="ud-micro">حریم خصوصی: نام و شماره تماس افراد، عکس قابل‌شناسایی افراد/کودکان یا اطلاعات مالک را وارد نکنید. برای شواهد، شناسهٔ فایل محلی یا یادداشت بی‌نام ثبت کنید.</p>
+    </div>
+  </details>
+  <details class="ud-provenance"><summary>منبع و حد تفسیر این پرونده</summary><p id="ud-source"></p><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors · ODbL 1.0</a> · <a href="vanak-spatial-diagnosis.json" download>داده تشخیص ونک</a> · <a href="enghelab-crossing-check.json" download>شواهد گذرگاه انقلاب</a> · <a href="field-checklist.json" download>تعریف فرم برداشت</a></details>
+  <dialog id="ud-dialog"><div class="ud-dialog-top"><b id="ud-dialog-title">نمای بزرگ نقشه</b><button id="ud-dialog-close" type="button">بستن ×</button></div><div id="ud-dialog-content"></div></dialog>
+</section>
+
+<section id="advanced-decision-lab" class="adv-lab technical-section" aria-labelledby="adv-title">
+  <div class="adv-top"><div><p class="eyebrow dark">۰۳ / آزمون روش و ملاک‌های تصمیم</p><h2 id="adv-title">پیش از انتخاب مداخله، فرض‌ها را بیازمایید.</h2><p>آستانه‌ها و ملاک‌های تصمیم را تغییر دهید تا فرق نتیجهٔ قابل محاسبه با اطلاعاتِ نیازمند بررسی روشن شود.</p></div><div class="adv-tag"><span></span> محاسبه در مرورگر<br><small>نتایج مدل ثبت‌شده + ترجیح کاربر</small></div></div>
   <div class="adv-tabs" role="tablist" aria-label="انتخاب آزمایش تحلیلی">
     <button id="adv-tab-pak" role="tab" aria-selected="true" aria-controls="adv-pak" data-adv="pak"><small>۰۱ · مداخله</small><b>پاک‌نژاد | مقایسهٔ گزینه‌ها</b></button>
     <button id="adv-tab-reach" role="tab" aria-selected="false" aria-controls="adv-reach" data-adv="reach"><small>۰۲ · دسترسی</small><b>ونک | حساسیت دسترسی خدمات</b></button>
@@ -93,9 +166,9 @@
   </div>
 </section>
 
-<section id="decision-desk" class="workbench" aria-labelledby="desk-title">
+<section id="decision-desk" class="workbench technical-section" aria-labelledby="desk-title">
 <span class="anchor-alias" id="design"></span><span class="anchor-alias" id="pak-compare"></span><span class="anchor-alias" id="enqelab-pilot"></span>
-<div class="section-top"><div><p class="eyebrow dark">۰۲ / کارگاه تصمیم</p><h2 id="desk-title">دو مسئله، یک موتور مقایسه</h2></div><p>انتخاب پرونده، گزینه و فرض شبکه، مسیر مدل و خروجی عددی را هم‌زمان تغییر می‌دهد.</p></div>
+<div class="section-top"><div><p class="eyebrow dark">پشتوانهٔ فنی / ۱</p><h2 id="desk-title">مسیر و فرض شبکه چگونه مقایسه می‌شوند؟</h2></div><p>برای بازبینی تفسیر مکانی، پرونده، گزینه و فرض شبکه را تغییر دهید و مسیر مدل را با سنجهٔ متناظر ببینید.</p></div>
 <div class="case-tabs" role="group" aria-label="انتخاب پرونده"><button class="case-tab" type="button" data-case="pak" aria-pressed="true"><span class="case-no">۰۱</span><span><b>پاک‌نژاد</b><small>مقایسهٔ مداخله و حداقل هدف</small></span><span class="tab-arrow">↙</span></button><button class="case-tab" type="button" data-case="enq" aria-pressed="false"><span class="case-no">۰۲</span><span><b>انقلاب و دانشگاه تهران</b><small>کنترل کیفیت شبکهٔ پیاده</small></span><span class="tab-arrow">↙</span></button></div>
 <div class="studio">
 <div class="studio-controls">
@@ -129,8 +202,8 @@
 <div class="studio-foot"><p id="case-caution">مسیرها از بازاجرای دادهٔ آرشیوی OSM هستند؛ تغییر مدل، اندازه‌گیری اثر مداخله در میدان نیست. ملاک هدف، ترجیح کاربر است.</p><div class="foot-actions"><button type="button" id="export-result">دریافت نتیجهٔ مقایسه ↓</button><button type="button" id="case-evidence">جزئیات و منابع همین پرونده ↓</button></div></div>
 <div class="more-details"><span id="method" class="anchor-alias"></span><span id="tech" class="anchor-alias"></span><span id="method-notes" class="anchor-alias"></span><details id="case-details"><summary>روش و منبع دادهٔ این دمو <span>+</span></summary><div id="baseline-vs-model" class="model-explain"><article><b>وضع مرجع</b><p id="baseline-detail">قطعهٔ ثبت‌شده با محدودیت دسترسی، بدون تغییر در شبکه.</p></article><article><b>بازاجرای مقایسه‌ای همان موتور</b><p id="model-detail">همان داده، همان دو گره؛ فقط فرض عبور از قطعه تغییر کرده است.</p></article></div><p id="source-detail"></p><p class="method-note">مسیرهای هندسی این دمو از بازاجرای ثبت‌شده RC2.6 و داده آرشیوی آمده‌اند. انتخاب گزینه و آستانه در مرورگر اعمال می‌شود؛ شبکه از نو ساخته نمی‌شود. موتور مستقل RC2.7 اکنون قواعد اتصال و معنای درخواست را دقیق‌تر کنترل می‌کند.</p><p><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors | ODbL 1.0</a> · <a href="crossing-audit-2026-12-28.json" download>شمارش تکمیلی گذرگاه‌ها</a> · <a href="crossing-audit-ODbL-1.0.txt" download>مجوز داده</a> · <a href="Estedad-OFL.txt" download>مجوز فونت</a></p></details></div>
 </section>
-<section id="access" class="access-study">
-<div class="section-top"><div><p class="eyebrow dark">۰۳ / سنجش دسترسی در مدل</p><h2>از یک نقطه تا مدرسه، خدمات و مترو</h2></div><p>فاصلهٔ مستقیم و مسیر شبکه از یک مبدأ مشخص با دادهٔ ثبت‌شده، نه یک امتیاز مبهم برای کل محله.</p></div>
+<section id="access" class="access-study technical-section">
+<div class="section-top"><div><p class="eyebrow dark">پشتوانهٔ فنی / ۲</p><h2>دسترسی هندسی یا پیمایش شبکه؟</h2></div><p>فاصلهٔ مستقیم و مسیر شبکه از یک مبدأ مشخص با دادهٔ ثبت‌شده، نه یک امتیاز مبهم برای کل محله.</p></div>
 <div class="access-tabs" role="group" aria-label="انتخاب محدوده دسترسی"><button type="button" data-access="vanak" aria-pressed="true"><b>میدان ونک</b><small>خدمات روزمره و آموزش</small></button><button type="button" data-access="metro" aria-pressed="false"><b>دانشگاه تهران تا مترو</b><small>ورودی غربی ایستگاه تئاتر شهر</small></button></div>
 <div class="access-panel">
 <div class="access-controls">
@@ -155,8 +228,8 @@
 </div>
 </section>
 
-<section id="results" class="results">
-<div class="section-top"><div><p class="eyebrow dark">۰۴ / نتیجه‌های پژوهشی</p><h2>از مسئلهٔ واقعی تا خروجی مشخص</h2></div><p>نمونه‌های ثبت‌شده از کاربرد موتور؛ سنجه‌های مدل، نه اثر میدانی. نتایج کهن با برچسب آرشیو و بازاجرای تازه با برچسب نسخه مشخص شده‌اند.</p></div>
+<section id="results" class="results technical-section">
+<div class="section-top"><div><p class="eyebrow dark">پشتوانهٔ فنی / ۳</p><h2>اعداد پرونده‌ها از چه شواهدی به دست آمده‌اند؟</h2></div><p>نمونه‌های ثبت‌شده از کاربرد موتور؛ سنجه‌های مدل، نه اثر میدانی. نتایج کهن با برچسب آرشیو و بازاجرای تازه با برچسب نسخه مشخص شده‌اند.</p></div>
 <aside class="hero-proof research-proof" aria-label="دامنه و اعتبار پروژه">
 <div class="hero-proof-head"><span>خروجی‌های ثبت‌شده</span><span dir="ltr">TEHRAN / RESEARCH</span></div>
 <div class="proof-main"><strong>۵۸۴٫۱</strong><span>متر اختلاف فاصلهٔ مدل<br><small>پاک‌نژاد · آزمون اتصال فرضی</small></span></div>
@@ -171,7 +244,7 @@
 </section>
 
 <section id="jet-plan" class="jet-plan">
-<div class="section-top"><div><p class="eyebrow dark">۰۵ / کاربرد و مسیر اعتبارسنجی</p><h2>از تحلیل شهری تا تصمیم مستند</h2></div><p>کوپایلت برای مقایسه مداخله، تحلیل دسترسی و ارزیابی گزینه‌های مبتنی بر داده طراحی شده است.</p></div>
+<div class="section-top"><div><p class="eyebrow dark">۰۴ / اقدام و اعتبارسنجی</p><h2>پیش از اجرای مداخله چه چیز باید بررسی شود؟</h2></div><p>کوپایلت برای مقایسه مداخله، تحلیل دسترسی و ارزیابی گزینه‌های مبتنی بر داده طراحی شده است.</p></div>
 <div class="jet-banner"><div><p class="micro">ارزش پیشنهادی</p><h3>مقایسهٔ شفاف گزینه‌ها پیش از اجرای مداخله</h3><p>شبکهٔ مکانی، مسیرهای قابل بازبینی و معیارهای تصمیم در یک محیط مشترک قرار می‌گیرند. هدف، کاهش زمان تحلیل و افزایش قابلیت اتکای گزارش است؛ اندازهٔ بهبود در پایلوت سنجیده خواهد شد.</p></div><div class="jet-output"><strong>خروجی‌های فعلی</strong><span>۰۱ · نقشه و مسیر مستند</span><span>۰۲ · مقایسهٔ کمی گزینه‌ها</span><span>۰۳ · گزارش تصمیم و منشأ داده</span></div></div>
 <div class="jet-grid">
 <article><div class="jet-step"><b>۰۱</b><span>قابلیت موجود</span></div><h3>ارزیابی گزینه‌های شهری</h3><p>مقایسهٔ سه گزینه در پاک‌نژاد، کنترل بازنمایی شبکه در انقلاب و سنجش دسترسی به خدمات و مترو با خروجی‌های بازاجرای موتور.</p><a href="#decision-desk">مقایسهٔ گزینه‌ها ↓</a></article>
@@ -183,8 +256,10 @@
 </section>
 
 </div>
-</main><footer><div class="wrap footer-wrap"><span dir="ltr">URBAN COPILOT · RC3.15</span><span>نمونهٔ پژوهشی برنامه‌ریزی شهری</span></div></footer>
+</main><footer><div class="wrap footer-wrap"><span dir="ltr">URBAN COPILOT · RC3.16</span><span>نمونهٔ پژوهشی برنامه‌ریزی شهری</span></div></footer>
 <dialog id="map-dialog" aria-label="نمای بزرگ نقشه"><div class="dialog-head"><b id="dialog-title">نقشهٔ مسیر انتخابی</b><button type="button" id="close-map">بستن ×</button></div><div id="map-dialog-content"></div></dialog><script src="showcase-v313.js?v=3.13"></script>
 <script src="vanak-thresholds-data.js?v=3.15"></script>
 <script src="advanced-lab-v315.js?v=3.15"></script>
+<script src="urban-diagnosis-data-v316.js?v=3.16"></script>
+<script src="urban-diagnosis-v316.js?v=3.16"></script>
 </body></html>
