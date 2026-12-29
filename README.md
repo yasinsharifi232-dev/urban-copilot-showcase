@@ -75,3 +75,7 @@ Four route maps now display selected street names from the original OSM ways, pl
 
 ### RC3.12 — compact ending
 - Removed redundant bottom method section and footer link. The case-specific collapsible explanation retains methodology, source data, and licenses. Old method anchors open that explanation. All analysis and atlas data remain unchanged.
+
+
+### RC3.13 — audit bridge (staged)
+Private engine RC2.7 passes 427 Python tests and 11 browser checks. The showcase remains read-only replay of archived geometries and applies the user preference in-browser; it is not the free-query engine. New 500 m replay values are explicitly versioned: Rey 85/88, Farhang 42/66 (legacy geometry fallback), Vanak education 5/8 within the 400 m screening threshold and school-only 4/5, nearest 299 m. Historic atlas and prior paths retained. No private engine, data package, or credentials included.
