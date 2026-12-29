@@ -79,3 +79,6 @@ Four route maps now display selected street names from the original OSM ways, pl
 
 ### RC3.13 — audit bridge (staged)
 Private engine RC2.7 passes 427 Python tests and 11 browser checks. The showcase remains read-only replay of archived geometries and applies the user preference in-browser; it is not the free-query engine. New 500 m replay values are explicitly versioned: Rey 85/88, Farhang 42/66 (legacy geometry fallback), Vanak education 5/8 within the 400 m screening threshold and school-only 4/5, nearest 299 m. Historic atlas and prior paths retained. No private engine, data package, or credentials included.
+
+### RC3.14 — local study profiles
+Six map selectors now expose a key result and study purpose, with selected case-specific summary, comparative evidence bars, interpretation, labelled archive/replay scope and links to existing on-page decision/access controls. Existing map geometries and engine data unchanged. No cross-case ranking and no new live computation.
