@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="logo-title logo-desc">
+  <title id="logo-title">Urban Copilot</title>
+  <desc id="logo-desc">A C-shaped urban corridor encircling two city blocks, with a coral waypoint.</desc>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="#112340"/>
+  <path d="M47 13H29L13 29V46H47" fill="none" stroke="#f6f8fc" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30 22h15v11H30z" fill="#7494f4"/>
+  <path d="M22 35h15v6H22z" fill="#4269d8"/>
+  <circle cx="47" cy="13" r="5.3" fill="#f18a72" stroke="#112340" stroke-width="2"/>
+  <path d="M45 46h2" stroke="#7494f4" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

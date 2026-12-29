@@ -10,13 +10,16 @@
 <link rel="stylesheet" href="advanced-lab-v315.css?v=3.15">
 <link rel="stylesheet" href="showcase-v316.css?v=3.16">
 <link rel="stylesheet" href="urban-diagnosis-v316.css?v=3.16">
+<link rel="stylesheet" href="showcase-v317.css?v=3.17">
+<link rel="icon" type="image/svg+xml" href="urban-copilot-mark.svg?v=3.17">
+<link rel="stylesheet" href="named-audit-v317.css?v=3.17">
 </head>
 <body>
 <a class="skip" href="#demo">رفتن به نقشه و پرونده‌های شهری</a>
 <header class="site-head"><nav class="wrap nav" aria-label="ناوبری اصلی">
-<a class="brand" href="#" aria-label="Urban Copilot"><span class="mark" aria-hidden="true"><svg viewBox="0 0 42 42"><path d="M7 31L21 6l14 25M14 23h14M21 6v30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="7" cy="31" r="3" fill="currentColor"/><circle cx="35" cy="31" r="3" fill="currentColor"/></svg></span><span><b dir="ltr">Urban Copilot</b><small>کوپایلت برنامه‌ریزی شهری</small></span></a>
-<div class="navlinks"><a href="#demo">شواهد مکانی</a><a class="nav-focus" href="#urban-diagnosis">تشخیص مسئله و اقدام</a><a href="#advanced-decision-lab">آزمون ملاک‌ها</a><a href="#results">پشتوانه پژوهشی</a><a href="#jet-plan">اعتبارسنجی</a></div>
-<span class="edition" dir="ltr">RC 3.16</span>
+<a class="brand" href="#" aria-label="Urban Copilot"><span class="mark" aria-hidden="true"><img src="urban-copilot-mark.svg?v=3.17" width="42" height="42" alt=""></span><span><b dir="ltr">Urban Copilot</b><small>کوپایلت برنامه‌ریزی شهری</small></span></a>
+<div class="navlinks"><a href="#demo">شواهد مکانی</a><a class="nav-focus" href="#named-district-audit">مسیرهای ۲۲ منطقه</a><a href="#urban-diagnosis">تشخیص مسئله و اقدام</a><a href="#advanced-decision-lab">آزمون ملاک‌ها</a><a href="#results">پشتوانه پژوهشی</a><a href="#jet-plan">اعتبارسنجی</a></div>
+<span class="edition" dir="ltr">RC 3.17</span>
 </nav></header>
 <main>
 <section class="hero">
@@ -24,15 +27,36 @@
 <div><p class="eyebrow"><span class="dot"></span> فناوری و نوآوری | جِت ۲</p>
 <h1>از مسئلهٔ شهری تا <em>مداخلهٔ سنجیده.</em></h1>
 <p class="hero-lead">پرونده‌های محلی تهران: مسئله، شواهد مکانی و تفسیر؛ سپس مقایسهٔ مداخله و تعیین نیازهای بررسی میدانی.</p>
-<div class="hero-actions"><a class="cta" href="#demo">شروع از نقشه <span aria-hidden="true">↓</span></a><a class="hero-secondary" href="#urban-diagnosis">پروندهٔ برنامه‌ریزی <span aria-hidden="true">↙</span></a></div><p class="method-note" id="execution-boundary"><b>دامنهٔ پژوهشی:</b> مقایسهٔ نتایج بازاجرای ثبت‌شده، نه تأیید رسمی مداخله؛ پرسش تازه و ورود داده در موتور مستقل خصوصی، و معیارها و پروندهٔ شواهد آزموده‌شده با RC2.9.</p>
+<div class="hero-actions"><a class="cta" href="#demo">شروع از نقشه <span aria-hidden="true">↓</span></a><a class="hero-secondary" href="#named-district-audit">مسیرهای نام‌دار ۲۲ منطقه <span aria-hidden="true">↙</span></a></div><p class="method-note" id="execution-boundary"><b>دامنهٔ پژوهشی:</b> مقایسهٔ نتایج بازاجرای ثبت‌شده، نه تأیید رسمی مداخله؛ پرسش تازه و ورود داده در موتور مستقل خصوصی، و معیارها و پروندهٔ شواهد آزموده‌شده با RC2.9.</p>
 </div>
 
 </div>
 </section>
 <div class="wrap core">
 <div class="planning-sequence" aria-label="ترتیب خواندن پرونده"><a href="#demo"><b>۰۱</b> شواهد مکانی</a><span aria-hidden="true">←</span><a href="#urban-diagnosis"><b>۰۲</b> تشخیص مسئله</a><span aria-hidden="true">←</span><a href="#advanced-decision-lab"><b>۰۳</b> سنجش گزینه‌ها</a><span aria-hidden="true">←</span><a href="#ud-field"><b>۰۴</b> بررسی میدانی</a></div>
-<section id="demo" class="atlas" aria-labelledby="atlas-title"><div class="section-top"><div><p class="eyebrow dark">۰۱ / شواهد مکانی</p><h2 id="atlas-title">مسئله در کدام محدودهٔ تهران رخ می‌دهد؟</h2></div><p>محدوده را انتخاب کنید تا نقشه، شاهد عددی و کاربرد همان پرونده روشن شود. آرشیو و بازاجرای RC2.7 جدا هستند.</p></div>
-<div id="atlas-fold" class="atlas-shell"><iframe id="atlas-frame" title="اطلس تعاملی شهر تهران و پرونده‌های محلی" src="atlas-22.html?rc=3.16" data-src="atlas-22.html?rc=3.16"></iframe></div></section>
+<section id="demo" class="atlas" aria-labelledby="atlas-title"><div class="section-top"><div><p class="eyebrow dark">۰۱ / شواهد مکانی</p><h2 id="atlas-title">مسئله در کدام محدودهٔ تهران رخ می‌دهد؟</h2></div><p>محدوده را انتخاب کنید تا نقشه، شاهد عددی و کاربرد همان پرونده روشن شود. این شش پروندهٔ آرشیوی و بازاجرای RC2.7 جدا از بخش مسیرهای نام‌دار هستند.</p></div>
+<div id="atlas-fold" class="atlas-shell"><iframe id="atlas-frame" title="اطلس تعاملی شهر تهران و پرونده‌های محلی" src="atlas-22.html?rc=3.17" data-src="atlas-22.html?rc=3.17"></iframe></div></section>
+<section id="named-district-audit" class="named-audit" aria-labelledby="nda-title">
+<header class="nda-top"><div><p class="eyebrow dark">ممیزی هدفمند · حمل‌ونقل همگانی و کاربری‌های شهری</p><h2 id="nda-title">پیوند حمل‌ونقل همگانی با کاربری‌های شهری</h2><p>پنج نوع مبدأ حمل‌ونقل و شش گروه مقصدِ دارای عملکرد نام‌دار روی نقشه؛ در هر منطقه یک پروندهٔ متنوع و یک پروندهٔ همسانِ سلامت. این نمونه‌ها برای تشخیص و بررسی‌اند، نه رتبه‌بندی یا پوشش کامل منطقه.</p></div><div class="nda-summary"><strong id="nda-count-pairs">—</strong><small>زوج نام‌دار در مجموعهٔ انتخابی</small><span id="nda-count-routes">در حال بارگذاری</span></div></header>
+<div class="nda-context"><b>پرسش مشترک:</b> از نقطهٔ حمل‌ونقل همگانی تا کاربری مشخص، پیوند پیادهٔ مدل‌شده کجاست و چه شواهدی برای تصمیم لازم است؟ <span>نام‌ها از رکورد عمومی OSM آمده‌اند؛ کاربری رسمی، فعالیت فعلی خدمت، ورودی واقعی و دسترسی میدانی تأیید نشده است.</span></div>
+<div class="nda-series" role="group" aria-label="انتخاب مجموعهٔ تحلیل"><button type="button" data-nda-series="diverse" aria-pressed="true"><b>ماتریس حمل‌ونقل × کاربری</b><small>۲۲ نمونه متنوع؛ مسئلهٔ شهرسازی</small></button><button type="button" data-nda-series="health" aria-pressed="false"><b>ممیزی همسان خدمات سلامت</b><small>۲۲ مسیر هم‌نوع تا داروخانه</small></button></div><div class="nda-matrix" id="nda-matrix-wrap"><div class="nda-matrix-head"><b>ماتریس نمونه‌های واقعی</b><span>هر خانه = تعداد نمونهٔ انتخاب‌شده، نه پوشش شهر. صفر یعنی نمونه‌ای انتخاب نشده. برای مشاهده، خانهٔ دارای نمونه را انتخاب کن.</span></div><div id="nda-matrix" class="nda-matrix-scroll"></div></div><div class="nda-picker"><div><label>انتخاب منطقهٔ مبدأ (مرز نمایشی آرشیوی)</label><div id="nda-districts" class="nda-districts" role="group" aria-label="انتخاب منطقه"></div></div><div class="nda-key"><span><i class="nda-dot" data-state="modeled"></i> مسیر مدل‌شده</span><span><i class="nda-dot" data-state="unknown"></i> مسیر یا اتصال نامعین</span></div></div>
+<div class="nda-workspace">
+  <div class="nda-info">
+    <div class="nda-route-title"><span id="nda-district-label" class="nda-chip">منطقه —</span><h3 id="nda-pair-title">—</h3></div>
+    <div class="nda-endpoints"><div><small>مبدأ حمل‌ونقل</small><a id="nda-origin-link" target="_blank" rel="noopener"></a><span id="nda-origin-kind"></span></div><i aria-hidden="true">←</i><div><small>مقصد کاربری / خدمت</small><a id="nda-target-link" target="_blank" rel="noopener"></a><span id="nda-target-kind"></span></div></div>
+    <label for="nda-policy">فرض مدل پیاده</label><select id="nda-policy"><option value="screening">غربالگری شبکه (برای بررسی اولیه)</option><option value="explicit">فقط مسیر صریح پیاده</option></select>
+    <div class="nda-answer" id="nda-answer" aria-live="polite"></div>
+    <div class="nda-stat-grid"><div><small>فاصله مستقیم هندسی</small><strong id="nda-direct">—</strong></div><div><small>طول مسیر محاسبه‌شده</small><strong id="nda-network">—</strong></div><div><small>اتصال به شبکه: مبدأ / مقصد</small><strong id="nda-snap">—</strong></div></div>
+    <div class="nda-meaning"><b>معنی شهرسازانه و گام بعد</b><p id="nda-interpretation"></p><p id="nda-checks"></p></div>
+    <details class="nda-source"><summary>منبع دقیق و کیفیت داده</summary><p id="nda-source"></p><a id="nda-source-data" href="named-district-evidence.json" download>دادهٔ عددی و هندسهٔ مسیرها ↓</a></details>
+  </div>
+  <div class="nda-mapcard"><div class="nda-maphead"><div><strong id="nda-map-title">نقشهٔ مسیر</strong><small>هندسهٔ واقعی شبکهٔ برداشت شده، بدون مسیر ساختگی</small></div><button id="nda-map-expand" type="button" class="nda-secondary">نمای بزرگ ↗</button></div><svg id="nda-map" viewBox="0 0 760 470" role="img" aria-label="مبدأ نام‌دار، مقصد و مسیر محاسبه‌شده شهر تهران"></svg><div class="nda-legend"><span><i style="--symbol:#2251d0"></i> مسیر مدل‌شده</span><span><i style="--symbol:#d9755e"></i> خط مستقیم، نه مسیر عابر</span><span><i style="--symbol:#a7b3c5"></i> معابر زمینه</span></div><p id="nda-map-note"></p><div class="nda-actions"><button id="nda-export-one" type="button" class="nda-secondary">گزارش همین مسیر ↓</button><button id="nda-export-all" type="button" class="nda-primary">گزارش همهٔ ۲۲ منطقه ↓</button></div></div>
+</div>
+<aside class="nda-municipal"><div><b>داده‌ای که از شهرداری لازم داریم</b><p>اگر شهرداری داده‌های مکانیِ به‌روز و قابل اتکای رمپ‌ها، عرض آزاد و شیب پیاده‌رو، کیفیت سطح، گذرگاه‌ها، چراغ‌های عابر و موانع فیزیکی را فراهم کند، می‌توان گزینه‌ها را برای گروه‌های دارای نیاز حرکتی متفاوت بهتر ارزیابی و تصمیم‌ها را دقیق‌تر اولویت‌بندی کرد. نبود این داده‌ها نه دلیل نامناسب‌سازی است و نه دلیل مناسب‌بودن مسیر.</p></div></aside>
+<details id="nda-table-details" class="nda-table"><summary>فهرست کامل زوج‌های نام‌دار و وضعیت شواهد (۲۲ منطقه)</summary><div id="nda-table"></div><p>انتساب منطقه بر اساس مرز نمایشی نسخهٔ آرشیوی ۲۵ دسامبر ۲۰۲۵ است، نه مرز مصوب شهرداری. مقایسه اعداد مناطق، رتبه‌بندی دسترسی کل جمعیت یا کل خدمات نیست.</p></details>
+<dialog id="nda-dialog"><div class="nda-dialog-head"><b id="nda-dialog-title"></b><button id="nda-dialog-close" type="button">بستن ×</button></div><div id="nda-dialog-content"></div></dialog>
+</section>
+
 <section id="urban-diagnosis" class="urban-dossier" aria-labelledby="ud-title">
   <header class="ud-intro">
     <div><p class="eyebrow dark">کارگاه شهرسازی · پروندهٔ تصمیم</p><h2 id="ud-title">مشکل کجاست و چه کاری می‌شود کرد؟</h2><p>از مسئلهٔ محلی شروع کن، شواهد را روی نقشه ببین و پیش از پیشنهاد مداخله، پیامدها و کمبودهای داده را مشخص کن.</p></div>
@@ -56,7 +80,7 @@
         <label for="ud-distance">حد قابل قبول پیمایش <output id="ud-distance-out">۳۰۰ متر</output></label><input id="ud-distance" type="range" min="100" max="1200" step="50" value="300">
         <div class="ud-slider-label"><span>۱۰۰ متر</span><span>۱٬۲۰۰ متر</span></div><p class="ud-micro">ترجیحِ نمونه است؛ نه استاندارد قانونی.</p>
         <label for="ud-network">فرض بازنمایی شبکه</label><select id="ud-network"><option value="screening">غربالگری شبکه</option><option value="explicit">فقط مسیر صریح پیاده</option></select>
-        <label for="ud-destination">مسیر کدام مدرسه را ببینیم؟</label><select id="ud-destination"><option value="all">همه مقصدهای ثبت‌شده</option></select>
+        <label for="ud-destination">مسیر کدام مدرسه را ببینیم؟</label><select id="ud-destination"><option value="all">همه مدارس نام‌دار ثبت‌شده</option></select>
         <label class="ud-toggle"><input id="ud-shared" type="checkbox" checked> بخش‌های مشترکِ مسیرها را مشخص کن</label>
       </div>
       <div id="ud-controls-pak" hidden>
@@ -86,7 +110,7 @@
   </div>
   <div class="ud-next">
     <article class="ud-panel ud-action-panel"><p class="ud-step-label">۰۳ / چه مداخله‌ای؟</p><h3>گزینه‌های قابل بررسی</h3><div id="ud-actions-list"></div><p class="ud-micro">پیشنهادها، موضوع بررسی‌اند نه طرح اجرایی یا رتبه‌بندی نهایی.</p></article>
-    <article class="ud-panel ud-people-panel"><p class="ud-step-label">پیامد اجتماعی و شهری</p><h3>برای چه کسانی مهم است؟</h3><div id="ud-people"></div></article>
+    <article class="ud-panel ud-people-panel"><p class="ud-step-label">پیامد اجتماعی و شهری</p><h3>برای چه کسانی مهم است؟</h3><div id="ud-people"></div><aside class="municipal-access-note"><b>دادهٔ مناسب‌سازی از شهرداری</b><p>اگر لایه‌های به‌روز پیاده‌روها (عرض آزاد، شیب و جنس سطح)، جدول و رمپ، گذرگاه، چراغ و کف‌پوش برجسته از شهرداری در اختیار ما قرار گیرد، سنجش گزینه‌ها برای افراد دارای معلولیت دقیق‌تر و منصفانه‌تر خواهد بود. اکنون دسترس‌پذیری واقعی مسیرها تأیید نشده و نیاز به برداشت میدانی دارد.</p></aside></article>
     <article class="ud-panel ud-audit-panel"><p class="ud-step-label">۰۴ / اعتبارسنجی</p><h3 id="ud-field-title">قبل از تصمیم چه چیزی را باید ببینیم؟</h3><div id="ud-audit-list"></div><button id="ud-open-field" class="ud-btn-minor" type="button">باز کردن فرم مشاهدهٔ میدانی ↓</button></article>
   </div>
   <details class="ud-field" id="ud-field">
@@ -151,7 +175,7 @@
       <h3>شعاع پیمایش دلخواه</h3>
       <label for="adv-reach-threshold">حداکثر فاصله در شبکه <output id="adv-reach-threshold-out">۴۰۰ متر</output></label><input id="adv-reach-threshold" type="range" min="100" max="1200" step="50" value="400"><div class="adv-scale"><span>۱۰۰ متر</span><span>۱٬۲۰۰ متر</span></div>
       <label for="adv-reach-policy">فرض شبکه</label><select id="adv-reach-policy"><option value="screening">غربالگری شبکه</option><option value="explicit">فقط مسیر صریح پیاده</option></select>
-      <label for="adv-reach-category">گروه مقصد</label><select id="adv-reach-category"><option value="all">همه مقصدهای بررسی‌شده</option></select>
+      <label class="adv-check"><input id="adv-reach-archive" type="checkbox"> نمایش رکوردهای فاقد نام، فقط برای ممیزی دادهٔ آرشیوی</label><label for="adv-reach-category">گروه مقصد</label><select id="adv-reach-category"><option value="all">همه مقصدهای بررسی‌شده</option></select>
       <div class="adv-divider"></div>
       <label for="adv-reach-snap">حداکثر اتصال قابل بررسی <output id="adv-reach-snap-out">۳۰ متر</output></label><input id="adv-reach-snap" type="range" min="0" max="30" step="5" value="30"><div class="adv-scale"><span>۰</span><span>۳۰ متر</span></div>
       <p class="adv-hint">حد اتصال و فاصله معیار دلخواه کاربر است، نه استاندارد. سقف اتصال در بازاجرای داده ۳۰ متر است. نبود مسیر در مدل به معنی ناممکن‌بودن پیاده‌روی واقعی نیست.</p>
@@ -215,7 +239,7 @@
 <button type="button" data-target="health" aria-pressed="false"><span>داروخانه شبانه‌روزی قانون</span><small>خدمات سلامت</small></button>
 <button type="button" data-target="bus" aria-pressed="false"><span>ایستگاه اتوبوس نزدیک میدان</span><small>حمل‌ونقل عمومی · نام ثبت نشده</small></button>
 </div></fieldset></div>
-<div id="metro-access-options" hidden><div class="metro-context"><b>مسیر ثابت B → M</b><p>B گرهٔ پیاده‌رو مقابل سردر دانشگاه است؛ M ورودی غربی ایستگاه مترو تئاتر شهر، تأییدشده در رابطهٔ OSM ایستگاه.</p></div><div class="education-stats"><div><strong>۸۴۵٫۸</strong><small>متر مسیر شبکهٔ غربالگری</small></div><div><strong>۸۵۳٫۶</strong><small>متر مسیر صریح پیاده</small></div></div><div class="crossing-note" id="metro-crossing-note"><b>گره‌های عبور ثبت‌شده</b><p id="metro-crossing-text">۸ گره عبور و ۳ خط گذرگاه علامت‌دار در مسیر غربالگری.</p></div></div>
+<div id="metro-access-options" hidden><div class="metro-context"><b>مسیر ثابت B → M</b><p>B گرهٔ پیاده‌رو مقابل سردر دانشگاه است؛ M ورودی غربی ایستگاه مترو تئاتر شهر، تأییدشده در رابطهٔ OSM ایستگاه.</p></div><div class="education-stats"><div><strong>۸۴۵٫۸</strong><small>متر مسیر شبکهٔ غربالگری</small></div><div><strong>۸۵۳٫۶</strong><small>متر مسیر صریح پیاده</small></div></div><div class="crossing-note" id="metro-crossing-note"><b>گره‌های عبور ثبت‌شده</b><p id="metro-crossing-text">۸ گره عبور و ۳ خط گذرگاه علامت‌دار در مسیر غربالگری.</p></div><aside class="municipal-access-note"><b>دادهٔ رسمی موردنیاز</b><p>لایه‌های به‌روز شهرداری از پیاده‌رو، جدول و رمپ، گذرگاه و کف‌پوش برجسته، ارزیابی گزینه‌های دسترس‌پذیر را بهتر می‌کنند. نبود یا وجود این امکانات فعلاً تأیید نشده است.</p></aside></div>
 <fieldset><legend>روش سنجش</legend><div class="segmented access-mode"><button type="button" data-access-mode="direct" aria-pressed="false">خط مستقیم هندسی</button><button type="button" data-access-mode="network" aria-pressed="true">مسیر شبکه پیاده</button><button type="button" data-access-mode="explicit" id="access-explicit" aria-pressed="false" hidden>مسیر صریح پیاده</button></div></fieldset>
 <details class="access-detail"><summary>منبع و شیوه اندازه‌گیری</summary><p id="access-source">ونک، خروجی آرشیوی ۲۶ دسامبر ۲۰۲۶ از OSM؛ مبدأ 35.7575611, 51.4099618. فاصله شبکه از نقطه اتصال روی معبر تا نقطه اتصال مقصد است؛ فاصله مستقیم بین مختصات مبدأ و مقصد است. جابه‌جایی اتصال‌ها جدا ثبت شده است.</p><p><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors | ODbL 1.0</a></p></details>
 </div>
@@ -248,18 +272,19 @@
 <div class="jet-banner"><div><p class="micro">ارزش پیشنهادی</p><h3>مقایسهٔ شفاف گزینه‌ها پیش از اجرای مداخله</h3><p>شبکهٔ مکانی، مسیرهای قابل بازبینی و معیارهای تصمیم در یک محیط مشترک قرار می‌گیرند. هدف، کاهش زمان تحلیل و افزایش قابلیت اتکای گزارش است؛ اندازهٔ بهبود در پایلوت سنجیده خواهد شد.</p></div><div class="jet-output"><strong>خروجی‌های فعلی</strong><span>۰۱ · نقشه و مسیر مستند</span><span>۰۲ · مقایسهٔ کمی گزینه‌ها</span><span>۰۳ · گزارش تصمیم و منشأ داده</span></div></div>
 <div class="jet-grid">
 <article><div class="jet-step"><b>۰۱</b><span>قابلیت موجود</span></div><h3>ارزیابی گزینه‌های شهری</h3><p>مقایسهٔ سه گزینه در پاک‌نژاد، کنترل بازنمایی شبکه در انقلاب و سنجش دسترسی به خدمات و مترو با خروجی‌های بازاجرای موتور.</p><a href="#decision-desk">مقایسهٔ گزینه‌ها ↓</a></article>
-<article><div class="jet-step"><b>۰۲</b><span>پایلوت پیشنهادی</span></div><h3>پیاده‌روی در محور انقلاب</h3><p>پیوستگی پیاده‌رو، گذرگاه، موانع BRT، دسترسی افراد کم‌توان و ورودی ایستگاه در مسیرهای ثابت، با تطبیق برداشت میدانی و مدل شبکه.</p><a href="#access" data-open-access="metro">مسیر دانشگاه تا مترو ↓</a></article>
+<article><div class="jet-step"><b>۰۲</b><span>پایلوت پیشنهادی</span></div><h3>پیاده‌روی در محور انقلاب</h3><p>پیوستگی پیاده‌رو، گذرگاه، موانع BRT، دسترس‌پذیری برای افراد دارای معلولیت و ورودی ایستگاه در مسیرهای ثابت باید با برداشت میدانی و دادهٔ رسمی مناسب‌سازی بررسی شود.</p><a href="#access" data-open-access="metro">مسیر دانشگاه تا مترو ↓</a></article>
 <article><div class="jet-step"><b>۰۳</b><span>شاخص ارزیابی</span></div><h3>کارایی و قابلیت اتکا</h3><p>مقایسهٔ تحلیل دستی و کوپایلت با مسئله و داده مشترک؛ سنجش زمان تهیهٔ گزارش، اختلاف فاصله با کنترل میدانی و پوشش گذرگاه‌های تأییدشده.</p><span class="jet-kpi">زمان تحلیل · اختلاف فاصله · پوشش شواهد</span></article>
-<article><div class="jet-step"><b>۰۴</b><span>توسعهٔ نهادی</span></div><h3>همکاری با نهادهای شهری</h3><p>تطبیق لایه‌های رسمی معابر، کاربری زمین، گذرگاه و دسترسی در صورت دسترسی مجاز به داده؛ تهیهٔ خروجی بازبینی‌پذیر برای طراح و سازمان ترافیک.</p><span class="jet-kpi">داده رسمی · کنترل کیفیت · بازتولیدپذیری</span></article>
+<article><div class="jet-step"><b>۰۴</b><span>توسعهٔ نهادی</span></div><h3>همکاری با نهادهای شهری</h3><p>دادهٔ به‌روز شهرداری دربارهٔ عرض آزاد و شیب پیاده‌رو، جدول و رمپ، گذرگاه، چراغ و کف‌پوش برجسته، تصمیم‌های مربوط به دسترس‌پذیری افراد دارای معلولیت را دقیق‌تر می‌کند. این همکاری پیشنهاد توسعه است؛ داده هنوز در مدل اعتبارسنجی نشده است.</p><span class="jet-kpi">داده رسمی · کنترل کیفیت · بازتولیدپذیری</span></article>
 </div>
 <p class="jet-scope">پایلوت و همکاری نهادی برنامهٔ توسعه هستند؛ خروجی‌های موجود از دادهٔ ثبت‌شده و بازاجرای مدل به دست آمده‌اند.</p>
 </section>
 
 </div>
-</main><footer><div class="wrap footer-wrap"><span dir="ltr">URBAN COPILOT · RC3.16</span><span>نمونهٔ پژوهشی برنامه‌ریزی شهری</span></div></footer>
-<dialog id="map-dialog" aria-label="نمای بزرگ نقشه"><div class="dialog-head"><b id="dialog-title">نقشهٔ مسیر انتخابی</b><button type="button" id="close-map">بستن ×</button></div><div id="map-dialog-content"></div></dialog><script src="showcase-v313.js?v=3.13"></script>
+</main><footer><div class="wrap footer-wrap"><span dir="ltr">URBAN COPILOT · RC3.17</span><span>نمونهٔ پژوهشی برنامه‌ریزی شهری</span></div></footer>
+<dialog id="map-dialog" aria-label="نمای بزرگ نقشه"><div class="dialog-head"><b id="dialog-title">نقشهٔ مسیر انتخابی</b><button type="button" id="close-map">بستن ×</button></div><div id="map-dialog-content"></div></dialog><script src="showcase-v317.js?v=3.17"></script>
 <script src="vanak-thresholds-data.js?v=3.15"></script>
-<script src="advanced-lab-v315.js?v=3.15"></script>
-<script src="urban-diagnosis-data-v316.js?v=3.16"></script>
-<script src="urban-diagnosis-v316.js?v=3.16"></script>
+<script src="advanced-lab-v317.js?v=3.17"></script>
+<script src="urban-diagnosis-data-v317.js?v=3.17"></script>
+<script src="urban-diagnosis-v317.js?v=3.17"></script>
+<script src="named-audit-v317.js?v=3.17"></script>
 </body></html>

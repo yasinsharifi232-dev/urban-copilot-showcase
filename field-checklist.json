@@ -1,1 +1,3122 @@
-{"schema_version":"urban-copilot-field-checklist-1.0","scope":"چارچوب نمونه کنترل میدانی تصمیم‌های شهرسازی؛ برداشت حضوری، تأیید قانونی، ارزیابی ایمنی حرفه‌ای، شمارش نماینده جمعیت، یا تأیید اجرا انجام نشده است.","coordinate_order":"[lon,lat] WGS84; mapped anchors are not instructions to stand on a road","status_options":[{"id":"not_observed","label":"هنوز برداشت نشده"},{"id":"observed","label":"مشاهده کیفی همین زمان"},{"id":"measured","label":"اندازه‌گیری با روش ثبت‌شده"},{"id":"document_reviewed","label":"سند رسمی قابل استناد بررسی شد"},{"id":"unknown","label":"نامعلوم/قابل اثبات نبود"},{"id":"conflict","label":"شواهد متعارض"},{"id":"unsafe_deferred","label":"به دلیل ایمنی/عدم مجوز بررسی نشد"},{"id":"not_applicable","label":"نامرتبط با محل/سنجه"}],"default_status":"not_observed","required_common_fields":[{"id":"visited_at_local","label":"تاریخ و زمان مشاهده","type":"datetime-local","required":true},{"id":"utc_offset","label":"اختلاف ساعت نسبت به UTC","type":"text","required":true},{"id":"conditions","label":"هوا/رویداد/تردد و محدودیت مشاهده","type":"text","required":true},{"id":"location_match","label":"همسانی موضع","type":"select","required":true,"options":[{"id":"exact","label":"نقطه/مسیر ثابت همسان"},{"id":"nearby","label":"نقطه مجاور؛ اتصال جدا"},{"id":"unknown","label":"نامعلوم"}]},{"id":"method_note","label":"روش مشاهده یا اندازه‌گیری و حدود خطا","type":"text","required":true},{"id":"evidence_ref","label":"مرجع بدون هویت (کد یادداشت/عکس مجاز/شماره سند)","type":"text","required":false}],"cases":[{"id":"pak","title":"پاک‌نژاد | مداخله اتصال پیاده و فضای مکث","problem":"شبکه پیاده در کریدور نامزد پیوستگی قابل اتکا ندارد؛ مدل آرشیوی نشان می‌دهد یک اتصال فرضی می‌تواند فاصله را کم کند، ولی امکان اجرا نامعلوم است.","modeled_evidence":{"description":"بازپخش ثابت موتور RC2.8 با منبع آرشیوی؛ طول قطعه ۱۲۹۷٫۴ متر، وضع ثبت‌شده ۱۸۶۹٫۹ متر، اتصال فرضی ۱۲۸۵٫۸ متر، کاهش ۵۸۴٫۱ متر در غربالگری؛ پایه سیاست صریح نامعین. فرض مکث ۲۰×۳=۶۰ م² فقط برنامه طرح، نه مساحت واقعی.","source_sha256":"4f2a09c42f209a1cc6a7875e3bbbba8c84ec3bd4b5cb74d54e1dcef4f6c078a9","candidate_osm_way_id":"443868719","source":"https://www.openstreetmap.org/way/443868719"},"limits":"بازدید امروز اثر مداخله اجرا نشده را اندازه نمی‌گیرد؛ حق عبور، ایمنی، هزینه، عرض، تقاضا و مالکیت بدون شواهد مستقل نامعلوم هستند. موقعیت وسط کریدور صرفاً مرجع موضع است.","anchors":[{"id":"P-S","label":"S | گذرگاه ثبت‌شده نزدیک دادمان","osm_id":"node:7157454117","coordinates":[51.3666271,35.7666923],"role":"گره ثابت مبدأ؛ اگر روی سواره‌رو است تنها از فضای عمومی کنار آن مشاهده شود"},{"id":"P-M","label":"میانه کریدور | گره ثبت‌شده 362832156","osm_id":"node:362832156","coordinates":[51.3671722,35.7603967],"role":"مرجع مکانی کریدور، نه جای ایستادن یا نقطه مکث پیشنهادی"},{"id":"P-T","label":"T | موقعیت توقف اتوبوس میدان صنعت","osm_id":"node:7589978136","coordinates":[51.367282,35.7552828],"role":"گره ثابت مقصد مدل؛ نه لزوماً محل سوارشدن مسافر"},{"id":"P-WSTART","label":"رأس آغاز خط معبر نامزد","osm_id":"node:1653426199","coordinates":[51.3665696,35.766785],"role":"مرجع هندسی راه؛ بازدید از حاشیه امن"}],"checks":[{"id":"PK01","label":"کنترل وضعیت کریدور و مجاز بودن عبور","question":"آیا وضعیت امروز همان محدودیت ثبت‌شده در برداشت آرشیوی است؟","target":["P-S","P-M","P-T","P-WSTART"],"method":"از حاشیه عمومی امن، علائم و مانع قابل رؤیت در هر موضع را ثبت کنید. اگر محدودیت روشن نیست، عبور نکنید؛ وضعیت «نامعلوم».","decision_use":"برای اصلاح سیاست گراف و اعتبار گزینه اتصال پیاده؛ دسترسی حقوقی نیازمند سند مستقل است.","required_fields":[{"id":"access_state","label":"وضعیت مشاهده","type":"select","required":true,"options":[{"id":"open_visible","label":"مسیر عمومی پیاده مشاهده شد"},{"id":"restricted_visible","label":"مانع یا علامت محدودیت مشاهده شد"},{"id":"uncertain","label":"عبور مجاز یا پیوستگی احراز نشد"}]},{"id":"barrier","label":"مانع فیزیکی","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"sign","label":"علامت محدودکننده","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"detail","label":"نوع/موضع و حدود مشاهده","type":"text","required":true}],"applies_to":["عابر پیاده","مسافران اتوبوس"],"kind":"field","repeats":"در دو نوبت زمانی پیشنهادی","sample_targets":[{"id":"P-S","anchor_ids":["P-S"],"type":"point"},{"id":"P-M","anchor_ids":["P-M"],"type":"point"},{"id":"P-T","anchor_ids":["P-T"],"type":"point"},{"id":"P-WSTART","anchor_ids":["P-WSTART"],"type":"point"}]},{"id":"PK02","label":"پیاده‌روی مسیر پایه S–T","question":"آیا مسیر عمومی پیاده با نقاط ثابت مدل قابل پیمایش و قابل اندازه‌گیری است؟","target":["P-S","P-T"],"method":"فقط اگر عبور عمومیِ معلوم و ایمن باشد، از نقاط ثابت یا نقطه مجاور امن استفاده کنید؛ اگر نقطه تغییر کرد، شناسه و فاصله اتصال جدا ثبت شود. فاصله مسیر با روش ذکرشده؛ زمان کل با کرنومتر؛ توقف/انتظار جدا. نسخه راه دارای محدودیت را عمداً طی نکنید. مسیر عمومی جایگزین را در صورت وجود ثبت کنید.","decision_use":"مقایسه فقط وقتی معتبر است که مبدا/مقصد و تعریف فاصله یکسان باشد. فاصله پایه ۱۸۶۹٫۹ متر در غربالگری آرشیوی و ۱۲۸۵٫۸ متر در گزینه فرضی است؛ دومی هنوز قابل پیمایش آزمایشی به عنوان مداخله اجرا نشده است. نتیجه فقط برای همان مشاهده است.","required_fields":[{"id":"route_state","label":"وضعیت مسیر","type":"select","required":true,"options":[{"id":"open_visible","label":"مسیر عمومی پیاده مشاهده شد"},{"id":"restricted_visible","label":"مانع یا علامت محدودیت مشاهده شد"},{"id":"uncertain","label":"عبور مجاز یا پیوستگی احراز نشد"}]},{"id":"distance_m","label":"مسافت مشاهده‌شده","type":"number","required":false,"unit":"m"},{"id":"elapsed_s","label":"زمان کل","type":"number","required":false,"unit":"s"},{"id":"wait_s","label":"زمان توقف/انتظار","type":"number","required":false,"unit":"s"},{"id":"connection_m","label":"طول اتصال به نقاط مدل (اگر نقاط تغییر کرده‌اند)","type":"number","required":false,"unit":"m"}],"applies_to":["عابر پیاده","سالمند","کودک/همراه","فرد دارای محدودیت حرکتی"],"kind":"field","repeats":"حداقل دو بار در هر نوبت زمانی فقط در صورت امکان و ایمنی","sample_targets":[{"id":"P-S→P-T","anchor_ids":["P-S","P-T"],"type":"route"}]},{"id":"PK03","label":"عرض و پیوستگی در سه موضع کریدور","question":"عرض آزاد، پیوستگی و مانع واقعی پیاده‌رو چیست؟","target":["P-S","P-M","P-T"],"method":"اندازه‌گیری فقط از فضای عمومی امن و بدون ایجاد مزاحمت. سه موضع تعیین‌شده (ابتدا، میانی، انتها یا باریک‌ترین نقطه) را جداگانه اندازه بگیرید؛ عرض آزاد با عرض کلی فرق دارد. در صورت عدم امکان همه مقادیر نامعلوم.","decision_use":"نقطه‌ای که پیوستگی یا عرض آزاد آن مسئله دارد برای بررسی طراحی اولویت می‌گیرد؛ انطباق با ضوابط محلی بدون سند معتبر داوری نمی‌شود.","required_fields":[{"id":"continuity","label":"پیوستگی پیاده‌رو","type":"select","required":true,"options":[{"id":"continuous","label":"پیوسته"},{"id":"interrupted","label":"گسسته"},{"id":"unknown","label":"نامعلوم"}]},{"id":"clear_width_m","label":"عرض آزاد در موضع","type":"number","required":false,"unit":"m"},{"id":"obstruction","label":"مانع در عرض آزاد","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"surface_defect","label":"نقص سطح/اختلاف تراز","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"location_note","label":"توصیف دقیق موضع","type":"text","required":true}],"applies_to":["عابر پیاده","فرد دارای محدودیت حرکتی","همراه کالسکه","سالمند"],"kind":"field","repeats":"در دو نوبت زمانی پیشنهادی","sample_targets":[{"id":"P-S","anchor_ids":["P-S"],"type":"point"},{"id":"P-M","anchor_ids":["P-M"],"type":"point"},{"id":"P-T","anchor_ids":["P-T"],"type":"point"}]},{"id":"PK04","label":"اتصال به گذرگاه/انتقال به اتوبوس","question":"آیا امکان عبور قانونی و پیوستگی گذرگاه از کناره امن مشاهده می‌شود؟","target":["P-S","P-T"],"method":"از حاشیه امن؛ از عبور آزمایشی یا توقف در سواره‌رو، خط BRT یا محل محدود خودداری کنید. هر جزء مثل رمپ و اختلاف تراز در هر دو سمت جدا بررسی شود؛ «نه» فقط برای جزء کاملاً قابل رؤیت.","decision_use":"ابهام عبور یا مشاهده مانع، علت اولویت را از کوتاه‌ترین مسیر مدل به بازبینی گسست تغییر می‌دهد؛ مشاهده خط‌کشی دلیل ایمنی یا اجازه عبور نیست.","required_fields":[{"id":"marked","label":"خط‌کشی","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"signal","label":"چراغ یا کنترل عابر","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"kerb_ramp","label":"رمپ در سمت قابل مشاهده","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"island","label":"جزیره/فضای پناه","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"restriction","label":"علامت یا مانع محدودکننده","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"wait_s","label":"انتظار مشاهده‌شده در کناره امن","type":"number","required":false,"unit":"s"}],"applies_to":["عابر پیاده","فرد دارای محدودیت حرکتی","کودک/همراه","سالمند"],"kind":"field","repeats":"دو نوبت؛ در هر نوبت حداکثر سه مشاهده انتظار اختیاری از کناره امن","sample_targets":[{"id":"P-S","anchor_ids":["P-S"],"type":"point"},{"id":"P-T","anchor_ids":["P-T"],"type":"point"}]},{"id":"PK05","label":"فضای مکث و تعارض با خط عبور","question":"آیا مکان مورد بررسی ظرفیت یک برنامه مکث بدون مسدودکردن مسیر پیاده را دارد؟","target":["P-M"],"method":"فقط از فضای عمومی: سطح آزاد قابل مشاهده، موانع، دسترسی املاک، ایستگاه و مسیر عبور را توصیف کنید. بدون شناسایی مکان و ابعاد واقعی، برنامه ۲۰×۳ متر صرفاً فرض طراحی باقی می‌ماند.","decision_use":"مکث را از اتصال ساده جدا می‌کند؛ برتری کیفی یا ظرفیت نفر هنوز قابل داوری نیست.","required_fields":[{"id":"conflict","label":"تعارض با مسیر عبور","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"vehicular_conflict","label":"تعارض با ورودی املاک/امداد","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"clear_length_m","label":"طول آزاد مشاهده‌شده","type":"number","required":false,"unit":"m"},{"id":"clear_width_m","label":"عرض آزاد مشاهده‌شده","type":"number","required":false,"unit":"m"},{"id":"detail","label":"مکان دقیق و موانع","type":"text","required":true}],"applies_to":["عابر پیاده","عابر نیازمند استراحت","سالمند","مالک/بهره‌بردار ملک"],"kind":"field","repeats":"در دو نوبت زمانی پیشنهادی","sample_targets":[{"id":"P-M","anchor_ids":["P-M"],"type":"point"}]},{"id":"PK06","label":"بارگیری، امداد، توقف و تقاضا","question":"چه تعارض‌هایی به علت تغییر کریدور ممکن است نیاز به مطالعه داشته باشند؟","target":["P-S","P-M","P-T"],"method":"در نمونه ۱۰ دقیقه‌ای از کناره امن شمار کلی رخدادهای مرتبط (بدون پلاک/هویت) و مدت را ثبت کنید؛ این نمونه جریان روزانه یا پیش‌بینی ترافیک نیست. اگر محل امن نیست شمارش انجام نشود.","decision_use":"مداخله ممکن است مزیت مسیر پیاده و تعارض دسترسی ایجاد کند؛ مطالعه تقاضا، بارگیری و امداد لازم است.","required_fields":[{"id":"period_min","label":"مدت مشاهده","type":"number","required":true,"unit":"min"},{"id":"pedestrians_n","label":"شمار عابر در بازه","type":"integer","required":false,"unit":"count"},{"id":"loading_events_n","label":"رخداد بارگیری/توقف","type":"integer","required":false,"unit":"count"},{"id":"conflict_events_n","label":"رخداد تعارض مشاهده‌شده","type":"integer","required":false,"unit":"count"},{"id":"detail","label":"جهت و حدود مشاهده","type":"text","required":true}],"applies_to":["عابر پیاده","راننده","کسبه","دسترسی امداد"],"kind":"field","repeats":"در دو نوبت زمانی پیشنهادی","sample_targets":[{"id":"P-S","anchor_ids":["P-S"],"type":"point"},{"id":"P-M","anchor_ids":["P-M"],"type":"point"},{"id":"P-T","anchor_ids":["P-T"],"type":"point"}]},{"id":"PK07","label":"مالکیت/حق عبور/مجوز و هزینه","question":"مالکیت، حق عبور عمومی، مجوز مداخله و برآورد هزینه از مرجع مسئول مشخص است؟","target":["P-WSTART","P-M"],"method":"فقط سند رسمی قابل استناد (مرجع، تاریخ، شماره یا URL و صفحه)؛ از مشاهده ظاهری یا حدس، حق دسترسی/مالکیت/هزینه استنباط نشود. برای هر سند یا موضوع جداگانه با repeat_id مستقل ثبت کنید؛ تکمیل یک سند به معنی تأیید سایر موضوع‌ها نیست. پیوست محرمانه یا داده شخصی در فرم وارد نشود.","decision_use":"تا تعیین جداگانه این شواهد، نتیجه صرفاً غربالگری مدل است؛ گزارش حق اجرا صادر نمی‌کند.","required_fields":[{"id":"document_status","label":"وضعیت سند","type":"select","required":true,"options":[{"id":"found_public","label":"سند عمومی قابل انتساب یافت شد"},{"id":"not_available","label":"سند در دسترس نبود"},{"id":"ambiguous","label":"مبهم یا ناسازگار"}]},{"id":"reference","label":"شماره/نشانی عمومی سند","type":"text","required":false},{"id":"issued_at","label":"تاریخ/ویرایش","type":"text","required":false},{"id":"page","label":"صفحه/بند مرتبط","type":"text","required":false},{"id":"conclusion","label":"مفاد محدود و سؤال باز","type":"text","required":false}],"applies_to":["عابر پیاده"],"kind":"document","repeats":"یک بار، به‌روزرسانی با دریافت سند جدید","sample_targets":[{"id":"case_document","anchor_ids":[],"type":"document"}]}]},{"id":"vanak","title":"میدان ونک | دسترسی پیاده آموزش","problem":"فاصله مستقیم همیشه فاصله شبکه یا کیفیت عبور نیست؛ محل ورودی و پیوستگی شبکه به تفاوت دسترسی منجر می‌شود.","modeled_evidence":{"description":"برداشت محدود OSM با مبدأ ثابت درون شعاع دایره ۸۰۰ متر: ۱۳ رکورد آموزش و ۷ رکورد برچسب school؛ در آستانه ۳۰۰ متر ۵ هندسی در مقابل ۲ شبکه، در ۴۰۰ متر ۵ شبکه و یک خارج و یک نامعلوم. مالکیت، ظرفیت، پذیرش و افراد در مدل نیستند.","source_sha256":"d87ad470e4b0c9f7c94ff744ce66f1fe7701e6176686f93d7e54dccc4bc0dfb3","osm_timestamp_utc":"2026-12-29T17:41:50Z","source":"https://overpass.kumi.systems/api/interpreter","threshold_source":"vanak-education-thresholds.json"},"limits":"شمار رکوردها معادل مؤسسات یکتا یا پوشش جمعیت نیست. مسیر نامعین به معنی غیرقابل دسترس بودن واقعی نیست؛ فاصله‌ها شامل اتصال مبدأ/مقصد نیستند. تمام ۷ school نمونه اول؛ دیگر ۶ آموزشی نمونه تکمیلی.","anchors":[{"id":"V-O","label":"میدان ونک | نقطه نماینده ثابت","osm_id":null,"coordinates":[51.4099618,35.7575611],"role":"مرجع مطالعه؛ نه ورودی خانه یا مکان ایمن ایستادن"},{"id":"V-D1","label":"دبستان شهید دستغیب | مدرسه","osm_id":"node:10813994003","coordinates":[51.4111063,35.7583572],"role":"رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا","category":"school","model_status":"modeled","modeled_network_m":239.5,"modeled_direct_m":136.0,"modeled_snap_m":10.8},{"id":"V-D2","label":"مدرسه سخن | مدرسه","osm_id":"node:7675663101","coordinates":[51.4117043,35.7565932],"role":"رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا","category":"school","model_status":"modeled","modeled_network_m":294.4,"modeled_direct_m":190.5,"modeled_snap_m":23.1},{"id":"V-D3","label":"موسسه علامه قطب راوندی | مدرسه","osm_id":"node:7782855885","coordinates":[51.4113156,35.7559836],"role":"رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا","category":"school","model_status":"modeled","modeled_network_m":341.7,"modeled_direct_m":213.8,"modeled_snap_m":14.9},{"id":"V-D4","label":"مدرسه کوشش | مدرسه","osm_id":"node:4318304594","coordinates":[51.4110064,35.7557557],"role":"رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا","category":"school","model_status":"modeled","modeled_network_m":311.7,"modeled_direct_m":221.8,"modeled_snap_m":7.6},{"id":"V-D5","label":"دبیرستان پسرانه توسعه | مدرسه","osm_id":"node:6751921350","coordinates":[51.4122384,35.7559609],"role":"رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا","category":"school","model_status":"modeled","modeled_network_m":392.5,"modeled_direct_m":271.8,"modeled_snap_m":5.0},{"id":"V-D6","label":"بدون نام ثبت‌شده | مدرسه","osm_id":"way:1254261243","coordinates":[51.416995,35.7609139],"role":"رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا","category":"school","model_status":"unknown_target_snap","modeled_network_m":null,"modeled_direct_m":736.0,"modeled_snap_m":31.0},{"id":"V-D7","label":"بدون نام ثبت‌شده | مدرسه","osm_id":"way:1254261242","coordinates":[51.4176465,35.760832],"role":"رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا","category":"school","model_status":"modeled","modeled_network_m":949.1,"modeled_direct_m":783.0,"modeled_snap_m":21.3},{"id":"V-D8","label":"پژوهشکده سرطان معتمد | کالج / مرکز آموزشی","osm_id":"node:8112310517","coordinates":[51.4117854,35.7573788],"role":"رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا","category":"college","model_status":"modeled","modeled_network_m":207.1,"modeled_direct_m":165.8,"modeled_snap_m":5.0},{"id":"V-D9","label":"دانشکده مهندسی مکانیک و صنایع دانشگاه صنعتی خواجه نصیرالدین طوسی | دانشگاه","osm_id":"way:279557727","coordinates":[51.4065107,35.7583872],"role":"رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا","category":"university","model_status":"unknown_target_snap","modeled_network_m":null,"modeled_direct_m":324.7,"modeled_snap_m":43.0},{"id":"V-D10","label":"یاقوت - پازل | مهدکودک","osm_id":"node:4687233496","coordinates":[51.4136596,35.7560459],"role":"رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا","category":"kindergarten","model_status":"modeled","modeled_network_m":521.1,"modeled_direct_m":373.8,"modeled_snap_m":2.8},{"id":"V-D11","label":"سازمان مرکزی دانشگاه صنعتی خواجه نصیرالدین طوسی | دانشگاه","osm_id":"way:279386264","coordinates":[51.4127558,35.7625717],"role":"رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا","category":"university","model_status":"modeled","modeled_network_m":909.4,"modeled_direct_m":611.5,"modeled_snap_m":28.1},{"id":"V-D12","label":"دانشکده مهندسی عمران و نقشه برداری دانشگاه خواجه نصیرالدین طوسی | دانشگاه","osm_id":"way:242192350","coordinates":[51.4096742,35.7642409],"role":"رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا","category":"university","model_status":"unknown_target_snap","modeled_network_m":null,"modeled_direct_m":743.2,"modeled_snap_m":51.1},{"id":"V-D13","label":"بدون نام ثبت‌شده | دانشگاه","osm_id":"node:11516171089","coordinates":[51.4094938,35.7645299],"role":"رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا","category":"university","model_status":"unknown_target_snap","modeled_network_m":null,"modeled_direct_m":776.0,"modeled_snap_m":38.8}],"checks":[{"id":"VN01","label":"همسان‌سازی مبدأ و نقطه اتصال","question":"نقطه ثابت میدان ونک، سمت مناسب و پیاده‌راه قابل رؤیت است؟","target":["V-O"],"method":"نقطه مختصات مدل را با موضع عمومی امن تطبیق دهید؛ اگر تفاوت دارد مختصات نقطه جدید و دلیل را ثبت کنید. اسنپ مدل ۱۳٫۲ متر است؛ اتصال واقعی متفاوت است.","decision_use":"قبل از مقایسه فاصله و زمان، مبدأ ثابت و اتصال بررسی می‌شود.","required_fields":[{"id":"location_match","label":"همسانی موضع","type":"select","required":true,"options":[{"id":"exact","label":"نقطه ثابت قابل تطبیق"},{"id":"nearby","label":"نقطه مجاور امن"},{"id":"unknown","label":"نامعلوم"}]},{"id":"footway","label":"پیاده‌رو قابل رؤیت","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"connection_m","label":"فاصله تقریبی از نقطه ثابت","type":"number","required":false,"unit":"m"},{"id":"detail","label":"توصیف موضع","type":"text","required":true}],"applies_to":["عابر پیاده"],"kind":"field","repeats":"در دو نوبت زمانی پیشنهادی","sample_targets":[{"id":"V-O","anchor_ids":["V-O"],"type":"point"}]},{"id":"VN02","label":"کنترل ورودی واقعی مدرسه/خدمت","question":"آیا رکورد آموزشی به مکان واقعی و ورودی عمومی خدمت متناظر است؟","target":["V-D1","V-D2","V-D3","V-D4","V-D5","V-D6","V-D7","V-D8","V-D9","V-D10","V-D11","V-D12","V-D13"],"method":"از فضای عمومی، نام تابلو و نوع مکان را به صورت غیرشخصی بررسی کنید. اگر یک مؤسسه چند رکورد دارد، فقط شناسه‌های همان رکوردها را ثبت کنید؛ ادغام خودکار نکنید. نقطه ورودی را از مرکز عارضه جدا ثبت کنید. ساعات پذیرش و ظرفیت را حدس نزنید.","decision_use":"تعداد عوارض آموزشی را به تعداد مؤسسات تبدیل نمی‌کنیم؛ فاصله از ورودی می‌تواند با نقطه OSM متفاوت باشد.","required_fields":[{"id":"facility_identity","label":"همسانی خدمت","type":"select","required":true,"options":[{"id":"matches","label":"مکان با رکورد سازگار"},{"id":"changed","label":"متفاوت/تغییریافته"},{"id":"duplicate_candidate","label":"احتمال تکرار مؤسسه"},{"id":"unknown","label":"نامعلوم"}]},{"id":"entrance_visible","label":"ورودی عمومی قابل رؤیت","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"entrance_lon","label":"طول جغرافیایی ورودی ثبت‌شده","type":"number","required":false,"unit":"deg"},{"id":"entrance_lat","label":"عرض جغرافیایی ورودی ثبت‌شده","type":"number","required":false,"unit":"deg"},{"id":"related_osm_ids","label":"شناسه رکوردهای احتمالا مرتبط","type":"text","required":false}],"applies_to":["دانش‌آموز/همراه","عابر پیاده","فرد دارای محدودیت حرکتی"],"kind":"field","repeats":"یک بازدید همه رکوردها؛ برای عدم قطعیت، بازدید بعدی در زمان متفاوت","sample_targets":[{"id":"V-D1","anchor_ids":["V-D1"],"type":"point"},{"id":"V-D2","anchor_ids":["V-D2"],"type":"point"},{"id":"V-D3","anchor_ids":["V-D3"],"type":"point"},{"id":"V-D4","anchor_ids":["V-D4"],"type":"point"},{"id":"V-D5","anchor_ids":["V-D5"],"type":"point"},{"id":"V-D6","anchor_ids":["V-D6"],"type":"point"},{"id":"V-D7","anchor_ids":["V-D7"],"type":"point"},{"id":"V-D8","anchor_ids":["V-D8"],"type":"point"},{"id":"V-D9","anchor_ids":["V-D9"],"type":"point"},{"id":"V-D10","anchor_ids":["V-D10"],"type":"point"},{"id":"V-D11","anchor_ids":["V-D11"],"type":"point"},{"id":"V-D12","anchor_ids":["V-D12"],"type":"point"},{"id":"V-D13","anchor_ids":["V-D13"],"type":"point"}]},{"id":"VN03","label":"مسیر مبدأ تا هر رکورد مدرسه","question":"آیا مسیر عمومی پیاده با نقاط ثابت مدل قابل پیمایش و قابل اندازه‌گیری است؟","target":["V-O","V-D1","V-D2","V-D3","V-D4","V-D5","V-D6","V-D7"],"method":"فقط اگر عبور عمومیِ معلوم و ایمن باشد، از نقاط ثابت یا نقطه مجاور امن استفاده کنید؛ اگر نقطه تغییر کرد، شناسه و فاصله اتصال جدا ثبت شود. فاصله مسیر با روش ذکرشده؛ زمان کل با کرنومتر؛ توقف/انتظار جدا. برای هر رکورد مدرسه یک فرم مسیر جدا با مبدأ V-O بسازید؛ نقاط ورودی واقعی، اسنپ‌ها و مسیر جایگزین جدا. اگر دسترسی مجاز روشن نیست، پیمایش نکنید.","decision_use":"مقایسه فقط وقتی معتبر است که مبدا/مقصد و تعریف فاصله یکسان باشد. در غربالگری ۳۰۰ متر: ۲ از ۷ داخل حد و در ۴۰۰ متر: ۵ از ۷؛ یک رکورد نامعین باقی می‌ماند. تعدادها نه شمار مؤسسات یکتا، نه پوشش جمعیت‌اند. نتیجه فقط برای همان مشاهده است.","required_fields":[{"id":"route_state","label":"وضعیت مسیر","type":"select","required":true,"options":[{"id":"open_visible","label":"مسیر عمومی پیاده مشاهده شد"},{"id":"restricted_visible","label":"مانع یا علامت محدودیت مشاهده شد"},{"id":"uncertain","label":"عبور مجاز یا پیوستگی احراز نشد"}]},{"id":"distance_m","label":"مسافت مشاهده‌شده","type":"number","required":false,"unit":"m"},{"id":"elapsed_s","label":"زمان کل","type":"number","required":false,"unit":"s"},{"id":"wait_s","label":"زمان توقف/انتظار","type":"number","required":false,"unit":"s"},{"id":"connection_m","label":"طول اتصال به نقاط مدل (اگر نقاط تغییر کرده‌اند)","type":"number","required":false,"unit":"m"}],"applies_to":["عابر پیاده","سالمند","کودک/همراه","فرد دارای محدودیت حرکتی"],"kind":"field","repeats":"حداقل دو بار در هر نوبت زمانی فقط در صورت امکان و ایمنی","sample_targets":[{"id":"V-O→V-D1","anchor_ids":["V-O","V-D1"],"type":"route"},{"id":"V-O→V-D2","anchor_ids":["V-O","V-D2"],"type":"route"},{"id":"V-O→V-D3","anchor_ids":["V-O","V-D3"],"type":"route"},{"id":"V-O→V-D4","anchor_ids":["V-O","V-D4"],"type":"route"},{"id":"V-O→V-D5","anchor_ids":["V-O","V-D5"],"type":"route"},{"id":"V-O→V-D6","anchor_ids":["V-O","V-D6"],"type":"route"},{"id":"V-O→V-D7","anchor_ids":["V-O","V-D7"],"type":"route"}]},{"id":"VN04","label":"پیوستگی و موانع مسیرهای مدرسه","question":"عرض آزاد، پیوستگی و مانع واقعی پیاده‌رو چیست؟","target":["V-O","V-D1","V-D2","V-D3","V-D4","V-D5","V-D6","V-D7"],"method":"اندازه‌گیری فقط از فضای عمومی امن و بدون ایجاد مزاحمت. سه موضع تعیین‌شده (ابتدا، میانی، انتها یا باریک‌ترین نقطه) را جداگانه اندازه بگیرید؛ عرض آزاد با عرض کلی فرق دارد. در صورت عدم امکان همه مقادیر نامعلوم.","decision_use":"نقطه‌ای که پیوستگی یا عرض آزاد آن مسئله دارد برای بررسی طراحی اولویت می‌گیرد؛ انطباق با ضوابط محلی بدون سند معتبر داوری نمی‌شود.","required_fields":[{"id":"continuity","label":"پیوستگی پیاده‌رو","type":"select","required":true,"options":[{"id":"continuous","label":"پیوسته"},{"id":"interrupted","label":"گسسته"},{"id":"unknown","label":"نامعلوم"}]},{"id":"clear_width_m","label":"عرض آزاد در موضع","type":"number","required":false,"unit":"m"},{"id":"obstruction","label":"مانع در عرض آزاد","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"surface_defect","label":"نقص سطح/اختلاف تراز","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"location_note","label":"توصیف دقیق موضع","type":"text","required":true}],"applies_to":["عابر پیاده","فرد دارای محدودیت حرکتی","همراه کالسکه","سالمند"],"kind":"field","repeats":"در دو نوبت زمانی پیشنهادی","sample_targets":[{"id":"V-O","anchor_ids":["V-O"],"type":"point"},{"id":"V-D1","anchor_ids":["V-D1"],"type":"point"},{"id":"V-D2","anchor_ids":["V-D2"],"type":"point"},{"id":"V-D3","anchor_ids":["V-D3"],"type":"point"},{"id":"V-D4","anchor_ids":["V-D4"],"type":"point"},{"id":"V-D5","anchor_ids":["V-D5"],"type":"point"},{"id":"V-D6","anchor_ids":["V-D6"],"type":"point"},{"id":"V-D7","anchor_ids":["V-D7"],"type":"point"}]},{"id":"VN05","label":"عبور عابر در مسیر مدرسه","question":"آیا امکان عبور قانونی و پیوستگی گذرگاه از کناره امن مشاهده می‌شود؟","target":["V-O","V-D1","V-D2","V-D3","V-D4","V-D5","V-D6","V-D7"],"method":"از حاشیه امن؛ از عبور آزمایشی یا توقف در سواره‌رو، خط BRT یا محل محدود خودداری کنید. هر جزء مثل رمپ و اختلاف تراز در هر دو سمت جدا بررسی شود؛ «نه» فقط برای جزء کاملاً قابل رؤیت.","decision_use":"ابهام عبور یا مشاهده مانع، علت اولویت را از کوتاه‌ترین مسیر مدل به بازبینی گسست تغییر می‌دهد؛ مشاهده خط‌کشی دلیل ایمنی یا اجازه عبور نیست.","required_fields":[{"id":"marked","label":"خط‌کشی","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"signal","label":"چراغ یا کنترل عابر","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"kerb_ramp","label":"رمپ در سمت قابل مشاهده","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"island","label":"جزیره/فضای پناه","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"restriction","label":"علامت یا مانع محدودکننده","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"wait_s","label":"انتظار مشاهده‌شده در کناره امن","type":"number","required":false,"unit":"s"}],"applies_to":["عابر پیاده","فرد دارای محدودیت حرکتی","کودک/همراه","سالمند"],"kind":"field","repeats":"دو نوبت؛ در هر نوبت حداکثر سه مشاهده انتظار اختیاری از کناره امن","sample_targets":[{"id":"V-O","anchor_ids":["V-O"],"type":"point"},{"id":"V-D1","anchor_ids":["V-D1"],"type":"point"},{"id":"V-D2","anchor_ids":["V-D2"],"type":"point"},{"id":"V-D3","anchor_ids":["V-D3"],"type":"point"},{"id":"V-D4","anchor_ids":["V-D4"],"type":"point"},{"id":"V-D5","anchor_ids":["V-D5"],"type":"point"},{"id":"V-D6","anchor_ids":["V-D6"],"type":"point"},{"id":"V-D7","anchor_ids":["V-D7"],"type":"point"}]},{"id":"VN06","label":"مشاهده صف/توقف در پیرامون مدرسه","question":"در زمان مراجعه، آیا رخداد توقف و تعارض در محل مشاهده می‌شود؟","target":["V-D1","V-D2","V-D3","V-D4","V-D5","V-D6","V-D7"],"method":"از محل عمومی امن، در پنجره ۱۰ دقیقه‌ای از نظر شمار گروه کلی عابر و خودروهای توقف‌کرده بدون ثبت پلاک، اسم یا تصویر کودکان. نه تعقیب کودک و نه ورود به مدرسه. اگر مشاهده ممکن نیست ثبت نامعلوم.","decision_use":"تفاوت فرصت دسترسی برای کودک/همراه و دیگر عابران، تنها به صورت مسئله قابل بررسی؛ شمارش محدود تقاضا یا پوشش جمعیت نیست.","required_fields":[{"id":"period_min","label":"مدت مشاهده","type":"number","required":true,"unit":"min"},{"id":"pedestrians_n","label":"شمار کلی عابر","type":"integer","required":false,"unit":"count"},{"id":"stopping_events_n","label":"رخداد توقف خودرو","type":"integer","required":false,"unit":"count"},{"id":"narrowing_visible","label":"باریک‌شدن مسیر عبور","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"detail","label":"محل و محدودیت مشاهده","type":"text","required":true}],"applies_to":["دانش‌آموز/همراه","فرد دارای محدودیت حرکتی","عابر پیاده"],"kind":"field","repeats":"دو نوبت پیشنهادی، یکی نزدیک زمان مراجعه معمول مشاهده‌شده؛ نه زمان فرضی تعطیلی","sample_targets":[{"id":"V-D1","anchor_ids":["V-D1"],"type":"point"},{"id":"V-D2","anchor_ids":["V-D2"],"type":"point"},{"id":"V-D3","anchor_ids":["V-D3"],"type":"point"},{"id":"V-D4","anchor_ids":["V-D4"],"type":"point"},{"id":"V-D5","anchor_ids":["V-D5"],"type":"point"},{"id":"V-D6","anchor_ids":["V-D6"],"type":"point"},{"id":"V-D7","anchor_ids":["V-D7"],"type":"point"}]},{"id":"VN07","label":"فهرست رسمی، پذیرش و ظرفیت مدارس","question":"آیا فهرست رسمی فعال مراکز، مقطع، ظرفیت/حوزه پذیرش و شرایط دسترسی موجود است؟","target":["V-D1","V-D2","V-D3","V-D4","V-D5","V-D6","V-D7"],"method":"فقط سند رسمی قابل استناد (مرجع، تاریخ، شماره یا URL و صفحه)؛ از مشاهده ظاهری یا حدس، حق دسترسی/مالکیت/هزینه استنباط نشود. برای هر سند یا موضوع جداگانه با repeat_id مستقل ثبت کنید؛ تکمیل یک سند به معنی تأیید سایر موضوع‌ها نیست. پیوست محرمانه یا داده شخصی در فرم وارد نشود.","decision_use":"برای سنجش عدالت دسترسی و پوشش جمعیت به جمعیت، ظرفیت و ضوابط واقعی نیاز است؛ عدد ۵ از ۷ جای آن نیست.","required_fields":[{"id":"document_status","label":"وضعیت سند","type":"select","required":true,"options":[{"id":"found_public","label":"سند عمومی قابل انتساب یافت شد"},{"id":"not_available","label":"سند در دسترس نبود"},{"id":"ambiguous","label":"مبهم یا ناسازگار"}]},{"id":"reference","label":"شماره/نشانی عمومی سند","type":"text","required":false},{"id":"issued_at","label":"تاریخ/ویرایش","type":"text","required":false},{"id":"page","label":"صفحه/بند مرتبط","type":"text","required":false},{"id":"conclusion","label":"مفاد محدود و سؤال باز","type":"text","required":false}],"applies_to":["عابر پیاده"],"kind":"document","repeats":"یک بار، به‌روزرسانی با دریافت سند جدید","sample_targets":[{"id":"case_document","anchor_ids":[],"type":"document"}]}]},{"id":"enghelab","title":"انقلاب–دانشگاه تهران | عبور، پیاده‌رو و دسترسی مترو","problem":"اختلاف شبکه مرکزخط و پیاده‌رو/گذرگاه ثبت‌شده بر خروجی فاصله اثر دارد؛ کیفیت واقعی عبور و ورودی‌ها باید با شواهد میدانی کنترل شود.","modeled_evidence":{"description":"A–B: ۱۷۶٫۲ متر در مدل تکمیلی؛ A–C: ۲۸٫۶ متر مدل‌شده؛ D–E: ۱۹٫۱ متر بین گره‌های مرکزخط (نه کل عرض عبور)؛ B–U: ۲۴٫۴ متر فاصله هندسی، بدون مسیر مدل. B–M: فاصله مستقیم ۷۶۸٫۹، غربالگری ۸۴۵٫۸، صریح ۸۵۳٫۶ متر؛ مدل آرشیوی ۲۷ دسامبر ۲۰۲۶.","source":"https://www.openstreetmap.org/relation/7645440","crossing_inventory":"crossing-audit-2026-12-28.json"},"limits":"۲۲۳ گره و ۸۹ خط گذرگاه در ممیزی مستقل منطقه بزرگ‌تر، اشیای OSM هستند و قابل جمع به عنوان تقاطع فیزیکی یکتا نیستند؛ نبود تگ نابینا/ویلچر/رمپ به معنی نبود تجهیزات نیست. یک بازدید ایمنی یا رعایت ضوابط را ثابت نمی‌کند.","anchors":[{"id":"E-A","label":"A | لبه شمال‌شرقی ۱۶ آذر","osm_id":"node:10989398909","coordinates":[51.3942976,35.7011636],"role":"گره ثابت پیاده‌رو"},{"id":"E-B","label":"B | پیاده‌رو مقابل سردر دانشگاه تهران","osm_id":"node:11530179538","coordinates":[51.396248,35.7011977],"role":"گره ثابت پیاده‌رو؛ نه ورودی دانشگاه"},{"id":"E-C","label":"C | لبه غربی پیاده‌رو ۱۶ آذر","osm_id":"node:10287389583","coordinates":[51.3939818,35.7011499],"role":"گره ثابت لبه پیاده‌رو"},{"id":"E-D","label":"D | گره عبور روی مرکزخط نیمه شمالی انقلاب","osm_id":"node:11007256393","coordinates":[51.39411,35.7010935],"role":"گره سواره‌رو؛ ایستادن یا عبور آزمایشی ممنوع؛ فقط مشاهده از کناره امن"},{"id":"E-E","label":"E | گره عبور روی مرکزخط نیمه جنوبی انقلاب","osm_id":"node:11007256396","coordinates":[51.3941186,35.7009222],"role":"گره سواره‌رو؛ ایستادن یا عبور آزمایشی ممنوع؛ فقط مشاهده از کناره امن"},{"id":"E-U","label":"U | ورودی اصلی ثبت‌شده دانشگاه","osm_id":"node:3886106320","coordinates":[51.3962327,35.7014172],"role":"ورودی ثبت‌شده؛ نه دسترسی تأییدشده"},{"id":"E-M","label":"M | ورودی غربی مترو تئاتر شهر","osm_id":"node:4443841290","coordinates":[51.404763,35.7012267],"role":"ورودی ثبت‌شده در رابطه ایستگاه OSM 7645440؛ دسترسی و زمان فعالیت نیازمند بررسی"}],"checks":[{"id":"EN01","label":"پیمایش پیاده‌رو A–B","question":"آیا مسیر عمومی پیاده با نقاط ثابت مدل قابل پیمایش و قابل اندازه‌گیری است؟","target":["E-A","E-B"],"method":"فقط اگر عبور عمومیِ معلوم و ایمن باشد، از نقاط ثابت یا نقطه مجاور امن استفاده کنید؛ اگر نقطه تغییر کرد، شناسه و فاصله اتصال جدا ثبت شود. فاصله مسیر با روش ذکرشده؛ زمان کل با کرنومتر؛ توقف/انتظار جدا. در صورت پیوستگی قانونی و امکان امن، نقاط ابتدا/انتها و محل گسست را ثبت کنید.","decision_use":"مقایسه فقط وقتی معتبر است که مبدا/مقصد و تعریف فاصله یکسان باشد. مدل تکمیلی A–B: ۱۷۶٫۲ متر؛ گراف مرکزخط مسیر نمی‌دهد. B ورودی دانشگاه نیست. نتیجه فقط برای همان مشاهده است.","required_fields":[{"id":"route_state","label":"وضعیت مسیر","type":"select","required":true,"options":[{"id":"open_visible","label":"مسیر عمومی پیاده مشاهده شد"},{"id":"restricted_visible","label":"مانع یا علامت محدودیت مشاهده شد"},{"id":"uncertain","label":"عبور مجاز یا پیوستگی احراز نشد"}]},{"id":"distance_m","label":"مسافت مشاهده‌شده","type":"number","required":false,"unit":"m"},{"id":"elapsed_s","label":"زمان کل","type":"number","required":false,"unit":"s"},{"id":"wait_s","label":"زمان توقف/انتظار","type":"number","required":false,"unit":"s"},{"id":"connection_m","label":"طول اتصال به نقاط مدل (اگر نقاط تغییر کرده‌اند)","type":"number","required":false,"unit":"m"}],"applies_to":["عابر پیاده","سالمند","کودک/همراه","فرد دارای محدودیت حرکتی"],"kind":"field","repeats":"حداقل دو بار در هر نوبت زمانی فقط در صورت امکان و ایمنی","sample_targets":[{"id":"E-A→E-B","anchor_ids":["E-A","E-B"],"type":"route"}]},{"id":"EN02","label":"عرض آزاد و موانع پیاده‌رو A–B","question":"عرض آزاد، پیوستگی و مانع واقعی پیاده‌رو چیست؟","target":["E-A","E-B"],"method":"اندازه‌گیری فقط از فضای عمومی امن و بدون ایجاد مزاحمت. سه موضع تعیین‌شده (ابتدا، میانی، انتها یا باریک‌ترین نقطه) را جداگانه اندازه بگیرید؛ عرض آزاد با عرض کلی فرق دارد. در صورت عدم امکان همه مقادیر نامعلوم.","decision_use":"نقطه‌ای که پیوستگی یا عرض آزاد آن مسئله دارد برای بررسی طراحی اولویت می‌گیرد؛ انطباق با ضوابط محلی بدون سند معتبر داوری نمی‌شود.","required_fields":[{"id":"continuity","label":"پیوستگی پیاده‌رو","type":"select","required":true,"options":[{"id":"continuous","label":"پیوسته"},{"id":"interrupted","label":"گسسته"},{"id":"unknown","label":"نامعلوم"}]},{"id":"clear_width_m","label":"عرض آزاد در موضع","type":"number","required":false,"unit":"m"},{"id":"obstruction","label":"مانع در عرض آزاد","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"surface_defect","label":"نقص سطح/اختلاف تراز","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"location_note","label":"توصیف دقیق موضع","type":"text","required":true}],"applies_to":["عابر پیاده","فرد دارای محدودیت حرکتی","همراه کالسکه","سالمند"],"kind":"field","repeats":"در دو نوبت زمانی پیشنهادی","sample_targets":[{"id":"E-A","anchor_ids":["E-A"],"type":"point"},{"id":"E-B","anchor_ids":["E-B"],"type":"point"}]},{"id":"EN03","label":"کنترل عبور عرضی ۱۶ آذر A–C","question":"آیا امکان عبور قانونی و پیوستگی گذرگاه از کناره امن مشاهده می‌شود؟","target":["E-A","E-C"],"method":"از حاشیه امن؛ از عبور آزمایشی یا توقف در سواره‌رو، خط BRT یا محل محدود خودداری کنید. هر جزء مثل رمپ و اختلاف تراز در هر دو سمت جدا بررسی شود؛ «نه» فقط برای جزء کاملاً قابل رؤیت.","decision_use":"ابهام عبور یا مشاهده مانع، علت اولویت را از کوتاه‌ترین مسیر مدل به بازبینی گسست تغییر می‌دهد؛ مشاهده خط‌کشی دلیل ایمنی یا اجازه عبور نیست.","required_fields":[{"id":"marked","label":"خط‌کشی","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"signal","label":"چراغ یا کنترل عابر","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"kerb_ramp","label":"رمپ در سمت قابل مشاهده","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"island","label":"جزیره/فضای پناه","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"restriction","label":"علامت یا مانع محدودکننده","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"wait_s","label":"انتظار مشاهده‌شده در کناره امن","type":"number","required":false,"unit":"s"}],"applies_to":["عابر پیاده","فرد دارای محدودیت حرکتی","کودک/همراه","سالمند"],"kind":"field","repeats":"دو نوبت؛ در هر نوبت حداکثر سه مشاهده انتظار اختیاری از کناره امن","sample_targets":[{"id":"E-A","anchor_ids":["E-A"],"type":"point"},{"id":"E-C","anchor_ids":["E-C"],"type":"point"}]},{"id":"EN04","label":"کنترل گذرگاه انقلاب و BRT D–E","question":"آیا مسیر گذرگاه کامل، نرده/گسست، چراغ و جزیره از کناره امن قابل مشاهده است؟","target":["E-D","E-E"],"method":"D و E روی مرکزخط سواره‌رو هستند، نه دو لبه پیاده‌رو. هرگز برای یافتن آنها وارد سواره‌رو یا BRT نشوید؛ مشاهده از کناره امن. طول کامل لبه‌تا‌لبه فقط با روش ایمن/داده معتبر ثبت شود و با مدل ۱۹٫۱ مترِ D–E مقایسه نشود.","decision_use":"پیوستگی مدل گذرگاه به شواهد امروز نیاز دارد. شمارش تگ‌ها، وجود نرده یا ایمنی واقعی را اثبات نمی‌کند.","required_fields":[{"id":"crossing_continuity","label":"پیوستگی گذرگاه قابل رؤیت","type":"select","required":true,"options":[{"id":"continuous","label":"پیوسته"},{"id":"interrupted","label":"گسسته"},{"id":"unknown","label":"نامعلوم"}]},{"id":"brt_barrier","label":"نرده/مانع BRT قابل رؤیت","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"signal","label":"چراغ/کنترل عابر قابل رؤیت","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"ramp","label":"رمپ در سمت قابل رؤیت","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"kerb_to_kerb_m","label":"طول کل لبه‌تا‌لبه (فقط اندازه ایمن)","type":"number","required":false,"unit":"m"},{"id":"detail","label":"موقعیت امن مشاهده و محدودیت","type":"text","required":true}],"applies_to":["عابر پیاده","فرد دارای محدودیت حرکتی","مسافر BRT"],"kind":"field","repeats":"دو نوبت از هر سمت در صورت امکان ایمن؛ حتی اگر یک سمت نامعلوم باقی بماند","sample_targets":[{"id":"E-D","anchor_ids":["E-D"],"type":"point"},{"id":"E-E","anchor_ids":["E-E"],"type":"point"}]},{"id":"EN05","label":"عرض و وجود اتصال B–U","question":"آیا B در مقابل سردر از ورودی ثبت‌شده U مسیر عمومی قابل دسترس دارد؟","target":["E-B","E-U"],"method":"از فضای عمومی مسیر و تابلو/مانع را مشاهده کنید. بدون مجوز وارد دانشگاه نشوید. نقطه B با U جابه‌جا نشود و صرف فاصله مستقیم (۲۴٫۴ متر هندسی) به مسیر جمع نشود.","decision_use":"تمایز فاصله پرده‌گراف با دسترسی واقعی به مقصد؛ اتصال نامعلوم در نتیجه باقی می‌ماند.","required_fields":[{"id":"connection","label":"وضعیت اتصال مشاهده‌شده","type":"select","required":true,"options":[{"id":"open_visible","label":"مسیر عمومی پیاده مشاهده شد"},{"id":"restricted_visible","label":"مانع یا علامت محدودیت مشاهده شد"},{"id":"uncertain","label":"عبور مجاز یا پیوستگی احراز نشد"}]},{"id":"entrance","label":"ورودی باز و قابل رؤیت","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"route_m","label":"مسافت مسیر عمومیِ همسان","type":"number","required":false,"unit":"m"},{"id":"detail","label":"نشانه، موضع و محدودیت","type":"text","required":true}],"applies_to":["دانشجو","عابر پیاده","فرد دارای محدودیت حرکتی"],"kind":"field","repeats":"در دو نوبت زمانی پیشنهادی","sample_targets":[{"id":"E-B","anchor_ids":["E-B"],"type":"point"},{"id":"E-U","anchor_ids":["E-U"],"type":"point"}]},{"id":"EN06","label":"مسیر B–M به مترو تئاتر شهر","question":"آیا مسیر عمومی پیاده با نقاط ثابت مدل قابل پیمایش و قابل اندازه‌گیری است؟","target":["E-B","E-M"],"method":"فقط اگر عبور عمومیِ معلوم و ایمن باشد، از نقاط ثابت یا نقطه مجاور امن استفاده کنید؛ اگر نقطه تغییر کرد، شناسه و فاصله اتصال جدا ثبت شود. فاصله مسیر با روش ذکرشده؛ زمان کل با کرنومتر؛ توقف/انتظار جدا. ورودی غربی M را با نشانه عمومی تطبیق دهید. مسیر ایمن جایگزین و اختلاف از نقشه جدا حساب شوند. فقط تا ورودی و نه سکوی مترو.","decision_use":"مقایسه فقط وقتی معتبر است که مبدا/مقصد و تعریف فاصله یکسان باشد. فاصله شبکه غربالگری ۸۴۵٫۸ و صریح ۸۵۳٫۶ متر؛ خط مستقیم ۷۶۸٫۹ متر. مسیر مدل، پیمایش مشاهده‌شده نیست. نتیجه فقط برای همان مشاهده است.","required_fields":[{"id":"route_state","label":"وضعیت مسیر","type":"select","required":true,"options":[{"id":"open_visible","label":"مسیر عمومی پیاده مشاهده شد"},{"id":"restricted_visible","label":"مانع یا علامت محدودیت مشاهده شد"},{"id":"uncertain","label":"عبور مجاز یا پیوستگی احراز نشد"}]},{"id":"distance_m","label":"مسافت مشاهده‌شده","type":"number","required":false,"unit":"m"},{"id":"elapsed_s","label":"زمان کل","type":"number","required":false,"unit":"s"},{"id":"wait_s","label":"زمان توقف/انتظار","type":"number","required":false,"unit":"s"},{"id":"connection_m","label":"طول اتصال به نقاط مدل (اگر نقاط تغییر کرده‌اند)","type":"number","required":false,"unit":"m"}],"applies_to":["عابر پیاده","سالمند","کودک/همراه","فرد دارای محدودیت حرکتی"],"kind":"field","repeats":"حداقل دو بار در هر نوبت زمانی فقط در صورت امکان و ایمنی","sample_targets":[{"id":"E-B→E-M","anchor_ids":["E-B","E-M"],"type":"route"}]},{"id":"EN07","label":"ورودی مترو و مناسب‌سازی","question":"آیا ورودی M و مسیر سطح عابر تا درگاه از نظر موانع قابل مشاهده است؟","target":["E-M"],"method":"از فضای عمومی ورودی و اختلاف سطح، پله، رمپ، آسانسور/تابلو و وضعیت دسترسی قابل رؤیت را ثبت کنید. عملکرد آسانسور یا دسترسی همگانی را از ظاهر نتیجه نگیرید.","decision_use":"فاصله مسیر به تنهایی برای مسافر دارای محدودیت حرکتی کافی نیست.","required_fields":[{"id":"entrance_identity","label":"همسانی ورودی با M","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"stairs","label":"پله یا اختلاف سطح قابل رؤیت","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"ramp","label":"رمپ قابل رؤیت","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"lift","label":"آسانسور/نشان آسانسور قابل رؤیت","type":"select","required":true,"options":[{"id":"yes","label":"بله؛ در زمان مشاهده"},{"id":"no","label":"خیر؛ در محدوده قابل مشاهده"},{"id":"mixed","label":"متغیر / بخشی"},{"id":"unknown","label":"نامعلوم"}]},{"id":"detail","label":"حدود مشاهده","type":"text","required":true}],"applies_to":["مسافر حمل‌ونقل عمومی","سالمند","فرد دارای محدودیت حرکتی"],"kind":"field","repeats":"در دو نوبت زمانی پیشنهادی","sample_targets":[{"id":"E-M","anchor_ids":["E-M"],"type":"point"}]},{"id":"EN08","label":"دسترسی و ایمنی رسمی کریدور","question":"آیا نقشه مصوب گذرگاه، ضوابط دسترسی، اطلاعات تصادف و بهره‌برداری BRT/مترو موجود است؟","target":["E-D","E-E","E-M"],"method":"فقط سند رسمی قابل استناد (مرجع، تاریخ، شماره یا URL و صفحه)؛ از مشاهده ظاهری یا حدس، حق دسترسی/مالکیت/هزینه استنباط نشود. برای هر سند یا موضوع جداگانه با repeat_id مستقل ثبت کنید؛ تکمیل یک سند به معنی تأیید سایر موضوع‌ها نیست. پیوست محرمانه یا داده شخصی در فرم وارد نشود.","decision_use":"بدون اسناد و کنترل مستقل، اظهار نظر حقوقی یا ایمنی عمومی صادقانه نیست.","required_fields":[{"id":"document_status","label":"وضعیت سند","type":"select","required":true,"options":[{"id":"found_public","label":"سند عمومی قابل انتساب یافت شد"},{"id":"not_available","label":"سند در دسترس نبود"},{"id":"ambiguous","label":"مبهم یا ناسازگار"}]},{"id":"reference","label":"شماره/نشانی عمومی سند","type":"text","required":false},{"id":"issued_at","label":"تاریخ/ویرایش","type":"text","required":false},{"id":"page","label":"صفحه/بند مرتبط","type":"text","required":false},{"id":"conclusion","label":"مفاد محدود و سؤال باز","type":"text","required":false}],"applies_to":["عابر پیاده"],"kind":"document","repeats":"یک بار، به‌روزرسانی با دریافت سند جدید","sample_targets":[{"id":"case_document","anchor_ids":[],"type":"document"}]}]}],"visit_plan":[{"id":"A","label":"روز کاری، پنجره صبح / نزدیک مراجعه معمول قابل مشاهده؛ زمان دقیق ثبت شود"},{"id":"B","label":"نوبت دوم مستقل، زمان متفاوت / اوج و غیراوج در صورت امکان؛ شرایط واقعی ثبت شود"}],"rules":["از فضای عمومی امن مشاهده کنید؛ هیچ ورود به سواره‌رو، خط BRT، منطقه محدود یا عبور آزمایشی از محل مشکوک توصیه نمی‌شود. در صورت خطر، unsafe_deferred یا unknown.","مقادیر غایب خالی یا null؛ نه صفر و نه «وجود ندارد». observed برای توصیف مثبت/منفی محدود به زمان و میدان دید است؛ measured با عدد، واحد و روش؛ document_reviewed با سند عمومی، مرجع، تاریخ و بند.","شواهد OSM و مدل به عنوان field_observed ثبت نشوند. زمان/مکان/روش و مرجع لازم؛ اگر همسانی معلوم نیست یا نقاط جایگزین‌اند، اختلاف فاصله مستقیماً محاسبه نشود.","در مقایسه مسیر فقط نقاط ثابت و تعریف شبکه یکسان؛ فاصله اسنپ و انتظار جدا. فاصله مرکزخط D–E با لبه‌تا‌لبه قابل مقایسه نیست.","هیچ وضعیت فرم به معنی تأیید ایمنی، انطباق استاندارد، امکان حقوقی اجرا، رتبه‌بندی یا پیش‌بینی ترافیک نیست.","در نمونه کوچک، دو نوبت و شمارش‌های کوتاه تنها توصیف شرایط مشاهده شده‌اند؛ نه جریان روزانه، نه نمایندگی آماری و نه پوشش دسترسی جمعیت.","اطلاعات شخصی، پلاک خودرو، چهره افراد، تصویر کودکان، داخل املاک یا نقاط دارای محدودیت ثبت نشود؛ مرجع شواهد فقط کد محلی و سند عمومی.","صفر فقط اگر عددِ واقعاً مشاهده یا اندازه‌گیری‌شده و روش/بازه ثبت‌شده باشد (مثلاً صفر رخداد در ده دقیقه؛ نه صفر روزانه)."],"reference_sources":[{"title":"WHO, Pedestrian Safety Manual (2nd ed., 2023)","url":"https://www.who.int/publications/i/item/9789240072497","use":"طرح‌ریزی مبتنی بر داده، شبکه پیاده و تلفیق اقدامات؛ مرجع روش نه ضابطه تهران."},{"title":"FHWA, Pedestrian and Bicyclist RSA Guide and Prompt Lists","url":"https://highways.dot.gov/safety/pedestrian-bicyclist/safety-tools/pg-19-25-pedestrian-and-bicyclist-road-safety-audit-rsa","use":"رویکرد آماده‌سازی/کنترل میدانی/گزارش و پیگیری؛ این فرم RSA رسمی مستقل و چندرشته‌ای محسوب نمی‌شود."},{"title":"FHWA, Pedestrian audit prompt lists","url":"https://highways.dot.gov/safety/pedestrian-bicyclist/safety-tools/pg-35-51-pedestrian-road-safety-audit-guidelines-and","use":"مشاهده پیوستگی، مانع، روشنایی، دید، گذرگاه و رویه. معیار عددی حقوقی محلی اعمال نشده است."},{"title":"© OpenStreetMap contributors (ODbL 1.0)","url":"https://www.openstreetmap.org/copyright","use":"مبنای شناسه و هندسه آرشیوی؛ داده OSM سند حقوقی یا مشاهده حاضر نیست."}],"observation_template":{"check_id":null,"target_id":null,"repeat_id":null,"status":"not_observed","values":{},"method_note":null,"location_match":null,"evidence_ref":null,"notes":null},"export_template":{"schema_version":"urban-copilot-field-observations-1.0","case_id":null,"visited_at_local":null,"utc_offset":null,"conditions":null,"observations":[],"notes":null,"evidence_state":"user_entered_unreviewed_not_certification"}}
+{
+  "schema_version": "urban-copilot-field-checklist-1.0",
+  "scope": "چارچوب نمونه کنترل میدانی تصمیم‌های شهرسازی؛ برداشت حضوری، تأیید قانونی، ارزیابی ایمنی حرفه‌ای، شمارش نماینده جمعیت، یا تأیید اجرا انجام نشده است.",
+  "coordinate_order": "[lon,lat] WGS84; mapped anchors are not instructions to stand on a road",
+  "status_options": [
+    {
+      "id": "not_observed",
+      "label": "هنوز برداشت نشده"
+    },
+    {
+      "id": "observed",
+      "label": "مشاهده کیفی همین زمان"
+    },
+    {
+      "id": "measured",
+      "label": "اندازه‌گیری با روش ثبت‌شده"
+    },
+    {
+      "id": "document_reviewed",
+      "label": "سند رسمی قابل استناد بررسی شد"
+    },
+    {
+      "id": "unknown",
+      "label": "نامعلوم/قابل اثبات نبود"
+    },
+    {
+      "id": "conflict",
+      "label": "شواهد متعارض"
+    },
+    {
+      "id": "unsafe_deferred",
+      "label": "به دلیل ایمنی/عدم مجوز بررسی نشد"
+    },
+    {
+      "id": "not_applicable",
+      "label": "نامرتبط با محل/سنجه"
+    }
+  ],
+  "default_status": "not_observed",
+  "required_common_fields": [
+    {
+      "id": "visited_at_local",
+      "label": "تاریخ و زمان مشاهده",
+      "type": "datetime-local",
+      "required": true
+    },
+    {
+      "id": "utc_offset",
+      "label": "اختلاف ساعت نسبت به UTC",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "conditions",
+      "label": "هوا/رویداد/تردد و محدودیت مشاهده",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "location_match",
+      "label": "همسانی موضع",
+      "type": "select",
+      "required": true,
+      "options": [
+        {
+          "id": "exact",
+          "label": "نقطه/مسیر ثابت همسان"
+        },
+        {
+          "id": "nearby",
+          "label": "نقطه مجاور؛ اتصال جدا"
+        },
+        {
+          "id": "unknown",
+          "label": "نامعلوم"
+        }
+      ]
+    },
+    {
+      "id": "method_note",
+      "label": "روش مشاهده یا اندازه‌گیری و حدود خطا",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "evidence_ref",
+      "label": "مرجع بدون هویت (کد یادداشت/عکس مجاز/شماره سند)",
+      "type": "text",
+      "required": false
+    }
+  ],
+  "cases": [
+    {
+      "id": "pak",
+      "title": "پاک‌نژاد | مداخله اتصال پیاده و فضای مکث",
+      "problem": "شبکه پیاده در کریدور نامزد پیوستگی قابل اتکا ندارد؛ مدل آرشیوی نشان می‌دهد یک اتصال فرضی می‌تواند فاصله را کم کند، ولی امکان اجرا نامعلوم است.",
+      "modeled_evidence": {
+        "description": "بازپخش ثابت موتور RC2.8 با منبع آرشیوی؛ طول قطعه ۱۲۹۷٫۴ متر، وضع ثبت‌شده ۱۸۶۹٫۹ متر، اتصال فرضی ۱۲۸۵٫۸ متر، کاهش ۵۸۴٫۱ متر در غربالگری؛ پایه سیاست صریح نامعین. فرض مکث ۲۰×۳=۶۰ م² فقط برنامه طرح، نه مساحت واقعی.",
+        "source_sha256": "4f2a09c42f209a1cc6a7875e3bbbba8c84ec3bd4b5cb74d54e1dcef4f6c078a9",
+        "candidate_osm_way_id": "443868719",
+        "source": "https://www.openstreetmap.org/way/443868719"
+      },
+      "limits": "بازدید امروز اثر مداخله اجرا نشده را اندازه نمی‌گیرد؛ حق عبور، ایمنی، هزینه، عرض، تقاضا و مالکیت بدون شواهد مستقل نامعلوم هستند. موقعیت وسط کریدور صرفاً مرجع موضع است.",
+      "anchors": [
+        {
+          "id": "P-S",
+          "label": "S | گذرگاه ثبت‌شده نزدیک دادمان",
+          "osm_id": "node:7157454117",
+          "coordinates": [
+            51.3666271,
+            35.7666923
+          ],
+          "role": "گره ثابت مبدأ؛ اگر روی سواره‌رو است تنها از فضای عمومی کنار آن مشاهده شود"
+        },
+        {
+          "id": "P-M",
+          "label": "میانه کریدور | گره ثبت‌شده 362832156",
+          "osm_id": "node:362832156",
+          "coordinates": [
+            51.3671722,
+            35.7603967
+          ],
+          "role": "مرجع مکانی کریدور، نه جای ایستادن یا نقطه مکث پیشنهادی"
+        },
+        {
+          "id": "P-T",
+          "label": "T | موقعیت توقف اتوبوس میدان صنعت",
+          "osm_id": "node:7589978136",
+          "coordinates": [
+            51.367282,
+            35.7552828
+          ],
+          "role": "گره ثابت مقصد مدل؛ نه لزوماً محل سوارشدن مسافر"
+        },
+        {
+          "id": "P-WSTART",
+          "label": "رأس آغاز خط معبر نامزد",
+          "osm_id": "node:1653426199",
+          "coordinates": [
+            51.3665696,
+            35.766785
+          ],
+          "role": "مرجع هندسی راه؛ بازدید از حاشیه امن"
+        }
+      ],
+      "checks": [
+        {
+          "id": "PK01",
+          "label": "کنترل وضعیت کریدور و مجاز بودن عبور",
+          "question": "آیا وضعیت امروز همان محدودیت ثبت‌شده در برداشت آرشیوی است؟",
+          "target": [
+            "P-S",
+            "P-M",
+            "P-T",
+            "P-WSTART"
+          ],
+          "method": "از حاشیه عمومی امن، علائم و مانع قابل رؤیت در هر موضع را ثبت کنید. اگر محدودیت روشن نیست، عبور نکنید؛ وضعیت «نامعلوم».",
+          "decision_use": "برای اصلاح سیاست گراف و اعتبار گزینه اتصال پیاده؛ دسترسی حقوقی نیازمند سند مستقل است.",
+          "required_fields": [
+            {
+              "id": "access_state",
+              "label": "وضعیت مشاهده",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "open_visible",
+                  "label": "مسیر عمومی پیاده مشاهده شد"
+                },
+                {
+                  "id": "restricted_visible",
+                  "label": "مانع یا علامت محدودیت مشاهده شد"
+                },
+                {
+                  "id": "uncertain",
+                  "label": "عبور مجاز یا پیوستگی احراز نشد"
+                }
+              ]
+            },
+            {
+              "id": "barrier",
+              "label": "مانع فیزیکی",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "sign",
+              "label": "علامت محدودکننده",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "detail",
+              "label": "نوع/موضع و حدود مشاهده",
+              "type": "text",
+              "required": true
+            }
+          ],
+          "applies_to": [
+            "عابر پیاده",
+            "مسافران اتوبوس"
+          ],
+          "kind": "field",
+          "repeats": "در دو نوبت زمانی پیشنهادی",
+          "sample_targets": [
+            {
+              "id": "P-S",
+              "anchor_ids": [
+                "P-S"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "P-M",
+              "anchor_ids": [
+                "P-M"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "P-T",
+              "anchor_ids": [
+                "P-T"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "P-WSTART",
+              "anchor_ids": [
+                "P-WSTART"
+              ],
+              "type": "point"
+            }
+          ]
+        },
+        {
+          "id": "PK02",
+          "label": "پیاده‌روی مسیر پایه S–T",
+          "question": "آیا مسیر عمومی پیاده با نقاط ثابت مدل قابل پیمایش و قابل اندازه‌گیری است؟",
+          "target": [
+            "P-S",
+            "P-T"
+          ],
+          "method": "فقط اگر عبور عمومیِ معلوم و ایمن باشد، از نقاط ثابت یا نقطه مجاور امن استفاده کنید؛ اگر نقطه تغییر کرد، شناسه و فاصله اتصال جدا ثبت شود. فاصله مسیر با روش ذکرشده؛ زمان کل با کرنومتر؛ توقف/انتظار جدا. نسخه راه دارای محدودیت را عمداً طی نکنید. مسیر عمومی جایگزین را در صورت وجود ثبت کنید.",
+          "decision_use": "مقایسه فقط وقتی معتبر است که مبدا/مقصد و تعریف فاصله یکسان باشد. فاصله پایه ۱۸۶۹٫۹ متر در غربالگری آرشیوی و ۱۲۸۵٫۸ متر در گزینه فرضی است؛ دومی هنوز قابل پیمایش آزمایشی به عنوان مداخله اجرا نشده است. نتیجه فقط برای همان مشاهده است.",
+          "required_fields": [
+            {
+              "id": "route_state",
+              "label": "وضعیت مسیر",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "open_visible",
+                  "label": "مسیر عمومی پیاده مشاهده شد"
+                },
+                {
+                  "id": "restricted_visible",
+                  "label": "مانع یا علامت محدودیت مشاهده شد"
+                },
+                {
+                  "id": "uncertain",
+                  "label": "عبور مجاز یا پیوستگی احراز نشد"
+                }
+              ]
+            },
+            {
+              "id": "distance_m",
+              "label": "مسافت مشاهده‌شده",
+              "type": "number",
+              "required": false,
+              "unit": "m"
+            },
+            {
+              "id": "elapsed_s",
+              "label": "زمان کل",
+              "type": "number",
+              "required": false,
+              "unit": "s"
+            },
+            {
+              "id": "wait_s",
+              "label": "زمان توقف/انتظار",
+              "type": "number",
+              "required": false,
+              "unit": "s"
+            },
+            {
+              "id": "connection_m",
+              "label": "طول اتصال به نقاط مدل (اگر نقاط تغییر کرده‌اند)",
+              "type": "number",
+              "required": false,
+              "unit": "m"
+            }
+          ],
+          "applies_to": [
+            "عابر پیاده",
+            "سالمند",
+            "کودک/همراه",
+            "فرد دارای محدودیت حرکتی"
+          ],
+          "kind": "field",
+          "repeats": "حداقل دو بار در هر نوبت زمانی فقط در صورت امکان و ایمنی",
+          "sample_targets": [
+            {
+              "id": "P-S→P-T",
+              "anchor_ids": [
+                "P-S",
+                "P-T"
+              ],
+              "type": "route"
+            }
+          ]
+        },
+        {
+          "id": "PK03",
+          "label": "عرض و پیوستگی در سه موضع کریدور",
+          "question": "عرض آزاد، پیوستگی و مانع واقعی پیاده‌رو چیست؟",
+          "target": [
+            "P-S",
+            "P-M",
+            "P-T"
+          ],
+          "method": "اندازه‌گیری فقط از فضای عمومی امن و بدون ایجاد مزاحمت. سه موضع تعیین‌شده (ابتدا، میانی، انتها یا باریک‌ترین نقطه) را جداگانه اندازه بگیرید؛ عرض آزاد با عرض کلی فرق دارد. در صورت عدم امکان همه مقادیر نامعلوم.",
+          "decision_use": "نقطه‌ای که پیوستگی یا عرض آزاد آن مسئله دارد برای بررسی طراحی اولویت می‌گیرد؛ انطباق با ضوابط محلی بدون سند معتبر داوری نمی‌شود.",
+          "required_fields": [
+            {
+              "id": "continuity",
+              "label": "پیوستگی پیاده‌رو",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "continuous",
+                  "label": "پیوسته"
+                },
+                {
+                  "id": "interrupted",
+                  "label": "گسسته"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "clear_width_m",
+              "label": "عرض آزاد در موضع",
+              "type": "number",
+              "required": false,
+              "unit": "m"
+            },
+            {
+              "id": "obstruction",
+              "label": "مانع در عرض آزاد",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "surface_defect",
+              "label": "نقص سطح/اختلاف تراز",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "location_note",
+              "label": "توصیف دقیق موضع",
+              "type": "text",
+              "required": true
+            }
+          ],
+          "applies_to": [
+            "عابر پیاده",
+            "فرد دارای محدودیت حرکتی",
+            "همراه کالسکه",
+            "سالمند"
+          ],
+          "kind": "field",
+          "repeats": "در دو نوبت زمانی پیشنهادی",
+          "sample_targets": [
+            {
+              "id": "P-S",
+              "anchor_ids": [
+                "P-S"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "P-M",
+              "anchor_ids": [
+                "P-M"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "P-T",
+              "anchor_ids": [
+                "P-T"
+              ],
+              "type": "point"
+            }
+          ]
+        },
+        {
+          "id": "PK04",
+          "label": "اتصال به گذرگاه/انتقال به اتوبوس",
+          "question": "آیا امکان عبور قانونی و پیوستگی گذرگاه از کناره امن مشاهده می‌شود؟",
+          "target": [
+            "P-S",
+            "P-T"
+          ],
+          "method": "از حاشیه امن؛ از عبور آزمایشی یا توقف در سواره‌رو، خط BRT یا محل محدود خودداری کنید. هر جزء مثل رمپ و اختلاف تراز در هر دو سمت جدا بررسی شود؛ «نه» فقط برای جزء کاملاً قابل رؤیت.",
+          "decision_use": "ابهام عبور یا مشاهده مانع، علت اولویت را از کوتاه‌ترین مسیر مدل به بازبینی گسست تغییر می‌دهد؛ مشاهده خط‌کشی دلیل ایمنی یا اجازه عبور نیست.",
+          "required_fields": [
+            {
+              "id": "marked",
+              "label": "خط‌کشی",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "signal",
+              "label": "چراغ یا کنترل عابر",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "kerb_ramp",
+              "label": "رمپ در سمت قابل مشاهده",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "island",
+              "label": "جزیره/فضای پناه",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "restriction",
+              "label": "علامت یا مانع محدودکننده",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "wait_s",
+              "label": "انتظار مشاهده‌شده در کناره امن",
+              "type": "number",
+              "required": false,
+              "unit": "s"
+            }
+          ],
+          "applies_to": [
+            "عابر پیاده",
+            "فرد دارای محدودیت حرکتی",
+            "کودک/همراه",
+            "سالمند"
+          ],
+          "kind": "field",
+          "repeats": "دو نوبت؛ در هر نوبت حداکثر سه مشاهده انتظار اختیاری از کناره امن",
+          "sample_targets": [
+            {
+              "id": "P-S",
+              "anchor_ids": [
+                "P-S"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "P-T",
+              "anchor_ids": [
+                "P-T"
+              ],
+              "type": "point"
+            }
+          ]
+        },
+        {
+          "id": "PK05",
+          "label": "فضای مکث و تعارض با خط عبور",
+          "question": "آیا مکان مورد بررسی ظرفیت یک برنامه مکث بدون مسدودکردن مسیر پیاده را دارد؟",
+          "target": [
+            "P-M"
+          ],
+          "method": "فقط از فضای عمومی: سطح آزاد قابل مشاهده، موانع، دسترسی املاک، ایستگاه و مسیر عبور را توصیف کنید. بدون شناسایی مکان و ابعاد واقعی، برنامه ۲۰×۳ متر صرفاً فرض طراحی باقی می‌ماند.",
+          "decision_use": "مکث را از اتصال ساده جدا می‌کند؛ برتری کیفی یا ظرفیت نفر هنوز قابل داوری نیست.",
+          "required_fields": [
+            {
+              "id": "conflict",
+              "label": "تعارض با مسیر عبور",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "vehicular_conflict",
+              "label": "تعارض با ورودی املاک/امداد",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "clear_length_m",
+              "label": "طول آزاد مشاهده‌شده",
+              "type": "number",
+              "required": false,
+              "unit": "m"
+            },
+            {
+              "id": "clear_width_m",
+              "label": "عرض آزاد مشاهده‌شده",
+              "type": "number",
+              "required": false,
+              "unit": "m"
+            },
+            {
+              "id": "detail",
+              "label": "مکان دقیق و موانع",
+              "type": "text",
+              "required": true
+            }
+          ],
+          "applies_to": [
+            "عابر پیاده",
+            "عابر نیازمند استراحت",
+            "سالمند",
+            "مالک/بهره‌بردار ملک"
+          ],
+          "kind": "field",
+          "repeats": "در دو نوبت زمانی پیشنهادی",
+          "sample_targets": [
+            {
+              "id": "P-M",
+              "anchor_ids": [
+                "P-M"
+              ],
+              "type": "point"
+            }
+          ]
+        },
+        {
+          "id": "PK06",
+          "label": "بارگیری، امداد، توقف و تقاضا",
+          "question": "چه تعارض‌هایی به علت تغییر کریدور ممکن است نیاز به مطالعه داشته باشند؟",
+          "target": [
+            "P-S",
+            "P-M",
+            "P-T"
+          ],
+          "method": "در نمونه ۱۰ دقیقه‌ای از کناره امن شمار کلی رخدادهای مرتبط (بدون پلاک/هویت) و مدت را ثبت کنید؛ این نمونه جریان روزانه یا پیش‌بینی ترافیک نیست. اگر محل امن نیست شمارش انجام نشود.",
+          "decision_use": "مداخله ممکن است مزیت مسیر پیاده و تعارض دسترسی ایجاد کند؛ مطالعه تقاضا، بارگیری و امداد لازم است.",
+          "required_fields": [
+            {
+              "id": "period_min",
+              "label": "مدت مشاهده",
+              "type": "number",
+              "required": true,
+              "unit": "min"
+            },
+            {
+              "id": "pedestrians_n",
+              "label": "شمار عابر در بازه",
+              "type": "integer",
+              "required": false,
+              "unit": "count"
+            },
+            {
+              "id": "loading_events_n",
+              "label": "رخداد بارگیری/توقف",
+              "type": "integer",
+              "required": false,
+              "unit": "count"
+            },
+            {
+              "id": "conflict_events_n",
+              "label": "رخداد تعارض مشاهده‌شده",
+              "type": "integer",
+              "required": false,
+              "unit": "count"
+            },
+            {
+              "id": "detail",
+              "label": "جهت و حدود مشاهده",
+              "type": "text",
+              "required": true
+            }
+          ],
+          "applies_to": [
+            "عابر پیاده",
+            "راننده",
+            "کسبه",
+            "دسترسی امداد"
+          ],
+          "kind": "field",
+          "repeats": "در دو نوبت زمانی پیشنهادی",
+          "sample_targets": [
+            {
+              "id": "P-S",
+              "anchor_ids": [
+                "P-S"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "P-M",
+              "anchor_ids": [
+                "P-M"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "P-T",
+              "anchor_ids": [
+                "P-T"
+              ],
+              "type": "point"
+            }
+          ]
+        },
+        {
+          "id": "PK07",
+          "label": "مالکیت/حق عبور/مجوز و هزینه",
+          "question": "مالکیت، حق عبور عمومی، مجوز مداخله و برآورد هزینه از مرجع مسئول مشخص است؟",
+          "target": [
+            "P-WSTART",
+            "P-M"
+          ],
+          "method": "فقط سند رسمی قابل استناد (مرجع، تاریخ، شماره یا URL و صفحه)؛ از مشاهده ظاهری یا حدس، حق دسترسی/مالکیت/هزینه استنباط نشود. برای هر سند یا موضوع جداگانه با repeat_id مستقل ثبت کنید؛ تکمیل یک سند به معنی تأیید سایر موضوع‌ها نیست. پیوست محرمانه یا داده شخصی در فرم وارد نشود.",
+          "decision_use": "تا تعیین جداگانه این شواهد، نتیجه صرفاً غربالگری مدل است؛ گزارش حق اجرا صادر نمی‌کند.",
+          "required_fields": [
+            {
+              "id": "document_status",
+              "label": "وضعیت سند",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "found_public",
+                  "label": "سند عمومی قابل انتساب یافت شد"
+                },
+                {
+                  "id": "not_available",
+                  "label": "سند در دسترس نبود"
+                },
+                {
+                  "id": "ambiguous",
+                  "label": "مبهم یا ناسازگار"
+                }
+              ]
+            },
+            {
+              "id": "reference",
+              "label": "شماره/نشانی عمومی سند",
+              "type": "text",
+              "required": false
+            },
+            {
+              "id": "issued_at",
+              "label": "تاریخ/ویرایش",
+              "type": "text",
+              "required": false
+            },
+            {
+              "id": "page",
+              "label": "صفحه/بند مرتبط",
+              "type": "text",
+              "required": false
+            },
+            {
+              "id": "conclusion",
+              "label": "مفاد محدود و سؤال باز",
+              "type": "text",
+              "required": false
+            }
+          ],
+          "applies_to": [
+            "عابر پیاده"
+          ],
+          "kind": "document",
+          "repeats": "یک بار، به‌روزرسانی با دریافت سند جدید",
+          "sample_targets": [
+            {
+              "id": "case_document",
+              "anchor_ids": [],
+              "type": "document"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vanak",
+      "title": "میدان ونک | دسترسی پیاده آموزش",
+      "problem": "فاصله مستقیم همیشه فاصله شبکه یا کیفیت عبور نیست؛ محل ورودی و پیوستگی شبکه به تفاوت دسترسی منجر می‌شود.",
+      "modeled_evidence": {
+        "description": "برداشت محدود OSM با مبدأ ثابت درون شعاع دایره ۸۰۰ متر: ۱۳ رکورد آموزش و ۷ رکورد برچسب school؛ در آستانه ۳۰۰ متر ۵ هندسی در مقابل ۲ شبکه، در ۴۰۰ متر ۵ شبکه و یک خارج و یک نامعلوم. مالکیت، ظرفیت، پذیرش و افراد در مدل نیستند.",
+        "source_sha256": "d87ad470e4b0c9f7c94ff744ce66f1fe7701e6176686f93d7e54dccc4bc0dfb3",
+        "osm_timestamp_utc": "2026-12-29T17:41:50Z",
+        "source": "https://overpass.kumi.systems/api/interpreter",
+        "threshold_source": "vanak-education-thresholds.json"
+      },
+      "limits": "شمار رکوردها معادل مؤسسات یکتا یا پوشش جمعیت نیست. مسیر نامعین به معنی غیرقابل دسترس بودن واقعی نیست؛ فاصله‌ها شامل اتصال مبدأ/مقصد نیستند. تمام ۷ school نمونه اول؛ دیگر ۶ آموزشی نمونه تکمیلی.",
+      "anchors": [
+        {
+          "id": "V-O",
+          "label": "میدان ونک | نقطه نماینده ثابت",
+          "osm_id": null,
+          "coordinates": [
+            51.4099618,
+            35.7575611
+          ],
+          "role": "مرجع مطالعه؛ نه ورودی خانه یا مکان ایمن ایستادن"
+        },
+        {
+          "id": "V-D1",
+          "label": "دبستان شهید دستغیب | مدرسه",
+          "osm_id": "node:10813994003",
+          "coordinates": [
+            51.4111063,
+            35.7583572
+          ],
+          "role": "رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا",
+          "category": "school",
+          "model_status": "modeled",
+          "modeled_network_m": 239.5,
+          "modeled_direct_m": 136.0,
+          "modeled_snap_m": 10.8
+        },
+        {
+          "id": "V-D2",
+          "label": "مدرسه سخن | مدرسه",
+          "osm_id": "node:7675663101",
+          "coordinates": [
+            51.4117043,
+            35.7565932
+          ],
+          "role": "رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا",
+          "category": "school",
+          "model_status": "modeled",
+          "modeled_network_m": 294.4,
+          "modeled_direct_m": 190.5,
+          "modeled_snap_m": 23.1
+        },
+        {
+          "id": "V-D3",
+          "label": "موسسه علامه قطب راوندی | مدرسه",
+          "osm_id": "node:7782855885",
+          "coordinates": [
+            51.4113156,
+            35.7559836
+          ],
+          "role": "رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا",
+          "category": "school",
+          "model_status": "modeled",
+          "modeled_network_m": 341.7,
+          "modeled_direct_m": 213.8,
+          "modeled_snap_m": 14.9
+        },
+        {
+          "id": "V-D4",
+          "label": "مدرسه کوشش | مدرسه",
+          "osm_id": "node:4318304594",
+          "coordinates": [
+            51.4110064,
+            35.7557557
+          ],
+          "role": "رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا",
+          "category": "school",
+          "model_status": "modeled",
+          "modeled_network_m": 311.7,
+          "modeled_direct_m": 221.8,
+          "modeled_snap_m": 7.6
+        },
+        {
+          "id": "V-D5",
+          "label": "دبیرستان پسرانه توسعه | مدرسه",
+          "osm_id": "node:6751921350",
+          "coordinates": [
+            51.4122384,
+            35.7559609
+          ],
+          "role": "رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا",
+          "category": "school",
+          "model_status": "modeled",
+          "modeled_network_m": 392.5,
+          "modeled_direct_m": 271.8,
+          "modeled_snap_m": 5.0
+        },
+        {
+          "id": "V-D6",
+          "label": "بدون نام ثبت‌شده | مدرسه",
+          "osm_id": "way:1254261243",
+          "coordinates": [
+            51.416995,
+            35.7609139
+          ],
+          "role": "رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا",
+          "category": "school",
+          "model_status": "unknown_target_snap",
+          "modeled_network_m": null,
+          "modeled_direct_m": 736.0,
+          "modeled_snap_m": 31.0
+        },
+        {
+          "id": "V-D7",
+          "label": "بدون نام ثبت‌شده | مدرسه",
+          "osm_id": "way:1254261242",
+          "coordinates": [
+            51.4176465,
+            35.760832
+          ],
+          "role": "رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا",
+          "category": "school",
+          "model_status": "modeled",
+          "modeled_network_m": 949.1,
+          "modeled_direct_m": 783.0,
+          "modeled_snap_m": 21.3
+        },
+        {
+          "id": "V-D8",
+          "label": "پژوهشکده سرطان معتمد | کالج / مرکز آموزشی",
+          "osm_id": "node:8112310517",
+          "coordinates": [
+            51.4117854,
+            35.7573788
+          ],
+          "role": "رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا",
+          "category": "college",
+          "model_status": "modeled",
+          "modeled_network_m": 207.1,
+          "modeled_direct_m": 165.8,
+          "modeled_snap_m": 5.0
+        },
+        {
+          "id": "V-D9",
+          "label": "دانشکده مهندسی مکانیک و صنایع دانشگاه صنعتی خواجه نصیرالدین طوسی | دانشگاه",
+          "osm_id": "way:279557727",
+          "coordinates": [
+            51.4065107,
+            35.7583872
+          ],
+          "role": "رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا",
+          "category": "university",
+          "model_status": "unknown_target_snap",
+          "modeled_network_m": null,
+          "modeled_direct_m": 324.7,
+          "modeled_snap_m": 43.0
+        },
+        {
+          "id": "V-D10",
+          "label": "یاقوت - پازل | مهدکودک",
+          "osm_id": "node:4687233496",
+          "coordinates": [
+            51.4136596,
+            35.7560459
+          ],
+          "role": "رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا",
+          "category": "kindergarten",
+          "model_status": "modeled",
+          "modeled_network_m": 521.1,
+          "modeled_direct_m": 373.8,
+          "modeled_snap_m": 2.8
+        },
+        {
+          "id": "V-D11",
+          "label": "سازمان مرکزی دانشگاه صنعتی خواجه نصیرالدین طوسی | دانشگاه",
+          "osm_id": "way:279386264",
+          "coordinates": [
+            51.4127558,
+            35.7625717
+          ],
+          "role": "رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا",
+          "category": "university",
+          "model_status": "modeled",
+          "modeled_network_m": 909.4,
+          "modeled_direct_m": 611.5,
+          "modeled_snap_m": 28.1
+        },
+        {
+          "id": "V-D12",
+          "label": "دانشکده مهندسی عمران و نقشه برداری دانشگاه خواجه نصیرالدین طوسی | دانشگاه",
+          "osm_id": "way:242192350",
+          "coordinates": [
+            51.4096742,
+            35.7642409
+          ],
+          "role": "رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا",
+          "category": "university",
+          "model_status": "unknown_target_snap",
+          "modeled_network_m": null,
+          "modeled_direct_m": 743.2,
+          "modeled_snap_m": 51.1
+        },
+        {
+          "id": "V-D13",
+          "label": "بدون نام ثبت‌شده | دانشگاه",
+          "osm_id": "node:11516171089",
+          "coordinates": [
+            51.4094938,
+            35.7645299
+          ],
+          "role": "رکورد OSM، نه ورودی واقعی و نه لزوما مؤسسه یکتا",
+          "category": "university",
+          "model_status": "unknown_target_snap",
+          "modeled_network_m": null,
+          "modeled_direct_m": 776.0,
+          "modeled_snap_m": 38.8
+        }
+      ],
+      "checks": [
+        {
+          "id": "VN01",
+          "label": "همسان‌سازی مبدأ و نقطه اتصال",
+          "question": "نقطه ثابت میدان ونک، سمت مناسب و پیاده‌راه قابل رؤیت است؟",
+          "target": [
+            "V-O"
+          ],
+          "method": "نقطه مختصات مدل را با موضع عمومی امن تطبیق دهید؛ اگر تفاوت دارد مختصات نقطه جدید و دلیل را ثبت کنید. اسنپ مدل ۱۳٫۲ متر است؛ اتصال واقعی متفاوت است.",
+          "decision_use": "قبل از مقایسه فاصله و زمان، مبدأ ثابت و اتصال بررسی می‌شود.",
+          "required_fields": [
+            {
+              "id": "location_match",
+              "label": "همسانی موضع",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "exact",
+                  "label": "نقطه ثابت قابل تطبیق"
+                },
+                {
+                  "id": "nearby",
+                  "label": "نقطه مجاور امن"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "footway",
+              "label": "پیاده‌رو قابل رؤیت",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "connection_m",
+              "label": "فاصله تقریبی از نقطه ثابت",
+              "type": "number",
+              "required": false,
+              "unit": "m"
+            },
+            {
+              "id": "detail",
+              "label": "توصیف موضع",
+              "type": "text",
+              "required": true
+            }
+          ],
+          "applies_to": [
+            "عابر پیاده"
+          ],
+          "kind": "field",
+          "repeats": "در دو نوبت زمانی پیشنهادی",
+          "sample_targets": [
+            {
+              "id": "V-O",
+              "anchor_ids": [
+                "V-O"
+              ],
+              "type": "point"
+            }
+          ]
+        },
+        {
+          "id": "VN02",
+          "label": "کنترل ورودی واقعی مدرسه/خدمت",
+          "question": "آیا رکورد آموزشی به مکان واقعی و ورودی عمومی خدمت متناظر است؟",
+          "target": [
+            "V-D1",
+            "V-D2",
+            "V-D3",
+            "V-D4",
+            "V-D5",
+            "V-D6",
+            "V-D7",
+            "V-D8",
+            "V-D9",
+            "V-D10",
+            "V-D11",
+            "V-D12",
+            "V-D13"
+          ],
+          "method": "از فضای عمومی، نام تابلو و نوع مکان را به صورت غیرشخصی بررسی کنید. اگر یک مؤسسه چند رکورد دارد، فقط شناسه‌های همان رکوردها را ثبت کنید؛ ادغام خودکار نکنید. نقطه ورودی را از مرکز عارضه جدا ثبت کنید. ساعات پذیرش و ظرفیت را حدس نزنید.",
+          "decision_use": "تعداد عوارض آموزشی را به تعداد مؤسسات تبدیل نمی‌کنیم؛ فاصله از ورودی می‌تواند با نقطه OSM متفاوت باشد.",
+          "required_fields": [
+            {
+              "id": "facility_identity",
+              "label": "همسانی خدمت",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "matches",
+                  "label": "مکان با رکورد سازگار"
+                },
+                {
+                  "id": "changed",
+                  "label": "متفاوت/تغییریافته"
+                },
+                {
+                  "id": "duplicate_candidate",
+                  "label": "احتمال تکرار مؤسسه"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "entrance_visible",
+              "label": "ورودی عمومی قابل رؤیت",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "entrance_lon",
+              "label": "طول جغرافیایی ورودی ثبت‌شده",
+              "type": "number",
+              "required": false,
+              "unit": "deg"
+            },
+            {
+              "id": "entrance_lat",
+              "label": "عرض جغرافیایی ورودی ثبت‌شده",
+              "type": "number",
+              "required": false,
+              "unit": "deg"
+            },
+            {
+              "id": "related_osm_ids",
+              "label": "شناسه رکوردهای احتمالا مرتبط",
+              "type": "text",
+              "required": false
+            }
+          ],
+          "applies_to": [
+            "دانش‌آموز/همراه",
+            "عابر پیاده",
+            "فرد دارای محدودیت حرکتی"
+          ],
+          "kind": "field",
+          "repeats": "یک بازدید همه رکوردها؛ برای عدم قطعیت، بازدید بعدی در زمان متفاوت",
+          "sample_targets": [
+            {
+              "id": "V-D1",
+              "anchor_ids": [
+                "V-D1"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D2",
+              "anchor_ids": [
+                "V-D2"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D3",
+              "anchor_ids": [
+                "V-D3"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D4",
+              "anchor_ids": [
+                "V-D4"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D5",
+              "anchor_ids": [
+                "V-D5"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D6",
+              "anchor_ids": [
+                "V-D6"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D7",
+              "anchor_ids": [
+                "V-D7"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D8",
+              "anchor_ids": [
+                "V-D8"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D9",
+              "anchor_ids": [
+                "V-D9"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D10",
+              "anchor_ids": [
+                "V-D10"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D11",
+              "anchor_ids": [
+                "V-D11"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D12",
+              "anchor_ids": [
+                "V-D12"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D13",
+              "anchor_ids": [
+                "V-D13"
+              ],
+              "type": "point"
+            }
+          ]
+        },
+        {
+          "id": "VN03",
+          "label": "مسیر مبدأ تا هر رکورد مدرسه",
+          "question": "آیا مسیر عمومی پیاده با نقاط ثابت مدل قابل پیمایش و قابل اندازه‌گیری است؟",
+          "target": [
+            "V-O",
+            "V-D1",
+            "V-D2",
+            "V-D3",
+            "V-D4",
+            "V-D5",
+            "V-D6",
+            "V-D7"
+          ],
+          "method": "فقط اگر عبور عمومیِ معلوم و ایمن باشد، از نقاط ثابت یا نقطه مجاور امن استفاده کنید؛ اگر نقطه تغییر کرد، شناسه و فاصله اتصال جدا ثبت شود. فاصله مسیر با روش ذکرشده؛ زمان کل با کرنومتر؛ توقف/انتظار جدا. برای هر رکورد مدرسه یک فرم مسیر جدا با مبدأ V-O بسازید؛ نقاط ورودی واقعی، اسنپ‌ها و مسیر جایگزین جدا. اگر دسترسی مجاز روشن نیست، پیمایش نکنید.",
+          "decision_use": "مقایسه فقط وقتی معتبر است که مبدا/مقصد و تعریف فاصله یکسان باشد. در غربالگری ۳۰۰ متر: ۲ از ۷ داخل حد و در ۴۰۰ متر: ۵ از ۷؛ یک رکورد نامعین باقی می‌ماند. تعدادها نه شمار مؤسسات یکتا، نه پوشش جمعیت‌اند. نتیجه فقط برای همان مشاهده است.",
+          "required_fields": [
+            {
+              "id": "route_state",
+              "label": "وضعیت مسیر",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "open_visible",
+                  "label": "مسیر عمومی پیاده مشاهده شد"
+                },
+                {
+                  "id": "restricted_visible",
+                  "label": "مانع یا علامت محدودیت مشاهده شد"
+                },
+                {
+                  "id": "uncertain",
+                  "label": "عبور مجاز یا پیوستگی احراز نشد"
+                }
+              ]
+            },
+            {
+              "id": "distance_m",
+              "label": "مسافت مشاهده‌شده",
+              "type": "number",
+              "required": false,
+              "unit": "m"
+            },
+            {
+              "id": "elapsed_s",
+              "label": "زمان کل",
+              "type": "number",
+              "required": false,
+              "unit": "s"
+            },
+            {
+              "id": "wait_s",
+              "label": "زمان توقف/انتظار",
+              "type": "number",
+              "required": false,
+              "unit": "s"
+            },
+            {
+              "id": "connection_m",
+              "label": "طول اتصال به نقاط مدل (اگر نقاط تغییر کرده‌اند)",
+              "type": "number",
+              "required": false,
+              "unit": "m"
+            }
+          ],
+          "applies_to": [
+            "عابر پیاده",
+            "سالمند",
+            "کودک/همراه",
+            "فرد دارای محدودیت حرکتی"
+          ],
+          "kind": "field",
+          "repeats": "حداقل دو بار در هر نوبت زمانی فقط در صورت امکان و ایمنی",
+          "sample_targets": [
+            {
+              "id": "V-O→V-D1",
+              "anchor_ids": [
+                "V-O",
+                "V-D1"
+              ],
+              "type": "route"
+            },
+            {
+              "id": "V-O→V-D2",
+              "anchor_ids": [
+                "V-O",
+                "V-D2"
+              ],
+              "type": "route"
+            },
+            {
+              "id": "V-O→V-D3",
+              "anchor_ids": [
+                "V-O",
+                "V-D3"
+              ],
+              "type": "route"
+            },
+            {
+              "id": "V-O→V-D4",
+              "anchor_ids": [
+                "V-O",
+                "V-D4"
+              ],
+              "type": "route"
+            },
+            {
+              "id": "V-O→V-D5",
+              "anchor_ids": [
+                "V-O",
+                "V-D5"
+              ],
+              "type": "route"
+            },
+            {
+              "id": "V-O→V-D6",
+              "anchor_ids": [
+                "V-O",
+                "V-D6"
+              ],
+              "type": "route"
+            },
+            {
+              "id": "V-O→V-D7",
+              "anchor_ids": [
+                "V-O",
+                "V-D7"
+              ],
+              "type": "route"
+            }
+          ]
+        },
+        {
+          "id": "VN04",
+          "label": "پیوستگی و موانع مسیرهای مدرسه",
+          "question": "عرض آزاد، پیوستگی و مانع واقعی پیاده‌رو چیست؟",
+          "target": [
+            "V-O",
+            "V-D1",
+            "V-D2",
+            "V-D3",
+            "V-D4",
+            "V-D5",
+            "V-D6",
+            "V-D7"
+          ],
+          "method": "اندازه‌گیری فقط از فضای عمومی امن و بدون ایجاد مزاحمت. سه موضع تعیین‌شده (ابتدا، میانی، انتها یا باریک‌ترین نقطه) را جداگانه اندازه بگیرید؛ عرض آزاد با عرض کلی فرق دارد. در صورت عدم امکان همه مقادیر نامعلوم.",
+          "decision_use": "نقطه‌ای که پیوستگی یا عرض آزاد آن مسئله دارد برای بررسی طراحی اولویت می‌گیرد؛ انطباق با ضوابط محلی بدون سند معتبر داوری نمی‌شود.",
+          "required_fields": [
+            {
+              "id": "continuity",
+              "label": "پیوستگی پیاده‌رو",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "continuous",
+                  "label": "پیوسته"
+                },
+                {
+                  "id": "interrupted",
+                  "label": "گسسته"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "clear_width_m",
+              "label": "عرض آزاد در موضع",
+              "type": "number",
+              "required": false,
+              "unit": "m"
+            },
+            {
+              "id": "obstruction",
+              "label": "مانع در عرض آزاد",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "surface_defect",
+              "label": "نقص سطح/اختلاف تراز",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "location_note",
+              "label": "توصیف دقیق موضع",
+              "type": "text",
+              "required": true
+            }
+          ],
+          "applies_to": [
+            "عابر پیاده",
+            "فرد دارای محدودیت حرکتی",
+            "همراه کالسکه",
+            "سالمند"
+          ],
+          "kind": "field",
+          "repeats": "در دو نوبت زمانی پیشنهادی",
+          "sample_targets": [
+            {
+              "id": "V-O",
+              "anchor_ids": [
+                "V-O"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D1",
+              "anchor_ids": [
+                "V-D1"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D2",
+              "anchor_ids": [
+                "V-D2"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D3",
+              "anchor_ids": [
+                "V-D3"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D4",
+              "anchor_ids": [
+                "V-D4"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D5",
+              "anchor_ids": [
+                "V-D5"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D6",
+              "anchor_ids": [
+                "V-D6"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D7",
+              "anchor_ids": [
+                "V-D7"
+              ],
+              "type": "point"
+            }
+          ]
+        },
+        {
+          "id": "VN05",
+          "label": "عبور عابر در مسیر مدرسه",
+          "question": "آیا امکان عبور قانونی و پیوستگی گذرگاه از کناره امن مشاهده می‌شود؟",
+          "target": [
+            "V-O",
+            "V-D1",
+            "V-D2",
+            "V-D3",
+            "V-D4",
+            "V-D5",
+            "V-D6",
+            "V-D7"
+          ],
+          "method": "از حاشیه امن؛ از عبور آزمایشی یا توقف در سواره‌رو، خط BRT یا محل محدود خودداری کنید. هر جزء مثل رمپ و اختلاف تراز در هر دو سمت جدا بررسی شود؛ «نه» فقط برای جزء کاملاً قابل رؤیت.",
+          "decision_use": "ابهام عبور یا مشاهده مانع، علت اولویت را از کوتاه‌ترین مسیر مدل به بازبینی گسست تغییر می‌دهد؛ مشاهده خط‌کشی دلیل ایمنی یا اجازه عبور نیست.",
+          "required_fields": [
+            {
+              "id": "marked",
+              "label": "خط‌کشی",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "signal",
+              "label": "چراغ یا کنترل عابر",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "kerb_ramp",
+              "label": "رمپ در سمت قابل مشاهده",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "island",
+              "label": "جزیره/فضای پناه",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "restriction",
+              "label": "علامت یا مانع محدودکننده",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "wait_s",
+              "label": "انتظار مشاهده‌شده در کناره امن",
+              "type": "number",
+              "required": false,
+              "unit": "s"
+            }
+          ],
+          "applies_to": [
+            "عابر پیاده",
+            "فرد دارای محدودیت حرکتی",
+            "کودک/همراه",
+            "سالمند"
+          ],
+          "kind": "field",
+          "repeats": "دو نوبت؛ در هر نوبت حداکثر سه مشاهده انتظار اختیاری از کناره امن",
+          "sample_targets": [
+            {
+              "id": "V-O",
+              "anchor_ids": [
+                "V-O"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D1",
+              "anchor_ids": [
+                "V-D1"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D2",
+              "anchor_ids": [
+                "V-D2"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D3",
+              "anchor_ids": [
+                "V-D3"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D4",
+              "anchor_ids": [
+                "V-D4"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D5",
+              "anchor_ids": [
+                "V-D5"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D6",
+              "anchor_ids": [
+                "V-D6"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D7",
+              "anchor_ids": [
+                "V-D7"
+              ],
+              "type": "point"
+            }
+          ]
+        },
+        {
+          "id": "VN06",
+          "label": "مشاهده صف/توقف در پیرامون مدرسه",
+          "question": "در زمان مراجعه، آیا رخداد توقف و تعارض در محل مشاهده می‌شود؟",
+          "target": [
+            "V-D1",
+            "V-D2",
+            "V-D3",
+            "V-D4",
+            "V-D5",
+            "V-D6",
+            "V-D7"
+          ],
+          "method": "از محل عمومی امن، در پنجره ۱۰ دقیقه‌ای از نظر شمار گروه کلی عابر و خودروهای توقف‌کرده بدون ثبت پلاک، اسم یا تصویر کودکان. نه تعقیب کودک و نه ورود به مدرسه. اگر مشاهده ممکن نیست ثبت نامعلوم.",
+          "decision_use": "تفاوت فرصت دسترسی برای کودک/همراه و دیگر عابران، تنها به صورت مسئله قابل بررسی؛ شمارش محدود تقاضا یا پوشش جمعیت نیست.",
+          "required_fields": [
+            {
+              "id": "period_min",
+              "label": "مدت مشاهده",
+              "type": "number",
+              "required": true,
+              "unit": "min"
+            },
+            {
+              "id": "pedestrians_n",
+              "label": "شمار کلی عابر",
+              "type": "integer",
+              "required": false,
+              "unit": "count"
+            },
+            {
+              "id": "stopping_events_n",
+              "label": "رخداد توقف خودرو",
+              "type": "integer",
+              "required": false,
+              "unit": "count"
+            },
+            {
+              "id": "narrowing_visible",
+              "label": "باریک‌شدن مسیر عبور",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "detail",
+              "label": "محل و محدودیت مشاهده",
+              "type": "text",
+              "required": true
+            }
+          ],
+          "applies_to": [
+            "دانش‌آموز/همراه",
+            "فرد دارای محدودیت حرکتی",
+            "عابر پیاده"
+          ],
+          "kind": "field",
+          "repeats": "دو نوبت پیشنهادی، یکی نزدیک زمان مراجعه معمول مشاهده‌شده؛ نه زمان فرضی تعطیلی",
+          "sample_targets": [
+            {
+              "id": "V-D1",
+              "anchor_ids": [
+                "V-D1"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D2",
+              "anchor_ids": [
+                "V-D2"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D3",
+              "anchor_ids": [
+                "V-D3"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D4",
+              "anchor_ids": [
+                "V-D4"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D5",
+              "anchor_ids": [
+                "V-D5"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D6",
+              "anchor_ids": [
+                "V-D6"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "V-D7",
+              "anchor_ids": [
+                "V-D7"
+              ],
+              "type": "point"
+            }
+          ]
+        },
+        {
+          "id": "VN07",
+          "label": "فهرست رسمی، پذیرش و ظرفیت مدارس",
+          "question": "آیا فهرست رسمی فعال مراکز، مقطع، ظرفیت/حوزه پذیرش و شرایط دسترسی موجود است؟",
+          "target": [
+            "V-D1",
+            "V-D2",
+            "V-D3",
+            "V-D4",
+            "V-D5",
+            "V-D6",
+            "V-D7"
+          ],
+          "method": "فقط سند رسمی قابل استناد (مرجع، تاریخ، شماره یا URL و صفحه)؛ از مشاهده ظاهری یا حدس، حق دسترسی/مالکیت/هزینه استنباط نشود. برای هر سند یا موضوع جداگانه با repeat_id مستقل ثبت کنید؛ تکمیل یک سند به معنی تأیید سایر موضوع‌ها نیست. پیوست محرمانه یا داده شخصی در فرم وارد نشود.",
+          "decision_use": "برای سنجش عدالت دسترسی و پوشش جمعیت به جمعیت، ظرفیت و ضوابط واقعی نیاز است؛ عدد ۵ از ۷ جای آن نیست.",
+          "required_fields": [
+            {
+              "id": "document_status",
+              "label": "وضعیت سند",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "found_public",
+                  "label": "سند عمومی قابل انتساب یافت شد"
+                },
+                {
+                  "id": "not_available",
+                  "label": "سند در دسترس نبود"
+                },
+                {
+                  "id": "ambiguous",
+                  "label": "مبهم یا ناسازگار"
+                }
+              ]
+            },
+            {
+              "id": "reference",
+              "label": "شماره/نشانی عمومی سند",
+              "type": "text",
+              "required": false
+            },
+            {
+              "id": "issued_at",
+              "label": "تاریخ/ویرایش",
+              "type": "text",
+              "required": false
+            },
+            {
+              "id": "page",
+              "label": "صفحه/بند مرتبط",
+              "type": "text",
+              "required": false
+            },
+            {
+              "id": "conclusion",
+              "label": "مفاد محدود و سؤال باز",
+              "type": "text",
+              "required": false
+            }
+          ],
+          "applies_to": [
+            "عابر پیاده"
+          ],
+          "kind": "document",
+          "repeats": "یک بار، به‌روزرسانی با دریافت سند جدید",
+          "sample_targets": [
+            {
+              "id": "case_document",
+              "anchor_ids": [],
+              "type": "document"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "enghelab",
+      "title": "انقلاب–دانشگاه تهران | عبور، پیاده‌رو و دسترسی مترو",
+      "problem": "اختلاف شبکه مرکزخط و پیاده‌رو/گذرگاه ثبت‌شده بر خروجی فاصله اثر دارد؛ کیفیت واقعی عبور و ورودی‌ها باید با شواهد میدانی کنترل شود.",
+      "modeled_evidence": {
+        "description": "A–B: ۱۷۶٫۲ متر در مدل تکمیلی؛ A–C: ۲۸٫۶ متر مدل‌شده؛ D–E: ۱۹٫۱ متر بین گره‌های مرکزخط (نه کل عرض عبور)؛ B–U: ۲۴٫۴ متر فاصله هندسی، بدون مسیر مدل. B–M: فاصله مستقیم ۷۶۸٫۹، غربالگری ۸۴۵٫۸، صریح ۸۵۳٫۶ متر؛ مدل آرشیوی ۲۷ دسامبر ۲۰۲۶.",
+        "source": "https://www.openstreetmap.org/relation/7645440",
+        "crossing_inventory": "crossing-audit-2026-12-28.json"
+      },
+      "limits": "۲۲۳ گره و ۸۹ خط گذرگاه در ممیزی مستقل منطقه بزرگ‌تر، اشیای OSM هستند و قابل جمع به عنوان تقاطع فیزیکی یکتا نیستند؛ نبود تگ نابینا/ویلچر/رمپ به معنی نبود تجهیزات نیست. یک بازدید ایمنی یا رعایت ضوابط را ثابت نمی‌کند.",
+      "anchors": [
+        {
+          "id": "E-A",
+          "label": "A | لبه شمال‌شرقی ۱۶ آذر",
+          "osm_id": "node:10989398909",
+          "coordinates": [
+            51.3942976,
+            35.7011636
+          ],
+          "role": "گره ثابت پیاده‌رو"
+        },
+        {
+          "id": "E-B",
+          "label": "B | پیاده‌رو مقابل سردر دانشگاه تهران",
+          "osm_id": "node:11530179538",
+          "coordinates": [
+            51.396248,
+            35.7011977
+          ],
+          "role": "گره ثابت پیاده‌رو؛ نه ورودی دانشگاه"
+        },
+        {
+          "id": "E-C",
+          "label": "C | لبه غربی پیاده‌رو ۱۶ آذر",
+          "osm_id": "node:10287389583",
+          "coordinates": [
+            51.3939818,
+            35.7011499
+          ],
+          "role": "گره ثابت لبه پیاده‌رو"
+        },
+        {
+          "id": "E-D",
+          "label": "D | گره عبور روی مرکزخط نیمه شمالی انقلاب",
+          "osm_id": "node:11007256393",
+          "coordinates": [
+            51.39411,
+            35.7010935
+          ],
+          "role": "گره سواره‌رو؛ ایستادن یا عبور آزمایشی ممنوع؛ فقط مشاهده از کناره امن"
+        },
+        {
+          "id": "E-E",
+          "label": "E | گره عبور روی مرکزخط نیمه جنوبی انقلاب",
+          "osm_id": "node:11007256396",
+          "coordinates": [
+            51.3941186,
+            35.7009222
+          ],
+          "role": "گره سواره‌رو؛ ایستادن یا عبور آزمایشی ممنوع؛ فقط مشاهده از کناره امن"
+        },
+        {
+          "id": "E-U",
+          "label": "U | ورودی اصلی ثبت‌شده دانشگاه",
+          "osm_id": "node:3886106320",
+          "coordinates": [
+            51.3962327,
+            35.7014172
+          ],
+          "role": "ورودی ثبت‌شده؛ نه دسترسی تأییدشده"
+        },
+        {
+          "id": "E-M",
+          "label": "M | ورودی غربی مترو تئاتر شهر",
+          "osm_id": "node:4443841290",
+          "coordinates": [
+            51.404763,
+            35.7012267
+          ],
+          "role": "ورودی ثبت‌شده در رابطه ایستگاه OSM 7645440؛ دسترسی و زمان فعالیت نیازمند بررسی"
+        }
+      ],
+      "checks": [
+        {
+          "id": "EN01",
+          "label": "پیمایش پیاده‌رو A–B",
+          "question": "آیا مسیر عمومی پیاده با نقاط ثابت مدل قابل پیمایش و قابل اندازه‌گیری است؟",
+          "target": [
+            "E-A",
+            "E-B"
+          ],
+          "method": "فقط اگر عبور عمومیِ معلوم و ایمن باشد، از نقاط ثابت یا نقطه مجاور امن استفاده کنید؛ اگر نقطه تغییر کرد، شناسه و فاصله اتصال جدا ثبت شود. فاصله مسیر با روش ذکرشده؛ زمان کل با کرنومتر؛ توقف/انتظار جدا. در صورت پیوستگی قانونی و امکان امن، نقاط ابتدا/انتها و محل گسست را ثبت کنید.",
+          "decision_use": "مقایسه فقط وقتی معتبر است که مبدا/مقصد و تعریف فاصله یکسان باشد. مدل تکمیلی A–B: ۱۷۶٫۲ متر؛ گراف مرکزخط مسیر نمی‌دهد. B ورودی دانشگاه نیست. نتیجه فقط برای همان مشاهده است.",
+          "required_fields": [
+            {
+              "id": "route_state",
+              "label": "وضعیت مسیر",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "open_visible",
+                  "label": "مسیر عمومی پیاده مشاهده شد"
+                },
+                {
+                  "id": "restricted_visible",
+                  "label": "مانع یا علامت محدودیت مشاهده شد"
+                },
+                {
+                  "id": "uncertain",
+                  "label": "عبور مجاز یا پیوستگی احراز نشد"
+                }
+              ]
+            },
+            {
+              "id": "distance_m",
+              "label": "مسافت مشاهده‌شده",
+              "type": "number",
+              "required": false,
+              "unit": "m"
+            },
+            {
+              "id": "elapsed_s",
+              "label": "زمان کل",
+              "type": "number",
+              "required": false,
+              "unit": "s"
+            },
+            {
+              "id": "wait_s",
+              "label": "زمان توقف/انتظار",
+              "type": "number",
+              "required": false,
+              "unit": "s"
+            },
+            {
+              "id": "connection_m",
+              "label": "طول اتصال به نقاط مدل (اگر نقاط تغییر کرده‌اند)",
+              "type": "number",
+              "required": false,
+              "unit": "m"
+            }
+          ],
+          "applies_to": [
+            "عابر پیاده",
+            "سالمند",
+            "کودک/همراه",
+            "فرد دارای محدودیت حرکتی"
+          ],
+          "kind": "field",
+          "repeats": "حداقل دو بار در هر نوبت زمانی فقط در صورت امکان و ایمنی",
+          "sample_targets": [
+            {
+              "id": "E-A→E-B",
+              "anchor_ids": [
+                "E-A",
+                "E-B"
+              ],
+              "type": "route"
+            }
+          ]
+        },
+        {
+          "id": "EN02",
+          "label": "عرض آزاد و موانع پیاده‌رو A–B",
+          "question": "عرض آزاد، پیوستگی و مانع واقعی پیاده‌رو چیست؟",
+          "target": [
+            "E-A",
+            "E-B"
+          ],
+          "method": "اندازه‌گیری فقط از فضای عمومی امن و بدون ایجاد مزاحمت. سه موضع تعیین‌شده (ابتدا، میانی، انتها یا باریک‌ترین نقطه) را جداگانه اندازه بگیرید؛ عرض آزاد با عرض کلی فرق دارد. در صورت عدم امکان همه مقادیر نامعلوم.",
+          "decision_use": "نقطه‌ای که پیوستگی یا عرض آزاد آن مسئله دارد برای بررسی طراحی اولویت می‌گیرد؛ انطباق با ضوابط محلی بدون سند معتبر داوری نمی‌شود.",
+          "required_fields": [
+            {
+              "id": "continuity",
+              "label": "پیوستگی پیاده‌رو",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "continuous",
+                  "label": "پیوسته"
+                },
+                {
+                  "id": "interrupted",
+                  "label": "گسسته"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "clear_width_m",
+              "label": "عرض آزاد در موضع",
+              "type": "number",
+              "required": false,
+              "unit": "m"
+            },
+            {
+              "id": "obstruction",
+              "label": "مانع در عرض آزاد",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "surface_defect",
+              "label": "نقص سطح/اختلاف تراز",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "location_note",
+              "label": "توصیف دقیق موضع",
+              "type": "text",
+              "required": true
+            }
+          ],
+          "applies_to": [
+            "عابر پیاده",
+            "فرد دارای محدودیت حرکتی",
+            "همراه کالسکه",
+            "سالمند"
+          ],
+          "kind": "field",
+          "repeats": "در دو نوبت زمانی پیشنهادی",
+          "sample_targets": [
+            {
+              "id": "E-A",
+              "anchor_ids": [
+                "E-A"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "E-B",
+              "anchor_ids": [
+                "E-B"
+              ],
+              "type": "point"
+            }
+          ]
+        },
+        {
+          "id": "EN03",
+          "label": "کنترل عبور عرضی ۱۶ آذر A–C",
+          "question": "آیا امکان عبور قانونی و پیوستگی گذرگاه از کناره امن مشاهده می‌شود؟",
+          "target": [
+            "E-A",
+            "E-C"
+          ],
+          "method": "از حاشیه امن؛ از عبور آزمایشی یا توقف در سواره‌رو، خط BRT یا محل محدود خودداری کنید. هر جزء مثل رمپ و اختلاف تراز در هر دو سمت جدا بررسی شود؛ «نه» فقط برای جزء کاملاً قابل رؤیت.",
+          "decision_use": "ابهام عبور یا مشاهده مانع، علت اولویت را از کوتاه‌ترین مسیر مدل به بازبینی گسست تغییر می‌دهد؛ مشاهده خط‌کشی دلیل ایمنی یا اجازه عبور نیست.",
+          "required_fields": [
+            {
+              "id": "marked",
+              "label": "خط‌کشی",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "signal",
+              "label": "چراغ یا کنترل عابر",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "kerb_ramp",
+              "label": "رمپ در سمت قابل مشاهده",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "island",
+              "label": "جزیره/فضای پناه",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "restriction",
+              "label": "علامت یا مانع محدودکننده",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "wait_s",
+              "label": "انتظار مشاهده‌شده در کناره امن",
+              "type": "number",
+              "required": false,
+              "unit": "s"
+            }
+          ],
+          "applies_to": [
+            "عابر پیاده",
+            "فرد دارای محدودیت حرکتی",
+            "کودک/همراه",
+            "سالمند"
+          ],
+          "kind": "field",
+          "repeats": "دو نوبت؛ در هر نوبت حداکثر سه مشاهده انتظار اختیاری از کناره امن",
+          "sample_targets": [
+            {
+              "id": "E-A",
+              "anchor_ids": [
+                "E-A"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "E-C",
+              "anchor_ids": [
+                "E-C"
+              ],
+              "type": "point"
+            }
+          ]
+        },
+        {
+          "id": "EN04",
+          "label": "کنترل گذرگاه انقلاب و BRT D–E",
+          "question": "آیا مسیر گذرگاه کامل، نرده/گسست، چراغ و جزیره از کناره امن قابل مشاهده است؟",
+          "target": [
+            "E-D",
+            "E-E"
+          ],
+          "method": "D و E روی مرکزخط سواره‌رو هستند، نه دو لبه پیاده‌رو. هرگز برای یافتن آنها وارد سواره‌رو یا BRT نشوید؛ مشاهده از کناره امن. طول کامل لبه‌تا‌لبه فقط با روش ایمن/داده معتبر ثبت شود و با مدل ۱۹٫۱ مترِ D–E مقایسه نشود.",
+          "decision_use": "پیوستگی مدل گذرگاه به شواهد امروز نیاز دارد. شمارش تگ‌ها، وجود نرده یا ایمنی واقعی را اثبات نمی‌کند.",
+          "required_fields": [
+            {
+              "id": "crossing_continuity",
+              "label": "پیوستگی گذرگاه قابل رؤیت",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "continuous",
+                  "label": "پیوسته"
+                },
+                {
+                  "id": "interrupted",
+                  "label": "گسسته"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "brt_barrier",
+              "label": "نرده/مانع BRT قابل رؤیت",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "signal",
+              "label": "چراغ/کنترل عابر قابل رؤیت",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "ramp",
+              "label": "رمپ در سمت قابل رؤیت",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "kerb_to_kerb_m",
+              "label": "طول کل لبه‌تا‌لبه (فقط اندازه ایمن)",
+              "type": "number",
+              "required": false,
+              "unit": "m"
+            },
+            {
+              "id": "detail",
+              "label": "موقعیت امن مشاهده و محدودیت",
+              "type": "text",
+              "required": true
+            }
+          ],
+          "applies_to": [
+            "عابر پیاده",
+            "فرد دارای محدودیت حرکتی",
+            "مسافر BRT"
+          ],
+          "kind": "field",
+          "repeats": "دو نوبت از هر سمت در صورت امکان ایمن؛ حتی اگر یک سمت نامعلوم باقی بماند",
+          "sample_targets": [
+            {
+              "id": "E-D",
+              "anchor_ids": [
+                "E-D"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "E-E",
+              "anchor_ids": [
+                "E-E"
+              ],
+              "type": "point"
+            }
+          ]
+        },
+        {
+          "id": "EN05",
+          "label": "عرض و وجود اتصال B–U",
+          "question": "آیا B در مقابل سردر از ورودی ثبت‌شده U مسیر عمومی قابل دسترس دارد؟",
+          "target": [
+            "E-B",
+            "E-U"
+          ],
+          "method": "از فضای عمومی مسیر و تابلو/مانع را مشاهده کنید. بدون مجوز وارد دانشگاه نشوید. نقطه B با U جابه‌جا نشود و صرف فاصله مستقیم (۲۴٫۴ متر هندسی) به مسیر جمع نشود.",
+          "decision_use": "تمایز فاصله پرده‌گراف با دسترسی واقعی به مقصد؛ اتصال نامعلوم در نتیجه باقی می‌ماند.",
+          "required_fields": [
+            {
+              "id": "connection",
+              "label": "وضعیت اتصال مشاهده‌شده",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "open_visible",
+                  "label": "مسیر عمومی پیاده مشاهده شد"
+                },
+                {
+                  "id": "restricted_visible",
+                  "label": "مانع یا علامت محدودیت مشاهده شد"
+                },
+                {
+                  "id": "uncertain",
+                  "label": "عبور مجاز یا پیوستگی احراز نشد"
+                }
+              ]
+            },
+            {
+              "id": "entrance",
+              "label": "ورودی باز و قابل رؤیت",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "route_m",
+              "label": "مسافت مسیر عمومیِ همسان",
+              "type": "number",
+              "required": false,
+              "unit": "m"
+            },
+            {
+              "id": "detail",
+              "label": "نشانه، موضع و محدودیت",
+              "type": "text",
+              "required": true
+            }
+          ],
+          "applies_to": [
+            "دانشجو",
+            "عابر پیاده",
+            "فرد دارای محدودیت حرکتی"
+          ],
+          "kind": "field",
+          "repeats": "در دو نوبت زمانی پیشنهادی",
+          "sample_targets": [
+            {
+              "id": "E-B",
+              "anchor_ids": [
+                "E-B"
+              ],
+              "type": "point"
+            },
+            {
+              "id": "E-U",
+              "anchor_ids": [
+                "E-U"
+              ],
+              "type": "point"
+            }
+          ]
+        },
+        {
+          "id": "EN06",
+          "label": "مسیر B–M به مترو تئاتر شهر",
+          "question": "آیا مسیر عمومی پیاده با نقاط ثابت مدل قابل پیمایش و قابل اندازه‌گیری است؟",
+          "target": [
+            "E-B",
+            "E-M"
+          ],
+          "method": "فقط اگر عبور عمومیِ معلوم و ایمن باشد، از نقاط ثابت یا نقطه مجاور امن استفاده کنید؛ اگر نقطه تغییر کرد، شناسه و فاصله اتصال جدا ثبت شود. فاصله مسیر با روش ذکرشده؛ زمان کل با کرنومتر؛ توقف/انتظار جدا. ورودی غربی M را با نشانه عمومی تطبیق دهید. مسیر ایمن جایگزین و اختلاف از نقشه جدا حساب شوند. فقط تا ورودی و نه سکوی مترو.",
+          "decision_use": "مقایسه فقط وقتی معتبر است که مبدا/مقصد و تعریف فاصله یکسان باشد. فاصله شبکه غربالگری ۸۴۵٫۸ و صریح ۸۵۳٫۶ متر؛ خط مستقیم ۷۶۸٫۹ متر. مسیر مدل، پیمایش مشاهده‌شده نیست. نتیجه فقط برای همان مشاهده است.",
+          "required_fields": [
+            {
+              "id": "route_state",
+              "label": "وضعیت مسیر",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "open_visible",
+                  "label": "مسیر عمومی پیاده مشاهده شد"
+                },
+                {
+                  "id": "restricted_visible",
+                  "label": "مانع یا علامت محدودیت مشاهده شد"
+                },
+                {
+                  "id": "uncertain",
+                  "label": "عبور مجاز یا پیوستگی احراز نشد"
+                }
+              ]
+            },
+            {
+              "id": "distance_m",
+              "label": "مسافت مشاهده‌شده",
+              "type": "number",
+              "required": false,
+              "unit": "m"
+            },
+            {
+              "id": "elapsed_s",
+              "label": "زمان کل",
+              "type": "number",
+              "required": false,
+              "unit": "s"
+            },
+            {
+              "id": "wait_s",
+              "label": "زمان توقف/انتظار",
+              "type": "number",
+              "required": false,
+              "unit": "s"
+            },
+            {
+              "id": "connection_m",
+              "label": "طول اتصال به نقاط مدل (اگر نقاط تغییر کرده‌اند)",
+              "type": "number",
+              "required": false,
+              "unit": "m"
+            }
+          ],
+          "applies_to": [
+            "عابر پیاده",
+            "سالمند",
+            "کودک/همراه",
+            "فرد دارای محدودیت حرکتی"
+          ],
+          "kind": "field",
+          "repeats": "حداقل دو بار در هر نوبت زمانی فقط در صورت امکان و ایمنی",
+          "sample_targets": [
+            {
+              "id": "E-B→E-M",
+              "anchor_ids": [
+                "E-B",
+                "E-M"
+              ],
+              "type": "route"
+            }
+          ]
+        },
+        {
+          "id": "EN07",
+          "label": "ورودی مترو و مناسب‌سازی",
+          "question": "آیا ورودی M و مسیر سطح عابر تا درگاه از نظر موانع قابل مشاهده است؟",
+          "target": [
+            "E-M"
+          ],
+          "method": "از فضای عمومی ورودی و اختلاف سطح، پله، رمپ، آسانسور/تابلو و وضعیت دسترسی قابل رؤیت را ثبت کنید. عملکرد آسانسور یا دسترسی همگانی را از ظاهر نتیجه نگیرید.",
+          "decision_use": "فاصله مسیر به تنهایی برای مسافر دارای محدودیت حرکتی کافی نیست.",
+          "required_fields": [
+            {
+              "id": "entrance_identity",
+              "label": "همسانی ورودی با M",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "stairs",
+              "label": "پله یا اختلاف سطح قابل رؤیت",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "ramp",
+              "label": "رمپ قابل رؤیت",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "lift",
+              "label": "آسانسور/نشان آسانسور قابل رؤیت",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "yes",
+                  "label": "بله؛ در زمان مشاهده"
+                },
+                {
+                  "id": "no",
+                  "label": "خیر؛ در محدوده قابل مشاهده"
+                },
+                {
+                  "id": "mixed",
+                  "label": "متغیر / بخشی"
+                },
+                {
+                  "id": "unknown",
+                  "label": "نامعلوم"
+                }
+              ]
+            },
+            {
+              "id": "detail",
+              "label": "حدود مشاهده",
+              "type": "text",
+              "required": true
+            }
+          ],
+          "applies_to": [
+            "مسافر حمل‌ونقل عمومی",
+            "سالمند",
+            "فرد دارای محدودیت حرکتی"
+          ],
+          "kind": "field",
+          "repeats": "در دو نوبت زمانی پیشنهادی",
+          "sample_targets": [
+            {
+              "id": "E-M",
+              "anchor_ids": [
+                "E-M"
+              ],
+              "type": "point"
+            }
+          ]
+        },
+        {
+          "id": "EN08",
+          "label": "دسترسی و ایمنی رسمی کریدور",
+          "question": "آیا نقشه مصوب گذرگاه، ضوابط دسترسی، اطلاعات تصادف و بهره‌برداری BRT/مترو موجود است؟",
+          "target": [
+            "E-D",
+            "E-E",
+            "E-M"
+          ],
+          "method": "فقط سند رسمی قابل استناد (مرجع، تاریخ، شماره یا URL و صفحه)؛ از مشاهده ظاهری یا حدس، حق دسترسی/مالکیت/هزینه استنباط نشود. برای هر سند یا موضوع جداگانه با repeat_id مستقل ثبت کنید؛ تکمیل یک سند به معنی تأیید سایر موضوع‌ها نیست. پیوست محرمانه یا داده شخصی در فرم وارد نشود.",
+          "decision_use": "بدون اسناد و کنترل مستقل، اظهار نظر حقوقی یا ایمنی عمومی صادقانه نیست.",
+          "required_fields": [
+            {
+              "id": "document_status",
+              "label": "وضعیت سند",
+              "type": "select",
+              "required": true,
+              "options": [
+                {
+                  "id": "found_public",
+                  "label": "سند عمومی قابل انتساب یافت شد"
+                },
+                {
+                  "id": "not_available",
+                  "label": "سند در دسترس نبود"
+                },
+                {
+                  "id": "ambiguous",
+                  "label": "مبهم یا ناسازگار"
+                }
+              ]
+            },
+            {
+              "id": "reference",
+              "label": "شماره/نشانی عمومی سند",
+              "type": "text",
+              "required": false
+            },
+            {
+              "id": "issued_at",
+              "label": "تاریخ/ویرایش",
+              "type": "text",
+              "required": false
+            },
+            {
+              "id": "page",
+              "label": "صفحه/بند مرتبط",
+              "type": "text",
+              "required": false
+            },
+            {
+              "id": "conclusion",
+              "label": "مفاد محدود و سؤال باز",
+              "type": "text",
+              "required": false
+            }
+          ],
+          "applies_to": [
+            "عابر پیاده"
+          ],
+          "kind": "document",
+          "repeats": "یک بار، به‌روزرسانی با دریافت سند جدید",
+          "sample_targets": [
+            {
+              "id": "case_document",
+              "anchor_ids": [],
+              "type": "document"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "visit_plan": [
+    {
+      "id": "A",
+      "label": "روز کاری، پنجره صبح / نزدیک مراجعه معمول قابل مشاهده؛ زمان دقیق ثبت شود"
+    },
+    {
+      "id": "B",
+      "label": "نوبت دوم مستقل، زمان متفاوت / اوج و غیراوج در صورت امکان؛ شرایط واقعی ثبت شود"
+    }
+  ],
+  "rules": [
+    "از فضای عمومی امن مشاهده کنید؛ هیچ ورود به سواره‌رو، خط BRT، منطقه محدود یا عبور آزمایشی از محل مشکوک توصیه نمی‌شود. در صورت خطر، unsafe_deferred یا unknown.",
+    "مقادیر غایب خالی یا null؛ نه صفر و نه «وجود ندارد». observed برای توصیف مثبت/منفی محدود به زمان و میدان دید است؛ measured با عدد، واحد و روش؛ document_reviewed با سند عمومی، مرجع، تاریخ و بند.",
+    "شواهد OSM و مدل به عنوان field_observed ثبت نشوند. زمان/مکان/روش و مرجع لازم؛ اگر همسانی معلوم نیست یا نقاط جایگزین‌اند، اختلاف فاصله مستقیماً محاسبه نشود.",
+    "در مقایسه مسیر فقط نقاط ثابت و تعریف شبکه یکسان؛ فاصله اسنپ و انتظار جدا. فاصله مرکزخط D–E با لبه‌تا‌لبه قابل مقایسه نیست.",
+    "هیچ وضعیت فرم به معنی تأیید ایمنی، انطباق استاندارد، امکان حقوقی اجرا، رتبه‌بندی یا پیش‌بینی ترافیک نیست.",
+    "در نمونه کوچک، دو نوبت و شمارش‌های کوتاه تنها توصیف شرایط مشاهده شده‌اند؛ نه جریان روزانه، نه نمایندگی آماری و نه پوشش دسترسی جمعیت.",
+    "اطلاعات شخصی، پلاک خودرو، چهره افراد، تصویر کودکان، داخل املاک یا نقاط دارای محدودیت ثبت نشود؛ مرجع شواهد فقط کد محلی و سند عمومی.",
+    "صفر فقط اگر عددِ واقعاً مشاهده یا اندازه‌گیری‌شده و روش/بازه ثبت‌شده باشد (مثلاً صفر رخداد در ده دقیقه؛ نه صفر روزانه).",
+    "اگر شهرداری داده‌های مکانیِ به‌روز و قابل اتکای رمپ‌های قابل دسترس، عرض آزاد و شیب پیاده‌رو، کیفیت سطح، گذرگاه‌ها و چراغ‌های عابر، و موانع فیزیکی را فراهم کند، می‌توان مسیرها را برای گروه‌های دارای نیاز حرکتی متفاوت بهتر ارزیابی و تصمیم‌ها را دقیق‌تر اولویت‌بندی کرد. نبود یا کمبود این داده‌ها نه دلیل نامناسب‌سازی خیابان است و نه دلیل مناسب‌بودن آن."
+  ],
+  "reference_sources": [
+    {
+      "title": "WHO, Pedestrian Safety Manual (2nd ed., 2023)",
+      "url": "https://www.who.int/publications/i/item/9789240072497",
+      "use": "طرح‌ریزی مبتنی بر داده، شبکه پیاده و تلفیق اقدامات؛ مرجع روش نه ضابطه تهران."
+    },
+    {
+      "title": "FHWA, Pedestrian and Bicyclist RSA Guide and Prompt Lists",
+      "url": "https://highways.dot.gov/safety/pedestrian-bicyclist/safety-tools/pg-19-25-pedestrian-and-bicyclist-road-safety-audit-rsa",
+      "use": "رویکرد آماده‌سازی/کنترل میدانی/گزارش و پیگیری؛ این فرم RSA رسمی مستقل و چندرشته‌ای محسوب نمی‌شود."
+    },
+    {
+      "title": "FHWA, Pedestrian audit prompt lists",
+      "url": "https://highways.dot.gov/safety/pedestrian-bicyclist/safety-tools/pg-35-51-pedestrian-road-safety-audit-guidelines-and",
+      "use": "مشاهده پیوستگی، مانع، روشنایی، دید، گذرگاه و رویه. معیار عددی حقوقی محلی اعمال نشده است."
+    },
+    {
+      "title": "© OpenStreetMap contributors (ODbL 1.0)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "use": "مبنای شناسه و هندسه آرشیوی؛ داده OSM سند حقوقی یا مشاهده حاضر نیست."
+    }
+  ],
+  "observation_template": {
+    "check_id": null,
+    "target_id": null,
+    "repeat_id": null,
+    "status": "not_observed",
+    "values": {},
+    "method_note": null,
+    "location_match": null,
+    "evidence_ref": null,
+    "notes": null
+  },
+  "export_template": {
+    "schema_version": "urban-copilot-field-observations-1.0",
+    "case_id": null,
+    "visited_at_local": null,
+    "utc_offset": null,
+    "conditions": null,
+    "observations": [],
+    "notes": null,
+    "evidence_state": "user_entered_unreviewed_not_certification"
+  },
+  "municipal_data_note": "اگر شهرداری داده‌های مکانیِ به‌روز و قابل اتکای رمپ‌های قابل دسترس، عرض آزاد و شیب پیاده‌رو، کیفیت سطح، گذرگاه‌ها و چراغ‌های عابر، و موانع فیزیکی را فراهم کند، می‌توان مسیرها را برای گروه‌های دارای نیاز حرکتی متفاوت بهتر ارزیابی و تصمیم‌ها را دقیق‌تر اولویت‌بندی کرد. نبود یا کمبود این داده‌ها نه دلیل نامناسب‌سازی خیابان است و نه دلیل مناسب‌بودن آن."
+}

@@ -1,0 +1,15 @@
+/* RC3.17 — distinctive planning identity, archive/named-route separation,
+   and transparent municipal accessibility evidence needs. */
+.brand .mark{width:42px;height:42px;border-radius:10px;background:transparent;overflow:hidden;flex-shrink:0;box-shadow:none}
+.brand .mark img{display:block;width:100%;height:100%;object-fit:contain}
+.brand b{letter-spacing:-.025em}
+.brand small{line-height:1.55}
+.navlinks{gap:15px;min-width:0}
+.navlinks .nav-focus{color:#2146aa}
+#named-district-audit:empty{display:none}
+#named-district-audit:not(:empty){scroll-margin-top:78px;margin-block:28px 36px}
+.municipal-access-note{margin-top:11px;padding:10px 11px;background:#f2f5fc;border-inline-start:3px solid #2855c5;border-radius:7px;line-height:1.7;color:#354b70;font-size:.79rem;overflow-wrap:anywhere}
+.municipal-access-note b{font-size:.81rem;color:#2146aa;display:block;margin-bottom:4px}
+.municipal-access-note p{font-size:.75rem;line-height:1.75;color:#516079;margin:0}
+@media(min-width:761px) and (max-width:1070px){.navlinks{gap:8px}.navlinks a{font-size:.72rem}.hero-secondary{font-size:.78rem}}
+@media(max-width:760px){.brand .mark{width:37px;height:37px}.navlinks{gap:5px}.navlinks a{font-size:.65rem}.municipal-access-note{padding:9px 10px}.municipal-access-note p{font-size:.74rem}#named-district-audit:not(:empty){scroll-margin-top:12px;margin-block:23px 26px}.hero-actions{gap:6px}.hero-secondary{font-size:.72rem}}

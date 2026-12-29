@@ -413,7 +413,7 @@ function select(id){
   level.textContent='تهران';homeView=cityBounds;zoom(homeView);
   heading('پرونده‌های تهران','نقاط آبی، محل مطالعات دارای خروجی ثبت‌شده‌اند. انتخاب هر نقطه، پرونده و نتیجه را در این پنل نمایش می‌دهد.');
   const metrics=node('div','atlas-metrics');
-  for(const [n,t] of [[22,'منطقه نمایشی'],[Object.keys(records).length,'منطقه با سابقه'],[Object.values(records).flat().length,'سابقه ثبت شده'],[Object.keys(data.cases).length,'نمای تعاملی محلی']]){
+  for(const [n,t] of [[22,'منطقه نمایشی'],[Object.keys(records).length,'منطقه با سابقه آرشیوی'],[Object.values(records).flat().length,'سابقه ثبت شده'],[Object.keys(data.cases).length,'نمای تعاملی محلی']]){
    const card=node('div','atlas-metric');card.append(node('b','',fa.format(n)),node('span','',t));metrics.append(card);
   }
   panel.append(metrics);
@@ -424,8 +424,9 @@ function select(id){
  }
  level.textContent='تهران / منطقه '+fa.format(id);homeView=districts.get(id).box;zoom(homeView);
  const arr=records[id]||[],cases=casesByRegion(id);
- heading('منطقه '+fa.format(id),arr.length?fa.format(arr.length)+' سابقه پژوهشی ثبت شده':cases.length?'نقشه محلی موجود است.':'هنوز پرونده تحلیلی ثبت شده‌ای برای این منطقه در ویترین وجود ندارد.');
+ heading('منطقه '+fa.format(id),arr.length?fa.format(arr.length)+' سابقه پژوهشی ثبت شده':cases.length?'نقشه محلی موجود است.':'در آرشیو قبلی پرونده تحلیلی ثبت‌شده‌ای برای این منطقه وجود ندارد؛ نمونهٔ نام‌دار جدید را ببینید.');
  const stats=districtStats(id);const measure=node('div','overview-highlight');measure.append(node('strong','',fa.format(stats.validated)+' خروجی پژوهشی'),node('span','',fa.format(stats.local)+' نقشهٔ محلی'));panel.append(measure);
+ const na=node('a','overview-result');na.href='./index.html?district='+id+'#named-district-audit';na.target='_parent';na.append(node('b','','پروندهٔ نام‌دار منطقه '+fa.format(id)),node('span','','مبدأ حمل‌ونقل → داروخانه، وضعیت واقعی مدل'));panel.append(na);
  if(cases.length){const block=node('div','case-buttons');block.append(node('h3','','نقشه‌های محلی'));for(const key of cases){const b=node('button','primary',data.cases[key].name+' · نمایش نقشه');b.type='button';b.addEventListener('click',()=>openCase(key));block.append(b)}panel.append(block)}
  if(arr.length){
   const list=node('div','record-choices');list.append(node('h3','','شواهد دارای خروجی و آرشیو کنترل کیفیت'));

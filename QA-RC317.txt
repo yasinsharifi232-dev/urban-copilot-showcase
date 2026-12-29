@@ -1,0 +1,119 @@
+PASS 1366: 22 district cases
+PASS 1366: 22 occupied sample cells
+PASS 1366: 8 unselected cells
+PASS 1366: actual modeled count
+PASS 1366: real D2 route
+PASS D1: names exact
+PASS D1: modeled geometry only
+PASS D1: route value exact
+PASS D2: names exact
+PASS D2: modeled geometry only
+PASS D2: route value exact
+PASS D3: names exact
+PASS D3: modeled geometry only
+PASS D4: names exact
+PASS D4: modeled geometry only
+PASS D5: names exact
+PASS D5: modeled geometry only
+PASS D5: route value exact
+PASS D6: names exact
+PASS D6: modeled geometry only
+PASS D6: route value exact
+PASS D7: names exact
+PASS D7: modeled geometry only
+PASS D7: route value exact
+PASS D8: names exact
+PASS D8: modeled geometry only
+PASS D8: route value exact
+PASS D9: names exact
+PASS D9: modeled geometry only
+PASS D9: route value exact
+PASS D10: names exact
+PASS D10: modeled geometry only
+PASS D10: route value exact
+PASS D11: names exact
+PASS D11: modeled geometry only
+PASS D12: names exact
+PASS D12: modeled geometry only
+PASS D13: names exact
+PASS D13: modeled geometry only
+PASS D13: route value exact
+PASS D14: names exact
+PASS D14: modeled geometry only
+PASS D15: names exact
+PASS D15: modeled geometry only
+PASS D16: names exact
+PASS D16: modeled geometry only
+PASS D17: names exact
+PASS D17: modeled geometry only
+PASS D17: route value exact
+PASS D18: names exact
+PASS D18: modeled geometry only
+PASS D19: names exact
+PASS D19: modeled geometry only
+PASS D19: route value exact
+PASS D20: names exact
+PASS D20: modeled geometry only
+PASS D20: route value exact
+PASS D21: names exact
+PASS D21: modeled geometry only
+PASS D21: route value exact
+PASS D22: names exact
+PASS D22: modeled geometry only
+PASS 1366: unknown not faked
+PASS 1366: border caveat
+PASS 1366: explicit model all unknown
+PASS all diverse district human report
+PASS individual case map export
+PASS 1366: separate health series D2
+PASS 1366: matrix only diverse
+PASS 1366: restore diverse
+PASS matrix selects exactly one case
+PASS atlas selection
+PASS 1366: image mark loaded
+PASS 1366: only five named school records plus all
+PASS 1366: named denominator
+PASS 1366: named-only education default
+PASS 1366: old anonymous data only optional audit
+PASS 1366: municipal data note
+PASS 1366: no horizontal overflow
+PASS 1366: no JS errors []
+PASS 390: 22 district cases
+PASS 390: 22 occupied sample cells
+PASS 390: 8 unselected cells
+PASS 390: actual modeled count
+PASS 390: real D2 route
+PASS 390: unknown not faked
+PASS 390: border caveat
+PASS 390: explicit model all unknown
+PASS 390: separate health series D2
+PASS 390: matrix only diverse
+PASS 390: restore diverse
+PASS 390: image mark loaded
+PASS 390: only five named school records plus all
+PASS 390: named denominator
+PASS 390: named-only education default
+PASS 390: old anonymous data only optional audit
+PASS 390: municipal data note
+PASS 390: no horizontal overflow
+PASS 390: no JS errors []
+PASS 320: 22 district cases
+PASS 320: 22 occupied sample cells
+PASS 320: 8 unselected cells
+PASS 320: actual modeled count
+PASS 320: real D2 route
+PASS 320: unknown not faked
+PASS 320: border caveat
+PASS 320: explicit model all unknown
+PASS 320: separate health series D2
+PASS 320: matrix only diverse
+PASS 320: restore diverse
+PASS 320: image mark loaded
+PASS 320: only five named school records plus all
+PASS 320: named denominator
+PASS 320: named-only education default
+PASS 320: old anonymous data only optional audit
+PASS 320: municipal data note
+PASS 320: no horizontal overflow
+PASS 320: no JS errors []
+ALL RC3.17 INTEGRATION CHECKS 118
