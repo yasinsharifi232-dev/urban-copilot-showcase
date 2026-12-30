@@ -1,0 +1,35 @@
+body .hero{padding-block:14px 18px;min-height:0}
+body .hero-grid{min-height:0;gap:4px;padding-block:0;display:block}
+body .hero h1{font-size:clamp(1.35rem,2.4vw,2.2rem);line-height:1.55;margin:5px 0}
+body .hero-lead{font-size:.86rem;margin:3px 0 7px;line-height:1.65}
+body .hero-actions{margin-top:5px;gap:8px}
+body #execution-boundary{font-size:.76rem;margin:8px 0 0}
+
+.uc-fold{border:1px solid #d6deed;background:#fff;border-radius:12px;margin:12px 0;overflow:clip}
+.uc-fold>summary,.uc-matrix>summary{cursor:pointer;padding:12px 16px;font-weight:750;color:#2146aa;list-style-position:inside}
+.uc-fold[open]>summary,.uc-matrix[open]>summary{border-bottom:1px solid #d6deed;background:#f4f7fc}
+.uc-fold>section{margin:8px!important;scroll-margin-top:80px}
+.uc-nested{padding:8px 12px}
+.uc-matrix{border:1px solid #d6deed;border-radius:8px;margin:7px 0}
+.uc-matrix>summary{font-size:.8rem;padding:8px 10px}
+.uc-matrix .nda-matrix{margin:8px}
+.uc-recorded{font-size:.72rem;line-height:1.7;color:#526282;background:#f1f5fc;border-radius:7px;padding:8px}
+.uc-bridge{display:flex;gap:10px;justify-content:space-between;align-items:center;background:#edf2ff;border-radius:9px;padding:10px 12px;margin:8px 0}
+.uc-bridge b,.uc-bridge small{display:block;line-height:1.6}.uc-bridge small{font-size:.76rem;color:#405471}
+.uc-bridge a{background:#2146aa;color:#fff;text-decoration:none;border-radius:6px;white-space:nowrap;padding:8px 10px;font-size:.8rem}
+@media(max-width:600px){body .hero{padding:10px 0}body .hero h1{font-size:1.4rem}.uc-bridge{flex-wrap:wrap}.uc-fold>summary{font-size:.8rem;padding:10px}.uc-nested{padding:4px}.uc-fold>section{margin:4px!important}}
+
+.uc-matrix[hidden]{display:none!important}.uc-fold summary:focus-visible{outline:2px solid #2855c5;outline-offset:-3px}#nda-map{scroll-margin-top:95px}
+/* Bring study controls and map into earlier view without hiding scope or evidence. */
+body #execution-boundary{grid-column:1/-1;max-width:none;line-height:1.55}
+body #named-district-audit{margin-block:14px 18px;padding:clamp(10px,1.35vw,18px)}
+#named-district-audit .nda-top{margin-bottom:7px;gap:12px}
+#named-district-audit .nda-top h2{font-size:clamp(1.3rem,2.1vw,1.78rem);line-height:1.45;margin:2px 0}
+#named-district-audit .nda-top p{max-width:100ch;line-height:1.6}
+#named-district-audit .nda-context{margin:6px 0 8px;padding:7px 10px}
+#named-district-audit .nda-series{margin:7px 0}
+#named-district-audit .nda-series button{padding:7px 10px}
+#named-district-audit .nda-picker{padding:8px;margin-bottom:8px}
+#named-district-audit .nda-districts{margin:5px 0}
+#named-district-audit .nda-districts button{padding:6px 3px}
+@media(min-width:851px){#named-district-audit .nda-summary{padding:6px 10px}}
