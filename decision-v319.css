@@ -1,0 +1,40 @@
+:root{--db-blue:#2251b7;--db-dark:#152b4c;--db-edge:#d7e1ef;--db-soft:#f1f5fd}
+.jet-overview,.decision-brief,.validation-overview{background:#fff;border:1px solid var(--db-edge);border-radius:14px;padding:clamp(12px,1.8vw,22px);margin:14px 0!important;scroll-margin-top:85px}
+.jt-kicker{display:block;color:#2853b5;font-size:.81rem;font-weight:750;margin:0 0 3px}
+.jet-overview h2,.decision-brief h2,.validation-overview h2{font-size:clamp(1.25rem,2vw,1.75rem);color:var(--db-dark);margin:0 0 3px;line-height:1.55}
+.jet-overview header>p,.db-head p{font-size:.87rem;line-height:1.75;color:#526282;margin:0}
+.jt-grid,.val-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:12px}
+.jt-grid article,.val-grid article{border:1px solid var(--db-edge);border-radius:10px;padding:11px 12px;background:#f9fbfe}
+.jt-grid article>span{display:block;color:#3258a7;font-size:.76rem;font-weight:750}
+.jt-grid h3,.val-grid h3{color:var(--db-dark);font-size:1.02rem;line-height:1.55;margin:5px 0}
+.jt-grid p,.val-grid p{font-size:.83rem;color:#384b65;line-height:1.8;margin:0}
+.jt-grid a,.val-link,.db-footer a{color:var(--db-blue);font-weight:750;text-decoration:none;font-size:.8rem;display:inline-block;margin-top:6px}
+.db-head{display:flex;justify-content:space-between;gap:12px;margin:0 0 11px;align-items:flex-start}
+.db-badge{background:#e8efff;color:#2853b5;white-space:nowrap;display:block;font-size:.76rem;border-radius:20px;padding:7px 10px}
+.db-criteria{display:flex;gap:9px;align-items:center;flex-wrap:wrap;background:var(--db-soft);padding:9px;border-radius:8px;font-size:.84rem;color:var(--db-dark)}
+.db-criteria input{width:95px;max-width:100%;border:1px solid var(--db-edge);border-radius:6px;padding:6px;background:#fff;font:inherit;color:var(--db-dark)}
+.db-criteria span{font-size:.75rem;color:#50617b}
+#db-status{font-size:.78rem;color:#526282;margin:6px 0}
+.db-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:10px}
+.db-result{min-width:0;border:1px solid var(--db-edge);border-radius:10px;padding:12px;background:#f8faff}
+.db-result h3{font-size:1.05rem;color:#172e50;line-height:1.65;margin:0 0 6px}
+.db-result h3 small{display:block;color:#60718a;font-size:.76rem;font-weight:500;line-height:1.6}
+.db-map{width:100%;height:auto;background:#eef2f7;border-radius:8px;border:1px solid #dfe5ef;display:block}
+.db-values{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:8px 0}
+.db-values>div{background:white;border:1px solid #dce5f3;border-radius:7px;padding:7px;min-width:0;color:#435470;font-size:.77rem}
+.db-values strong{display:block;font-size:1.18rem;line-height:1.5;color:var(--db-dark)}
+.db-values small{display:block;font-size:.74rem;line-height:1.6}
+.db-values [data-state=unknown] strong{color:#98612e}
+.db-note{font-size:.76rem;line-height:1.7;color:#526282;margin-top:7px}
+.db-source{font-size:.75rem;line-height:1.7;color:#526282;border-top:1px solid var(--db-edge);margin-top:7px;padding-top:5px;overflow-wrap:anywhere}
+.db-source summary{font-weight:750;color:#2853b5;cursor:pointer}
+.db-conclusion{margin-top:10px;padding:11px 13px;border-inline-start:4px solid #2853b5;background:var(--db-soft);border-radius:7px;line-height:1.8;font-size:.87rem;color:#233c65}
+.db-footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:9px;margin-top:9px}
+.db-btn{font:inherit;font-weight:750;cursor:pointer;background:#2452b6;border:0;color:#fff;border-radius:7px;padding:8px 12px;font-size:.82rem}
+.db-btn:disabled{opacity:.5;cursor:not-allowed}
+.db-form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:end;margin:8px 0}
+.db-form label{font-size:.8rem;color:var(--db-dark);display:grid;gap:3px;min-width:0}
+.db-form select{min-width:0;max-width:100%;font:inherit;padding:8px;border-radius:7px;border:1px solid var(--db-edge);background:white;color:var(--db-dark)}
+.db-form [hidden],#db-live-controls[hidden],.db-conclusion[hidden]{display:none!important}
+.val-known{border-inline-start:4px solid #3157b8!important}.val-pending{border-inline-start:4px solid #d98b55!important}
+@media(max-width:750px){.jt-grid,.val-grid,.db-form{grid-template-columns:1fr}.db-head{flex-wrap:wrap}.jet-overview,.decision-brief,.validation-overview{scroll-margin-top:10px}.db-values strong{font-size:1.05rem}.db-badge{white-space:normal}.db-criteria input{width:85px}}
