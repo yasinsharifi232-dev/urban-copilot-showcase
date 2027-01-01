@@ -1,0 +1,42 @@
+/* RC3.20 — scoped display and hierarchy, no change to recorded geometry/data. */
+#ud-map-container > [hidden]{display:none!important}
+#ud-map-container > svg:not([hidden]),#ud-map-container > object:not([hidden]){display:block;width:100%;height:100%}
+#urban-diagnosis{margin:12px 0 16px!important;scroll-margin-top:85px}
+#urban-diagnosis .ud-intro{margin-bottom:10px;gap:12px}
+#urban-diagnosis .ud-intro h2{font-size:clamp(1.35rem,2.1vw,1.9rem);line-height:1.55}
+#urban-diagnosis .ud-case-tabs{margin-bottom:8px}
+#urban-diagnosis .unified-bridge{padding:7px 10px;margin:6px 0}
+#urban-diagnosis .ud-journey{margin:7px 0 10px}
+#urban-diagnosis .ud-story label{margin-top:8px}
+#urban-diagnosis .ud-insight{margin-top:10px}
+.evidence-summary,.db-conclusion{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;background:transparent;border:0;padding:0;margin:12px 0}
+.evidence-summary .evidence-item,.db-conclusion .evidence-item{min-width:0;background:#f7f9fd;border:1px solid #d6dfef;border-radius:10px;padding:10px 12px;color:#273d5c}
+.evidence-item b{display:block;color:#1b418c;font-size:.81rem;margin-bottom:4px}
+.evidence-item p{margin:0;font-size:.8rem;line-height:1.75;color:#263c59}
+.evidence-item:nth-child(2){border-inline-start:4px solid #d88a55}
+.evidence-item:nth-child(3){border-inline-start:4px solid #2853b5}
+.db-map-wrap{position:relative;min-width:0}
+.db-inset{position:absolute;inset-block-start:5px;inset-inline-end:5px;z-index:1;width:36%;max-width:225px;background:white;border:1px solid #9db0d2;border-radius:7px;padding:4px;margin:0;box-shadow:0 2px 6px #152b4c22}
+.db-inset figcaption{font-size:.64rem;line-height:1.4;color:#244780;font-weight:750;margin:0 0 2px;text-align:center}
+.db-inset-map{border-radius:4px}
+.navlinks a:focus-visible,.hero-actions a:focus-visible{outline:2px solid #e17b58;outline-offset:3px}
+@media(max-width:850px){.evidence-summary,.db-conclusion{grid-template-columns:1fr}.evidence-item p{font-size:.79rem}#urban-diagnosis{scroll-margin-top:11px}}
+@media(max-width:570px){.db-inset{position:static;width:100%;max-width:none;display:grid;grid-template-columns:1fr 1.4fr;align-items:center;margin-top:5px}.db-inset figcaption{font-size:.74rem}.navlinks{flex-wrap:wrap}}
+/* Prefer the measured result and map over repeated introductory labels. */
+@media(min-width:851px){
+ #urban-diagnosis{padding:16px!important}
+ #urban-diagnosis .ud-intro{margin:0 0 7px}
+ #urban-diagnosis .ud-intro p{font-size:.84rem;max-width:96ch;line-height:1.55}
+ #urban-diagnosis .ud-case-tabs button{padding:8px 10px}
+ #urban-diagnosis .unified-bridge{margin:4px 0 8px;padding:4px 7px}
+ #urban-diagnosis .ud-panel{padding:13px}
+ #urban-diagnosis .ud-story .ud-insight{margin:6px 0 7px}
+}
+@media(max-width:850px){
+ #urban-diagnosis .ud-intro p{font-size:.82rem;line-height:1.55}
+ #urban-diagnosis .ud-case-tabs{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+ #urban-diagnosis .ud-case-tabs button{padding:7px 5px;text-align:right}
+ #urban-diagnosis .ud-case-tabs button small{font-size:.58rem}
+ #urban-diagnosis .ud-case-tabs button b{font-size:.68rem;line-height:1.55}
+ #urban-diagnosis .unified-bridge{font-size:.72rem}
+}
